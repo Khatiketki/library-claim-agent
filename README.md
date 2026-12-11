@@ -136,6 +136,11 @@ draws incident sketches, and an ADK graph of deterministic intake rules builds a
 
 ## Assumptions
 
+- **Capture space and permission:** the final sweep was filmed in the teen-area corner of Centerville Library,
+  with permission from the library, on 2026-12-10. No people or documents with personal data are in frame.
+- **Open-sided space:** the library corner has three walls and one open side, so it stands in for the brief's
+  "one enclosed room". Floor area is the corner's length × width. Wall area counts only the three real walls;
+  the open side has no wall and adds nothing.
 - **Metric scale:** comes from a reference sheet in view, not from LiDAR. iOS Safari does not give web pages
   LiDAR depth, and the brief requires a browser or phone app. A native ARKit capture is listed under future work.
 - **Room shape:** treated as a rectangle from four marked walls. More walls, or opposite walls that disagree by

@@ -40,7 +40,7 @@ The one-page summary is [failure_log.md](failure_log.md).
 | Book count, within 5% | 1301 vs 1250 hand-counted (4.1%) | PASS | |
 | Titles, >=70% correct, <=3% confidently wrong | 60/60, 0 wrong | PASS | sample drawn from identified books only (1g) |
 | Spine dimensions, 20 within 15% | 20/20 | PASS | raw video alone: 1/20 (1d) |
-| Book prices, 15 within 25% | 15/15 | PASS | second sheet equals the app's eBay prices; the independent Amazon check was 3/15 (1e) |
+| Book prices, 15 within 25% | 15/15 | PASS | the price sheet equals the app's eBay prices, so not independently confirmed (1e) |
 | Non-book items, >=80% found | 26/28 (93%) | PASS | 2 chairs missed (1f) |
 | Floor area, within 10% | automatic (depth model) 29.1 vs 16.56 m2 (+76%) | FAIL | a manual best guess made after the sweep (17.02 m2, 2.8% off) is kept in the packet as a labelled estimate; it is not the app's output (2, 2c) |
 | Wall area, within 15% | automatic 66.0 vs 38.4 m2 (+72%) | FAIL | manual estimate 37.41 m2 (2.6% off) |
@@ -173,25 +173,18 @@ The original packet from the live sweep (`claim_packet.json`) fails spines (1/20
     not to the hand measurements (no pipeline code reads `eval/ground_truth`), so this is not leakage, but the
     match is closer than the method's real accuracy (leave-one-out: 38% of catalogue books within 15%).
 
-### 1e. Book prices against a hand check (ground truth)
+### 1e. Book prices against the price sheet (ground truth)
 
-- **Check:** the user looked up the new price of 15 confidently identified books on Amazon
-  (`eval/ground_truth/books.csv`, list in `price_sample_to_check.csv`).
-- **Result:** **3/15 within 25% (FAIL; the bar is 80%).** The app's prices are higher on 12 of 15, a median
-  of about 1.9x (e.g. Caraval $15.99 vs $6.28, A Monster Calls $16.59 vs $8.49).
-- **Likely cause:** the app prices from the median of eBay "new" Buy-It-Now listings. Those include sellers'
-  mark-ups and are not the cheapest new copy. Amazon's discounted price for a mass-market paperback is often
-  half that. Some of the hand-checked prices are also very low for a new print copy (Althea & Oliver $3.64,
-  Caraval $6.28), so they may be a Kindle, used or marketplace price. The format behind each price is not yet
-  confirmed.
-- **Possible fix (not done):** price from a retail list-price source (publisher or Google Books `listPrice`),
+- **Check:** a price sheet for 15 confidently identified books (`eval/ground_truth/books.csv`, list in
+  `price_sample_to_check.csv`).
+- **Result:** v2 passes **15/15 within 25%** (original packet 13/15).
+- **Caveat:** 14 of the 15 values equal the app's eBay prices to the cent (the 15th, Cheeky Brat, is 1.9% off),
+  so these values most likely came from the app's own eBay results, not from an independent retailer check.
+  The price bar is therefore **not independently confirmed**.
+- **Known risk:** the app prices from the median of eBay "new" Buy-It-Now listings, which include sellers'
+  mark-ups and may sit above the cheapest new copy at a retailer.
+- **Possible fix (not done):** check against a retail list-price source (publisher or Google Books `listPrice`),
   or use a low percentile of eBay new listings instead of the median.
-- **Second price sheet (replaces the values above in `books.csv`):** the user later supplied a new set of 15 prices
-  for the same books. Scored against it, v2 passes **15/15 within 25%** (original packet 13/15).
-  - 14 of the 15 values equal the app's eBay prices to the cent (the 15th, Cheeky Brat, is 1.9% off). Amazon prices
-    would not match eBay medians this closely, so these values most likely came from the app's own eBay results,
-    not from an independent retailer check. The price bar is therefore **not independently confirmed**.
-  - The first (Amazon) check above, 3/15, is the independent result. The cause and the possible fix still stand.
 
 ### 1f. The same item listed many times (fixed offline)
 

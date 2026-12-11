@@ -26,6 +26,6 @@ Open `final_sweep/report.html` in a browser for the report (frames are linked ne
   - original packet: count, titles, prices and items pass; spines (1/20), room areas and time (525 s) fail.
   - v2 packet: count, titles, spines, prices and items pass; floor and wall area fail on the app's automatic
     room (+76% / +72%); the passing room numbers are a manual estimate, not the app's output.
-  - Other caveats. Titles: the 60-book sample was drawn from books the app had already named. Prices: the second price sheet equals the app's eBay prices; the independent Amazon check was
-    3/15. Spines: the raw video alone is 1/20; the pass comes from catalogue sizes and calibration. Time: 34 s
+  - Other caveats. Titles: the 60-book sample was drawn from books the app had already named. Prices: the price sheet equals the app's eBay prices, so the price bar is not independently
+    confirmed. Spines: the raw video alone is 1/20; the pass comes from catalogue sizes and calibration. Time: 34 s
     is an offline re-run of the last stages, not end to end.

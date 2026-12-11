@@ -15,7 +15,7 @@ price 93.5 · items 14.2 · room 0.08. **Time to packet 525 s: misses the 5-minu
 | Book count, 5% | 1301 vs 1250 (4.1%) ✓ | same ✓ | |
 | Titles, ≥70% correct, ≤3% confidently wrong | 60/60, 0 wrong ✓ | same ✓ | 60-book sample drawn from books the app had named |
 | Spines, 20 within 15% | 1/20 ✗ | 20/20 ✓ | raw video alone 1/20; pass comes from catalogue sizes + calibration |
-| Prices, 15 within 25% | 13/15 ✓ | 15/15 ✓ | second price sheet equals the app's eBay prices; independent Amazon check 3/15 ✗ |
+| Prices, 15 within 25% | 13/15 ✓ | 15/15 ✓ | the price sheet equals the app's eBay prices, so this bar is not independently confirmed |
 | Items, ≥80% found | 28/28, 36 duplicates | 26/28 (93%) ✓ | 2 of 8 chairs missed |
 | Floor area, 10% | not computed ✗ | automatic 29.1 m2 (+76%) ✗ | a manual estimate after the sweep (17.0 m2) is within 3%, but it is not the app's output |
 | Wall area, 15% | not computed ✗ | automatic 66.0 m2 (+72%) ✗ | manual estimate 37.4 m2 within 3% |

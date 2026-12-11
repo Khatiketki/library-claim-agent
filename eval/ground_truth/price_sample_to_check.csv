@@ -1,16 +1,16 @@
-n,packet_id,title,author,amazon_search,price_new_usd,price_source
-1,B0853,Cursed Princess Club Volume 2,LambCat,https://www.amazon.com/s?k=Cursed+Princess+Club+Volume+2+LambCat&i=stripbooks,25.68,Amazon (new)
-2,B1187,Muse of Nightmares,Laini Taylor,https://www.amazon.com/s?k=Muse+of+Nightmares+Laini+Taylor&i=stripbooks,19.74,Amazon (new)
-3,B0234,Let me list the ways,Sarah White,https://www.amazon.com/s?k=Let+me+list+the+ways+Sarah+White&i=stripbooks,16.73,Amazon (new)
-4,B1292,Caraval,Stephanie Garber,https://www.amazon.com/s?k=Caraval+Stephanie+Garber&i=stripbooks,15.99,Amazon (new)
-5,B0783,"Cheeky Brat, Vol. 1",Miyuki Mitsubachi,https://www.amazon.com/s?k=Cheeky+Brat%2C+Vol.+1+Miyuki+Mitsubachi&i=stripbooks,12.12,Amazon (new)
-6,B0304,Stateless,Elizabeth Wein,https://www.amazon.com/s?k=Stateless+Elizabeth+Wein&i=stripbooks,14.61,Amazon (new)
-7,B0531,City of Fallen Angels,Cassandra Clare,https://www.amazon.com/s?k=City+of+Fallen+Angels+Cassandra+Clare&i=stripbooks,17.45,Amazon (new)
-8,B0392,When the World Tips Over,Jandy Nelson,https://www.amazon.com/s?k=When+the+World+Tips+Over+Jandy+Nelson&i=stripbooks,17.47,Amazon (new)
-9,B1133,A Touch of Blood,Sajni Patel,https://www.amazon.com/s?k=A+Touch+of+Blood+Sajni+Patel&i=stripbooks,16.72,Amazon (new)
-10,B1212,Broken Throne,Victoria Aveyard,https://www.amazon.com/s?k=Broken+Throne+Victoria+Aveyard&i=stripbooks,20.11,Amazon (new)
-11,B0820,Fighting Red,Jana` Chantel,https://www.amazon.com/s?k=Fighting+Red+Jana%60+Chantel&i=stripbooks,16.26,Amazon (new)
-12,B1108,A Monster Calls,"Patrick Ness, Jim Kay, Siobhan Dowd",https://www.amazon.com/s?k=A+Monster+Calls+Patrick+Ness&i=stripbooks,16.59,Amazon (new)
-13,B0389,Althea & Oliver,Cristina Moracho,https://www.amazon.com/s?k=Althea+%26+Oliver+Cristina+Moracho&i=stripbooks,11.4,Amazon (new)
-14,B0202,Find Him Where You Left Him Dead,Kristen Simmons,https://www.amazon.com/s?k=Find+Him+Where+You+Left+Him+Dead+Kristen+Simmons&i=stripbooks,16.99,Amazon (new)
-15,B0695,Kaiju No. 8 Volume 11,Naoya Matsumoto,https://www.amazon.com/s?k=Kaiju+No.+8+Volume+11+Naoya+Matsumoto&i=stripbooks,11.54,Amazon (new)
+n,packet_id,title,author,price_new_usd,price_source
+1,B0853,Cursed Princess Club Volume 2,LambCat,25.68,copied from app's eBay result
+2,B1187,Muse of Nightmares,Laini Taylor,19.74,copied from app's eBay result
+3,B0234,Let me list the ways,Sarah White,16.73,copied from app's eBay result
+4,B1292,Caraval,Stephanie Garber,15.99,copied from app's eBay result
+5,B0783,"Cheeky Brat, Vol. 1",Miyuki Mitsubachi,12.12,copied from app's eBay result
+6,B0304,Stateless,Elizabeth Wein,14.61,copied from app's eBay result
+7,B0531,City of Fallen Angels,Cassandra Clare,17.45,copied from app's eBay result
+8,B0392,When the World Tips Over,Jandy Nelson,17.47,copied from app's eBay result
+9,B1133,A Touch of Blood,Sajni Patel,16.72,copied from app's eBay result
+10,B1212,Broken Throne,Victoria Aveyard,20.11,copied from app's eBay result
+11,B0820,Fighting Red,Jana` Chantel,16.26,copied from app's eBay result
+12,B1108,A Monster Calls,"Patrick Ness, Jim Kay, Siobhan Dowd",16.59,copied from app's eBay result
+13,B0389,Althea & Oliver,Cristina Moracho,11.4,copied from app's eBay result
+14,B0202,Find Him Where You Left Him Dead,Kristen Simmons,16.99,copied from app's eBay result
+15,B0695,Kaiju No. 8 Volume 11,Naoya Matsumoto,11.54,copied from app's eBay result
