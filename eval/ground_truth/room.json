@@ -1,2 +1,2 @@
-{"length_m": 0, "width_m": 0, "height_m": 0, "floor_area_m2": 0, "wall_area_m2": 0, "shelved_wall_area_m2": 0,
- "how_measured": "tape measure, wall-to-wall at floor level; wall area net of doors and windows"}
+{"length_m": 3.6, "width_m": 4.6, "height_m": 3.0, "floor_area_m2": 16.56, "wall_area_m2": 38.4, "shelved_wall_area_m2": null,
+ "how_measured": "tape measure by the user at the library: far (poster) wall 3.6 m, side walls 4.6 m, ceiling 3.0 m; floor = 3.6 x 4.6; wall area = 3.0 x (3.6 + 2 x 4.6) for 3 walls (open fourth side), gross: no doors or windows reported; shelved wall area not measured"}

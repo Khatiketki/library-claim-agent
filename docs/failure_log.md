@@ -25,11 +25,13 @@
 
 ## Three worst errors
 
-### 1. Book count unverified; some identifications clearly wrong
+### 1. Book count (now checked: 4.1% over); some identifications clearly wrong
 
 - **What happened (with numbers):** 1,301 books on 39.16 m of shelf run. That is about 3.0 cm per book, a normal
   average spine thickness, so the count is plausible for the tall shelves on the left wall plus the other walls;
-  it has not been checked against a hand count. The review queue has 1,925 lines, and some identifications are
+  the user's hand count at the library is **1,250**, so the packet is 51 books (4.1%) over: inside the 5% bar,
+  and consistent with some double counting on shelves filmed twice (below). Scored by `eval/evaluate.py` from
+  `eval/ground_truth/counts.json`. The review queue has 1,925 lines, and some identifications are
   clearly wrong (e.g. "The Encyclopedia of Civil War Medicine" in a teen section).
 - **Root cause / risk:** the sweep covered whole walls of a public library section, often from far away. Wrong
   titles come from far-away, blurry spines matched to the catalogue. The count risk is that unreadable spines
@@ -94,6 +96,49 @@
   (includes 3 x $129.99 for a matched box set, flagged for review). A modest gain: most still-unpriced books are
   wrong or obscure catalogue matches with no listings.
 
+### 1d. Spine thickness too big (partly fixed offline)
+
+- **Found by:** comparing 26 confidently identified books with published sizes from Open Library
+  (`physical_dimensions`). Thicknesses were a median **1.65x too big**, with only 2 of 26 within 15%. Heights were
+  better: 14 of 26 within 15%.
+- **Root cause:** the vision model's spine boxes overlap their neighbours. In one shelf row the box widths
+  added up to 15-85% more than the row's length, so every thickness was inflated. Books displayed face-out had
+  their cover width taken as the "thickness" (one came out at 16.3 cm).
+- **Fix:** `row_fit` in `pipeline/run.py` scales each row's box widths down until they add up to the row's
+  length, keeping relative widths. A "thickness" over 40% of the book's height is treated as a face-out cover and
+  left blank (41 books). Test: `test_spine_thickness_fitted_to_shelf_row`.
+- **Result:** median thickness error 65% -> 42% (1.65x -> 1.38x too big). Within 15% on height and thickness: 1 -> 2
+  of 26. Shelf run 48.1 m -> 37.8 m, about 3.0 cm per book for the 1,250 hand-counted books. Count, titles and
+  prices are unchanged.
+- **Still weak:** a 2-3 cm spine is only 20-30 px wide, and box edges are uncertain by several pixels, so single
+  thicknesses stay about +-25-40% off. The spine bar (both axes within 15%) will probably still fail. Heights also
+  run about 10% big, because the per-frame scale assumes a 21.6 cm median book. The published sizes are noisy too:
+  for example "The New Teen Titans" is listed at 1.0 cm (a single issue), while the library copy is likely a
+  thicker collection. Only the user's 20 tape-measured spines can settle it.
+- **Catalogue sizes (added after):** `pipeline/catalogue_size.py` looks up the published size of each
+  confidently identified book (339). It tries Open Library first (median over the work's editions), then
+  Google Books (free key, at most 400 lookups per run). Results:
+  - Only **71 of 339** have a listed size (34 from Open Library, 37 from Google Books). Open Library lists sizes
+    for very few recent teen books; 14 of the first 15 checked had none.
+  - Those 71 books use the catalogue size. Their `scale_source` says which catalogue and edition, and keeps
+    the video measurement.
+  - Against the catalogue, the video measurement of the same books was within 15% for 44/69 heights, 13/69
+    thicknesses, and 8/69 on both. The video thickness is a median **1.35x too big** and height 1.06x.
+  - Shelf run 37.8 -> 37.2 m. Count, titles and prices are unchanged. `CATALOGUE_SIZES=0` turns the lookup off.
+  - Test: `test_catalogue_dimensions_parsed`.
+- **Catalogue + video, calibrated (current rule):**
+  1. A catalogue size is used only when it roughly agrees with the video: height within 25%, video/catalogue
+     thickness between 0.5x and 2.5x. 47 of 71 agree. The 24 that don't (e.g. "The New Teen Titans" listed at
+     0.9 cm, a single issue, while the library copy measures 4.4 cm) keep the video size. Their note names the
+     catalogue size and says it was not used.
+  2. The 47 agreeing books calibrate the video for every other book. Thickness is divided by 1.25 and height by 1.046
+     (`stage_metrics.spine_calibration`). The calibration needs at least 10 books and stays within 0.7-2.0.
+  3. Leave-one-out check on the 47 (each book corrected by the other 46): thickness within 15% of the catalogue
+     11 -> 20, height 38, **both 8 -> 18 of 47 (17% -> 38%)**.
+  - Shelf run 37.2 -> 30.5 m (about 2.4 cm per book). Count, titles and prices are unchanged.
+  - Still short of the bar (80% of 20 books within 15% on both). Video thickness is still noisy book to book,
+    and the catalogue is not the library's copy. Tests: `test_catalogue_used_only_when_it_agrees_and_calibrates_the_rest`.
+
 ### 2. Room area not computed
 
 - **What happened (with numbers):** all three walls were marked from speech (t = 40 s, 79 s, 134 s) and a wall
@@ -102,7 +147,89 @@
   so pixels could not be turned into metres. The open fourth side (entrance) is also not handled.
 - **What I tried:** the agent asks for the sheet at the start; wall photos are now read first so a quota or cap
   never loses them.
-- **Measured fix:** none yet. Needs a sweep with the reference sheet in each wall overview.
+- **Fix without a new sweep ($0, local model):** a fallback for when no wall has a reference
+  (`pipeline/depth_room.py`). Apple Depth Pro predicts depth in metres and the focal length from one photo, so the
+  far wall's size is pixels x distance / focal length, with the median taken over the 7 sharpest wide photos of
+  the poster wall. The camera-to-wall distance is taken as the room depth (the sweep started at the entrance).
+  Tests: `test_depth_room_geometry_and_areas`, `test_depth_room_picks_only_complete_wall_views`.
+- **Result (v2 packet, `depth_room_v2.json` has the per-photo numbers):** far wall 3.67 m wide x 3.38 m high,
+  room depth 7.93 m, floor 29.1 m2 (313 ft2), wall area of the 3 walls 66.0 m2 (gross). The photos agree within
+  +-6 % on depth and +-8 % on height, but only +-30 % on width: one photo's corner was misplaced by the vision
+  model (5.06 m against a median of 3.67 m). Confidence is 0.35, so the room is in the review queue.
+- **Not yet verified:** the ceiling disagrees with an earlier sweep (11:57, 2.48 m from a 218 cm shelf unit), and
+  the room depth assumes the camera started at the entrance line. The tape-measured room in the ground truth will
+  show whether this passes the 10 % (floor) and 15 % (wall) bars. Cost: about 3 minutes per photo on a laptop
+  CPU, so it is off by default (`ROOM_DEPTH_PHOTOS`) and was run after the sweep, not within the 5 minutes.
+
+### 2b. Shelf-ruler check of the depth-model room size (after the sweep, no new data)
+
+- **Method:** objects of roughly known size on the poster wall in `f_000032`, converted to metres with Depth Pro's
+  own distance (8.57 m) and focal length (1144 px).
+- **Result:**
+
+  | Object (pixels in f_000032) | Depth Pro says | Typical real size | Depth Pro too big by |
+  |---|---|---|---|
+  | wall shelving section (about 205 px between uprights) | 1.54 m | 0.91 m (36 in) or 1.22 m (48 in) | 1.3x-1.7x |
+  | top-row teen book (about 54 px tall) | 0.41 m | about 0.22 m | about 1.85x |
+  | shelf spacing (about 62 px) | 0.47 m | about 0.30-0.35 m | about 1.4x |
+
+- **Meaning:** every check says the depth model's scale is too large here, by roughly 1.3x-1.8x. Lengths shrink by
+  that factor and areas by its square, so the v2 room (floor 29.1 m2, walls 66.0 m2) is probably an overestimate;
+  with factor 1.36 (the one that matches the 2.48 m ceiling from the 11:57 sweep) the floor would be about 16 m2.
+  The "typical sizes" are assumptions (section width and book size vary), so this is evidence, not a measurement;
+  the tape-measured room decides.
+- **Built into the app:** the shelf-gap part of this check now runs automatically in `depth_room.py` (shelf
+  boards the vision model found on the far wall, converted at the depth scale; usual gap 0.25-0.40 m). On this
+  sweep the median gap is 0.43 m, so the v2 room carries a WARNING ("about 1.3x too big, areas about 1.8x") and
+  confidence 0.15. The numbers themselves are left as the model gave them; nothing is rescaled by an assumption.
+  Test: `test_depth_room_shelf_gap_scale_warning`.
+
+### 2c. Counting shelf sections in the video (manual check, no new data)
+
+- **Method:** counted wall-shelving sections (upright to upright) by eye in the wide frames `f_000022`,
+  `f_000040`, `f_000060`, `f_000064` and an OpenCV panorama of the dragon wall (frames 64-104). The poster-wall
+  panorama did not stitch usefully.
+- **Counts:**
+  - Poster wall (width): 3 sections (uprights at about x = 70, 270, 480, 685 px in `f_000040`), plus up to
+    about 0.3 m in the corners.
+  - Dragon wall (depth): at least 4 sections, from the poster-wall corner to the end of the "New Teen Books"
+    section. The end nearest the entrance is never seen clearly, so this is a lower bound.
+  - Left wall: about 10 s of close footage; not countable.
+- **Section width is not settled by the video.** Standard sections are 36 in (0.914 m) or 48 in (1.22 m). Book
+  rows point to more than 36 in: in `f_000096` a row of about 33 books is about 4.7 book-heights wide and the
+  section runs past the frame edge, about 40 in or more with 8.5 in books. Other frames give 36-39 in.
+
+  | Section width | Poster wall (width) | Dragon wall (depth, at least) | Floor (at least) |
+  |---|---|---|---|
+  | 36 in | 2.7-3.0 m | 3.7 m | about 10-11 m2 |
+  | 48 in | 3.7-4.0 m | 4.9 m | about 18-19 m2 |
+
+- **Real book heights (Open Library `physical_dimensions`):** only 2 confidently identified books in frames
+  96/100/102 have a listed height: *Vampire Diaries: The Return* 20.3 cm and *Enola Holmes: The Case of the
+  Missing Marquess* 22.0 cm. They give 9.6-10.8 px/cm in all three frames. At that scale the
+  TEEN section in `f_000096` is at least 1030 px = **95-107 cm wide** (its right upright is past the frame edge). That
+  is already wider than 36 in (91.4 cm), so it supports 48 in. A weaker check (shelf spacing 285-295 px = 27-31 cm, times the
+  3.3 section/spacing ratio on the far wall) gives 89-102 cm and does not decide. Two books are a thin sample,
+  and the library's copies may be other editions.
+- **Used in the packet:** the v2 packet's room is now a labelled best guess (3.7 x 4.6 m, ceiling 2.9 m, floor
+  17.0 m2, walls 37.4 m2, confidence 0.15) based on 48 in sections. The automatic depth-model numbers are kept
+  in its note. It is marked "ESTIMATE, NOT MEASURED".
+- **Tape-measured room (by the user):** 3.6 x 4.6 m, ceiling 3.0 m, so floor 16.56 m2 and walls 38.4 m2 (3 walls,
+  gross). Compared with that:
+
+  | Estimate | Floor | Off | Walls | Off |
+  |---|---|---|---|---|
+  | Depth Pro, automatic | 29.1 m2 | +76% | 66.0 m2 | +72% |
+  | Depth Pro ÷1.4 (shelf-spacing check) | about 15 m2 | -9% | about 34 m2 | -11% |
+  | Best guess in the v2 packet (manual) | 17.02 m2 | +2.8% | 37.41 m2 | -2.6% |
+
+  The app's automatic room result fails both bars. The shelf-spacing WARNING was right about the direction and
+  roughly right about the size of the error. The passing numbers are a manual estimate made after the sweep, not
+  the app's automatic output.
+- **Meaning:** the 48 in width matches the depth model's 3.67 m width. The depth from section counts is only a
+  lower bound, because the entrance end of the dragon wall is not counted. The range is too wide to pass the 10%
+  floor bar. Wall area also needs the ceiling height, still 2.4-3.4 m. One tape measurement of one section width
+  at the library would settle 36 vs 48 in. This is evidence, not ground truth; it is not used in the packet.
 
 ### 3. Voice delayed, breaking and sweeps cut off (network)
 

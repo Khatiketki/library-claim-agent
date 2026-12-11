@@ -1,0 +1,51 @@
+{
+ "f_000013.jpg": {
+  "camera_to_wall_m": 8.05,
+  "wall_height_m": 3.38,
+  "wall_width_m": 3.86,
+  "focal_px": 727.5,
+  "hfov_deg": 47.5
+ },
+ "f_000032.jpg": {
+  "camera_to_wall_m": 8.57,
+  "wall_height_m": 3.6,
+  "wall_width_m": 3.24,
+  "focal_px": 1144.0,
+  "hfov_deg": 50.5
+ },
+ "f_000005.jpg": {
+  "camera_to_wall_m": 7.79,
+  "wall_height_m": 3.28,
+  "wall_width_m": 2.86,
+  "focal_px": 694.0,
+  "hfov_deg": 49.5
+ },
+ "f_000019.jpg": {
+  "camera_to_wall_m": 7.66,
+  "wall_height_m": 3.09,
+  "wall_width_m": 5.06,
+  "focal_px": 711.0,
+  "hfov_deg": 48.5
+ },
+ "f_000011.jpg": {
+  "camera_to_wall_m": 7.75,
+  "wall_height_m": 3.2,
+  "wall_width_m": 4.1,
+  "focal_px": 717.0,
+  "hfov_deg": 48.1
+ },
+ "f_000003.jpg": {
+  "camera_to_wall_m": 7.93,
+  "wall_height_m": 3.42,
+  "wall_width_m": 3.67,
+  "focal_px": 692.0,
+  "hfov_deg": 49.6
+ },
+ "f_000044.jpg": {
+  "camera_to_wall_m": 8.64,
+  "wall_height_m": 3.52,
+  "wall_width_m": 3.05,
+  "focal_px": 1179.0,
+  "hfov_deg": 49.2
+ }
+}

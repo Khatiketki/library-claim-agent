@@ -80,7 +80,7 @@ def review_queue(packet: ClaimPacket, extra: list[ReviewEntry]) -> list[ReviewEn
             q.append(ReviewEntry(ref_id=b.id, reason="price converted from another market"))
         if b.spine_height_cm is None:
             q.append(ReviewEntry(ref_id=b.id, reason="no metric scale for any frame showing this book; dimensions empty"))
-        elif b.scale_source == "format_prior":
+        elif b.scale_source.startswith("format_prior"):  # may carry a calibration note after it
             q.append(ReviewEntry(ref_id=b.id, reason="dimensions from standard-format assumption only"))
     for it in packet.items:
         if it.status == "unpriced":

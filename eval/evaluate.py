@@ -64,9 +64,27 @@ def evaluate(packet: dict, gt_dir: Path) -> list[dict]:
     books = packet["books"]
     links = link(gt_books, books)
     rows = []
+    # counts.json {"book_count": N}: a hand count of every book, for when books.csv holds only a sample
+    counts_path = gt_dir / "counts.json"
+    hand_count = json.loads(counts_path.read_text(encoding="utf-8")).get("book_count") if counts_path.exists() else None
+
+    if not gt_books:  # room measured first; book sheet not filled in yet
+        if hand_count:
+            got_n = packet["totals"]["book_count"]
+            e = abs(got_n - hand_count) / hand_count
+            rows.append({"measure": "Book count", "bar": "within 5%",
+                         "result": f"{got_n} vs {hand_count} hand-counted ({e:.1%} off)", "pass": e <= 0.05})
+        else:
+            rows.append({"measure": "Book count", "bar": "within 5%",
+                         "result": "not measured (books.csv is empty)", "pass": False})
+        for measure, bar in (("Title identification", ">=70% of legible correct, <=3% confidently wrong"),
+                             ("Spine dimensions", "within 15% on a sample of 20"),
+                             ("Book prices", "within 25% of hand-checked, sample of 15")):
+            rows.append({"measure": measure, "bar": bar, "result": "not measured (books.csv is empty)", "pass": False})
+        return rows + _items_room_time(packet, gt_items, gt_room)
 
     # book count
-    true_n, got_n = len(gt_books), packet["totals"]["book_count"]
+    true_n, got_n = hand_count or len(gt_books), packet["totals"]["book_count"]
     e = abs(got_n - true_n) / true_n
     rows.append({"measure": "Book count", "bar": "within 5%", "result": f"{got_n} vs {true_n} true ({e:.1%} off)", "pass": e <= 0.05})
 
@@ -114,17 +132,25 @@ def evaluate(packet: dict, gt_dir: Path) -> list[dict]:
     rows.append({"measure": "Book prices", "bar": "within 25% of hand-checked, sample of 15",
                  "result": f"{ok}/{n} within 25%" + (f"; missing: {'; '.join(detail[:5])}" if detail else ""),
                  "pass": n > 0 and ok / n >= 0.8})
+    return rows + _items_room_time(packet, gt_items, gt_room)
 
+
+def _items_room_time(packet: dict, gt_items: list, gt_room: dict) -> list[dict]:
+    rows = []
     # items
-    remaining = [it["category"] for it in packet["items"]]
-    found = 0
-    for g in gt_items:
-        if g["category"] in remaining:
-            remaining.remove(g["category"])
-            found += 1
-    rows.append({"measure": "Non-book items", "bar": ">=80% found with correct category",
-                 "result": f"{found}/{len(gt_items)} found ({found / max(1, len(gt_items)):.0%}); {len(remaining)} extra detections",
-                 "pass": found / max(1, len(gt_items)) >= 0.8})
+    if not gt_items:
+        rows.append({"measure": "Non-book items", "bar": ">=80% found with correct category",
+                     "result": "not measured (items.csv is empty)", "pass": False})
+    else:
+        remaining = [it["category"] for it in packet["items"]]
+        found = 0
+        for g in gt_items:
+            if g["category"] in remaining:
+                remaining.remove(g["category"])
+                found += 1
+        rows.append({"measure": "Non-book items", "bar": ">=80% found with correct category",
+                     "result": f"{found}/{len(gt_items)} found ({found / max(1, len(gt_items)):.0%}); {len(remaining)} extra detections",
+                     "pass": found / max(1, len(gt_items)) >= 0.8})
 
     # room
     r = packet["room"]

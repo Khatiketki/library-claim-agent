@@ -1,0 +1,6 @@
+# Optional: room-size fallback from monocular metric depth (pipeline/depth_room.py, ROOM_DEPTH_PHOTOS=N).
+# CPU wheels: pip install -r requirements-depth.txt --extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.4
+torchvision>=0.19
+transformers>=4.49
+pillow

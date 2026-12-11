@@ -22,6 +22,8 @@ import cv2
 from app.config import settings
 from . import identify as identify_mod
 from . import keyframes as keyframes_mod
+from . import catalogue_size
+from . import depth_room
 from . import room as room_mod
 from . import scale as scale_mod
 from . import tracking, vision
@@ -46,9 +48,66 @@ def frame_ref(sd: SweepDir, frame: str) -> str:
 
 # ---------- measure ----------
 
+ROW_MIN_BOOKS = 3
+FACE_OUT_RATIO = 0.4  # a spine thicker than 40% of the book's height is really a cover shown face-out
+
+
+def row_fit(tracks: list[dict]) -> dict:
+    """Per (track id, frame): factor that fits upright spine boxes to their shelf row.
+
+    The vision model's spine boxes overlap their neighbours, so in one row the box widths add up to more than
+    the row is long (15-85% more on the final sweep) and every thickness comes out too big. Books standing
+    side by side cannot overlap, so each row's widths are scaled down until they add up to the row's length.
+    Relative widths are kept, so a thin comic stays thinner than a thick novel."""
+    by_frame: dict[str, list] = {}
+    for t in tracks:
+        if t["kind"] != "book":
+            continue
+        for o in t["observations"]:
+            if o["det"].get("orientation") == "vertical":
+                by_frame.setdefault(o["frame"], []).append((t["id"], o["box_px"]))
+    fit = {}
+    for frame, boxes in by_frame.items():
+        heights = sorted(b[2] - b[0] for _, b in boxes)
+        tol = 0.3 * heights[len(heights) // 2]
+        boxes.sort(key=lambda x: (x[1][0] + x[1][2]) / 2)
+        rows, cur = [], []
+        for tid, b in boxes:  # same row: vertical centres within 30% of a typical spine height
+            yc = (b[0] + b[2]) / 2
+            if cur and abs(yc - cur[-1][2]) > tol:
+                rows.append(cur)
+                cur = []
+            cur.append((tid, b, yc))
+        rows.append(cur)
+        for row in rows:
+            row.sort(key=lambda x: x[1][1])
+            widths = sorted(b[3] - b[1] for _, b, _ in row)
+            gap_split = 1.5 * widths[len(widths) // 2]
+            run = [row[0]]
+            for prev, nxt in zip(row, row[1:]):  # a wide empty gap starts a new run (another section)
+                if nxt[1][1] - prev[1][3] > gap_split:
+                    _fit_run(run, frame, fit)
+                    run = []
+                run.append(nxt)
+            _fit_run(run, frame, fit)
+    return fit
+
+
+def _fit_run(run: list, frame: str, fit: dict) -> None:
+    if len(run) < ROW_MIN_BOOKS:
+        return
+    total = sum(b[3] - b[1] for _, b, _ in run)
+    extent = max(b[3] for _, b, _ in run) - min(b[1] for _, b, _ in run)
+    factor = min(1.0, extent / total) if total > 0 else 1.0
+    for tid, _, _ in run:
+        fit[(tid, frame)] = factor
+
+
 def measure_books(tracks: list[dict], scale: dict) -> dict:
     """Spine height/thickness per book track: median over observations in frames that have scale,
-    preferring the best scale source; partially-visible observations are not used for height."""
+    preferring the best scale source; partially-visible observations are not used for height.
+    Thickness of upright books is fitted to the shelf row (row_fit) so overlapping boxes don't inflate it."""
+    fit = row_fit(tracks)
     out = {}
     for t in tracks:
         if t["kind"] != "book":
@@ -61,6 +120,7 @@ def measure_books(tracks: list[dict], scale: dict) -> dict:
             y0, x0, y1, x1 = o["box_px"]
             vertical = o["det"].get("orientation") == "vertical"
             length_px, thick_px = ((y1 - y0), (x1 - x0)) if vertical else ((x1 - x0), (y1 - y0))
+            thick_px *= fit.get((t["id"], o["frame"]), 1.0) if vertical else 1.0
             ests.append({"h": length_px / s["px_per_cm"], "t": thick_px / s["px_per_cm"], "conf": s["confidence"],
                          "src": s["source"], "full": o["det"].get("fully_in_frame", False)})
         if not ests:
@@ -69,9 +129,13 @@ def measure_books(tracks: list[dict], scale: dict) -> dict:
         top = max(e["conf"] for e in ests)
         best = [e for e in ests if e["conf"] >= top - 0.05]
         full = [e for e in best if e["full"]] or best
+        h_cm = statistics.median(e["h"] for e in full)
+        t_cm = statistics.median(e["t"] for e in best)
+        if t_cm > FACE_OUT_RATIO * h_cm:  # wider than any spine: a book displayed face-out, its cover was measured
+            t_cm = None
         out[t["id"]] = {
-            "height_cm": round(statistics.median(e["h"] for e in full), 1),
-            "thickness_cm": round(statistics.median(e["t"] for e in best), 1),
+            "height_cm": round(h_cm, 1),
+            "thickness_cm": None if t_cm is None else round(t_cm, 1),
             "scale_source": best[0]["src"],
             "scale_confidence": top,
         }
@@ -226,7 +290,9 @@ async def run(sweep_path: Path, start: str = "keyframes", country: str | None = 
             heights = {tid: r["candidate"]["height_cm"] for tid, r in ident.items()
                        if r.get("edition_confirmed") and (r.get("candidate") or {}).get("height_cm")}
             sc = scale_mod.compute(sd.root, kf["keyframes"], dets, tracks, heights, cfg.reference_object)
-            sd.save_stage("measure", {"scale": sc, "books": measure_books(tracks, sc)})
+            # published sizes for confident books (Open Library, free, cached); CATALOGUE_SIZES=0 turns it off
+            cat = await catalogue_size.sizes_for(ident, m, cfg.google_books_api_key) if os.environ.get("CATALOGUE_SIZES", "1") != "0" else {}
+            sd.save_stage("measure", {"scale": sc, "books": measure_books(tracks, sc), "catalogue": cat})
     meas = sd.stage("measure")
 
     if "events" in todo:
@@ -291,12 +357,33 @@ async def run(sweep_path: Path, start: str = "keyframes", country: str | None = 
     ordered = sorted((t for tid, t in book_tracks.items() if tid not in excluded),
                      key=lambda t: (t["segment"], *first_seen(t)))
     pos_in_shelf: Counter = Counter()
+    catalogue = meas.get("catalogue", {})
+    cal = catalogue_size.calibration([(meas["books"][tid], c) for tid, c in catalogue.items() if tid in meas["books"]])
     for t in ordered:
         tid = t["id"]
         bo = best_obs(t)
         d = bo["det"]
         r = ident.get(tid, {})
         mb = meas["books"].get(tid, {})
+        cat = catalogue.get(tid)
+        video = f"video measured {mb.get('height_cm')} x {mb.get('thickness_cm')} cm"
+        if cat and catalogue_size.agrees(mb, cat):
+            # a catalogue size that agrees with the video beats a 20-30 px spine measurement
+            mb = {"height_cm": cat["height_cm"], "thickness_cm": cat["thickness_cm"],
+                  "scale_source": f"catalogue: {cat.get('catalogue', 'Open Library')}, median of {cat['editions']} "
+                                  f"edition(s) {cat['url']}; {video}"}
+        elif mb.get("height_cm"):
+            # video measurement, corrected by the books whose catalogue size agreed (the video runs thick)
+            note = [mb.get("scale_source", "")]
+            if cal["thickness"] != 1.0 or cal["height"] != 1.0:
+                note.append(f"calibrated against {cal['books']} catalogue-sized books "
+                            f"(height /{cal['height']}, thickness /{cal['thickness']}); {video}")
+            if cat:
+                note.append(f"catalogue size {cat['height_cm']} x {cat['thickness_cm']} cm ({cat['url']}) disagrees "
+                            f"with the video, probably another edition; not used")
+            mb = {"height_cm": round(mb["height_cm"] / cal["height"], 1),
+                  "thickness_cm": None if mb.get("thickness_cm") is None else round(mb["thickness_cm"] / cal["thickness"], 1),
+                  "scale_source": "; ".join(n for n in note if n)}
         shelf = f"U{t['segment'] + 1}"
         pos_in_shelf[shelf] += 1
         b = Book(id=tid, shelf=shelf, position=pos_in_shelf[shelf], frame_ref=frame_ref(sd, bo["frame"]),
@@ -401,7 +488,20 @@ async def run(sweep_path: Path, start: str = "keyframes", country: str | None = 
                 if res.get("height_cm") and ceiling is None:
                     ceiling = res["height_cm"]
                 measured.append({**w, **res, "frame_ref": frame_ref(sd, w["frame"])})
-            sd.save_stage("room", room_mod.summarise(measured, shelving))
+            summary = room_mod.summarise(measured, shelving)
+            if summary.get("floor_area_m2") is None and depth_room.enabled_photos() > 0:
+                # no wall had a size reference: fall back to monocular metric depth on the wide wall photos
+                est = depth_room.estimate(sd.root, dets, frames, sd.root / "stages" / "depth_room.json",
+                                          depth_room.enabled_photos())
+                if est and "error" not in est:
+                    failed = summary["shape_note"]
+                    summary.update(depth_room.room_from_depth(est, len(markers)))
+                    summary["shape_note"] += f"; reference-based measurement failed: {failed}"
+                    for k in ("floor_area", "wall_area"):
+                        summary[f"{k}_ft2"] = round(summary[f"{k}_m2"] * room_mod.M2_TO_FT2, 1)
+                elif est:
+                    summary["shape_note"] += f"; depth fallback skipped: {est['error']}"
+            sd.save_stage("room", summary)
     room = Room(**sd.stage("room"))
 
     meta = sd.meta
@@ -422,7 +522,7 @@ async def run(sweep_path: Path, start: str = "keyframes", country: str | None = 
     live = sd.stage("live_metrics")
     pipe = m.to_dict()
     pipe["cost_usd"]["per_sweep_total_incl_live"] = round(pipe["cost_usd"]["total"] + ((live or {}).get("cost_usd") or {}).get("total", 0), 4)
-    packet.stage_metrics = {**pipe, "live_session": live, "excluded_by_user": ev["excluded"], "scale_frames": len(meas["scale"]["frames"]),
+    packet.stage_metrics = {**pipe, "spine_calibration": cal, "live_session": live, "excluded_by_user": ev["excluded"], "scale_frames": len(meas["scale"]["frames"]),
                             "frames_without_scale": len(meas["scale"]["frames_without_scale"])}
     write_json(sd.root / out_name, packet.model_dump())
     write_report(packet, sd.root / out_name.replace(".json", ".html").replace("claim_packet", "report"))

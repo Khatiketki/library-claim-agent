@@ -418,3 +418,91 @@ def test_short_titles_for_pricing():
     assert short_titles("Batman: Private Casebook") == []          # one word is a franchise
     assert short_titles("Bleach (3-in-1 Edition), Vol. 9") == []   # a volume is never shortened
     assert short_titles("Avatar: The High Ground Volume 3") == []
+
+
+def test_depth_room_geometry_and_areas():
+    from pipeline import depth_room
+    depth = np.full((1000, 600), 8.0)  # a wall 8 m away filling the frame
+    det = {"floor_line_y": 700, "ceiling_line_y": 300, "left_corner_x": 100, "right_corner_x": 900}
+    w = depth_room.wall_from_depth(depth, 800.0, det)
+    assert w["camera_to_wall_m"] == 8.0
+    assert w["wall_height_m"] == round(400 * 8 / 800, 2)      # 400 px tall at 8 m, f = 800 px -> 4 m
+    assert w["wall_width_m"] == round(480 * 8 / 800, 2)       # 480 px wide -> 4.8 m
+    est = {"photos": {"a": w}, "model": "m", "median": {"camera_to_wall_m": 8.0, "wall_height_m": 3.0, "wall_width_m": 4.0},
+           "half_spread": {"camera_to_wall_m": 0.05, "wall_height_m": 0.05, "wall_width_m": 0.1}}
+    r = depth_room.room_from_depth(est, 3)
+    assert r["floor_area_m2"] == 32.0
+    assert r["wall_area_m2"] == 3.0 * (4.0 + 2 * 8.0)                # three walls, open fourth side
+    assert r["confidence"] < 0.6                                     # always reviewed
+
+
+def test_depth_room_picks_only_complete_wall_views():
+    from pathlib import Path
+    from pipeline import depth_room
+    full = {"view": "wall_overview", "floor_line_y": 380, "ceiling_line_y": 120, "left_corner_x": 200, "right_corner_x": 700}
+    dets = {"a.jpg": {"room": full}, "b.jpg": {"room": {**full, "left_corner_x": None}},
+            "c.jpg": {"room": {**full, "view": "shelf_closeup"}}, "d.jpg": {"room": full}}
+    frames = [{"frame": "a.jpg", "blur": 10}, {"frame": "d.jpg", "blur": 50}]
+    assert depth_room.pick_frames(dets, frames, 5) == ["d.jpg", "a.jpg"]
+    assert depth_room.estimate(Path("."), dets, frames, Path("x.json"), 0) is None   # off by default
+
+
+def test_depth_room_shelf_gap_scale_warning():
+    from pipeline import depth_room
+    room = {"floor_line_y": 400, "ceiling_line_y": 100, "left_corner_x": 200, "right_corner_x": 700}
+    boards = [[268, 255, 273, 442], [300, 258, 305, 442], [332, 261, 337, 442],   # one section, 32/1000 apart
+              [268, 442, 273, 626], [300, 443, 305, 626],
+              [282, 0, 289, 150]]                                               # outside the far wall: ignored
+    gap_px = depth_room.shelf_gap_px(room, boards, 1920)
+    assert abs(gap_px - 32 / 1000 * 1920) < 1
+    base = {"photos": {"a": {}}, "model": "m", "median": {"camera_to_wall_m": 8.0, "wall_height_m": 3.4, "wall_width_m": 3.7},
+            "half_spread": {"camera_to_wall_m": 0.05, "wall_height_m": 0.05, "wall_width_m": 0.1}}
+    ok = depth_room.room_from_depth({**base, "shelf_gap_m": 0.33}, 3)
+    bad = depth_room.room_from_depth({**base, "shelf_gap_m": 0.46}, 3)
+    assert ok["confidence"] == depth_room.CONFIDENCE and "WARNING" not in ok["shape_note"]
+    assert bad["confidence"] == depth_room.LOW_CONFIDENCE and bad["shape_note"].startswith("WARNING")
+
+
+def test_spine_thickness_fitted_to_shelf_row():
+    """Overlapping spine boxes are shrunk so a row's thicknesses add up to the row's length; a thin book
+    stays thinner than a thick one; a separate run past a wide gap is fitted on its own."""
+    from pipeline.run import measure_books
+
+    def obs(x0, x1, y0=100, y1=310):
+        return {"frame": "f.jpg", "box_px": [y0, x0, y1, x1], "det": {"orientation": "vertical", "fully_in_frame": True}}
+
+    # 4 books in 0..100 px, boxes overlap (widths sum to 140); a lone pair far right is not fitted (< 3 books)
+    spans = [(0, 40), (25, 55), (45, 85), (70, 100), (400, 430), (431, 460)]
+    tracks = [{"id": f"t{i}", "kind": "book", "observations": [obs(*s)]} for i, s in enumerate(spans)]
+    scale_ = {"frames": {"f.jpg": {"px_per_cm": 10.0, "confidence": 0.5, "source": "test"}}}
+    m = measure_books(tracks, scale_)
+    row = [m[f"t{i}"]["thickness_cm"] for i in range(4)]
+    assert abs(sum(row) - 10.0) < 0.3          # 100 px row at 10 px/cm
+    assert row[1] < row[0]                     # 30 px box stays thinner than 40 px box
+    assert m["t4"]["thickness_cm"] == 3.0       # unfitted: raw 30 px
+    assert m["t0"]["height_cm"] == 21.0
+
+
+def test_catalogue_dimensions_parsed():
+    from pipeline.catalogue_size import confident, parse_dimensions
+    assert parse_dimensions("21 x 14 x 3 centimeters") == (21.0, 3.0)
+    assert parse_dimensions("8.25 x 5.5 x 1 inches") == (21.0, 2.5)
+    assert parse_dimensions("5.5 x 1 x 8.25 inches") == (21.0, 2.5)      # any order
+    assert parse_dimensions("21 cm") is None                             # one size is not enough
+    assert parse_dimensions("210 x 140 x 30 centimeters") is None        # implausible
+    assert confident({"status": "identified", "score": 90})
+    assert not confident({"status": "identified", "score": 100, "low_confidence": True})
+    assert not confident({"status": "identified", "score": 80})
+
+
+def test_catalogue_used_only_when_it_agrees_and_calibrates_the_rest():
+    from pipeline.catalogue_size import agrees, calibration
+    # a single-issue edition (0.9 cm) for a thick library collection disagrees with the video
+    assert not agrees({"height_cm": 27.4, "thickness_cm": 4.4}, {"height_cm": 25.9, "thickness_cm": 0.9})
+    assert agrees({"height_cm": 22.3, "thickness_cm": 3.6}, {"height_cm": 21.0, "thickness_cm": 2.1})
+    assert not agrees({"height_cm": 20.7, "thickness_cm": 3.5}, {"height_cm": 14.0, "thickness_cm": 3.2})
+    assert not agrees({"height_cm": 22.0, "thickness_cm": None}, {"height_cm": 22.0, "thickness_cm": 2.0})
+    pairs = [({"height_cm": 21.0, "thickness_cm": 2.6}, {"height_cm": 20.0, "thickness_cm": 2.0})] * 12
+    cal = calibration(pairs)
+    assert cal == {"books": 12, "height": 1.05, "thickness": 1.3}
+    assert calibration(pairs[:5])["thickness"] == 1.0          # too few books: no change

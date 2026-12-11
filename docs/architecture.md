@@ -62,6 +62,22 @@ below that line when:
    always sent to review.
 5. **Room:** the scale on each wall comes from a shelving unit of known height, then a standard 203 cm interior
    door, then the ceiling height measured on another wall.
+6. **Room fallback when no wall has a reference:** Apple Depth Pro is run on the wide photos of the far wall
+   (`pipeline/depth_room.py`, enabled with `ROOM_DEPTH_PHOTOS`). It gives depth in metres and the focal length
+   from a single photo, so metres = pixels × distance ÷ focal length. The median over several photos gives the far
+   wall's width and height; the camera-to-wall distance is taken as the room depth. Confidence 0.35, so it is
+   always reviewed. A scale check converts the far wall's shelf boards to metres: if the gap between them is outside
+   0.25-0.40 m, the room is flagged with a WARNING and confidence drops to 0.15. It takes about 3 minutes per photo on a CPU, so it is off by default and the results are
+   cached.
+
+**Spine sizes (per book, after the frame scale):**
+1. **Thickness from the row:** overlapping spine boxes are scaled down so that each shelf row's widths add up to
+   the row's length. A "thickness" over 40% of the height is a face-out cover and is left blank.
+2. **Catalogue size:** for a confidently identified book, the published size is looked up in Open Library
+   (median over the work's editions), then Google Books. It is used only when it roughly agrees with the
+   video (height within 25%, thickness 0.5-2.5x), because the catalogue may describe another edition.
+3. **Calibration:** the agreeing books give the video's bias (on the final sweep: thickness 1.25x, height 1.05x).
+   Every other book's video size is divided by it. `scale_source` on each book says which of these was used.
 
 ## Where prices come from
 
