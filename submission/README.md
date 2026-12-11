@@ -6,6 +6,7 @@
 | Demo video (unedited, 3 min 3 s, phone screen recording with sound) | `demo_video.mp4` | recorded; see notes |
 | Claim packet with frames | `final_sweep/claim_packet.json`, `final_sweep/report.html`, `final_sweep/frames/` | done |
 | Claim packet v2 (offline re-run, $0: stricter title confidence a rejected false size reference, and price fallbacks/outlier checks, a depth-model room estimate; see failure log appendix 1, 1b, 1c, 2) | `final_sweep/claim_packet_v2.json`, `final_sweep/report_v2.html` | done |
+| Same 10 books priced for a second country (UK, GBP) | `final_sweep/second_country_GB.md`, `final_sweep/claim_packet_GB.json`, `final_sweep/report_GB.html` | done |
 | Ground truth sheet | `eval/ground_truth/` (hand count, 60 titles, 20 spines, 15 prices, 28 items, tape-measured room); scores in `failure_log.md` | done |
 | One-page architecture note | `architecture.md` (detail in `architecture_appendix.md`) | done |
 | Failure log (one page) | `failure_log.md` (detail in `failure_log_appendix.md`) | done |
