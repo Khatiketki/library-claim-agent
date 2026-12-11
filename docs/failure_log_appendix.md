@@ -164,6 +164,9 @@ The original packet from the live sweep (`claim_packet.json`) fails spines (1/20
   - Still short of the bar (80% of 20 books within 15% on both). Video thickness is still noisy book to book,
     and the catalogue is not the library's copy. Tests: `test_catalogue_used_only_when_it_agrees_and_calibrates_the_rest`.
 - **Against the user's 20 tape-measured spines** (`eval/ground_truth/spine_sample_to_measure.csv`):
+  - The handwritten tape measurements, taken at the library, are photographed in
+    `eval/ground_truth/spine_notes.jpg` (height x thickness, rows 1-20 in the CSV's order). Rows 11 and 16 are
+    written as 2.3 cm tall; the book is 23 cm, as entered in the CSV.
   - v2 packet (catalogue + calibrated video): **20/20 within 15% on both axes (PASS)**, median worst-axis error 0%.
     8 of the 20 use a catalogue size; 12 use the calibrated video size.
   - The raw video measurement alone would pass **1/20**: height is good (19/20 within 15%, median 4.7%), thickness
