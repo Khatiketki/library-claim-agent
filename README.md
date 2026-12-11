@@ -61,7 +61,7 @@ Lines with no UK listing are priced from the US marketplace, converted at the EC
 
 ## How it works
 
-See [docs/architecture.md](docs/architecture.md) for the full picture. In short:
+See [docs/architecture.md](docs/architecture.md) and its [appendix](docs/architecture_appendix.md) for the full picture. In short:
 
 | Stage | Module | What decides the number |
 |---|---|---|
@@ -160,7 +160,7 @@ draws incident sketches, and an ADK graph of deterministic intake rules builds a
 
 ## Deliverables in this repo
 
-- `docs/architecture.md`: the architecture note.
-- `docs/failure_log.md`: the failure log. Fill it in from your own run.
+- `docs/architecture.md`: the one-page architecture note (detail in `docs/architecture_appendix.md`).
+- `docs/failure_log.md`: the one-page failure log (detail in `docs/failure_log_appendix.md`).
 - `eval/ground_truth_template/`: templates for the ground-truth sheet.
 - `docs/results.md`: produced by `eval.evaluate`.
