@@ -24,6 +24,7 @@ from . import identify as identify_mod
 from . import keyframes as keyframes_mod
 from . import catalogue_size
 from . import depth_room
+from . import item_merge
 from . import room as room_mod
 from . import scale as scale_mod
 from . import tracking, vision
@@ -211,7 +212,9 @@ def build_item_lines(tracks: list[dict], scale: dict, sd: SweepDir) -> list[dict
                       "material": best["det"].get("material", ""), "brand_model": brand, "frame": best["frame"],
                       "frames": t["frames"], "dims": dims, "dims_scale": s["source"] if s and dims["w"] else "",
                       "confidence": conf})
-    return lines
+    # one physical object seen on several passes is one claim line (ITEM_MERGE=0 turns this off)
+    return item_merge.merge_repeats(lines) if os.environ.get("ITEM_MERGE", "1") != "0" else \
+        [dict(ln, merged_ids=[]) for ln in lines]
 
 
 # ---------- orchestrator ----------
@@ -332,8 +335,9 @@ async def run(sweep_path: Path, start: str = "keyframes", country: str | None = 
         with m.stage("items"):
             to_price = []
             for it in item_lines:
-                kinds = {e.get("statement_type") for e in ev["by_track"].get(it["id"], [])}
-                if it["id"] in excluded or item_needs_appraisal(it["category"], kinds):
+                ids = [it["id"], *it["merged_ids"]]
+                kinds = {e.get("statement_type") for i in ids for e in ev["by_track"].get(i, [])}
+                if excluded & set(ids) or item_needs_appraisal(it["category"], kinds):
                     continue
                 q = it["brand_model"] or f"{it['description']}"
                 if it["category"] == "art":
@@ -440,15 +444,20 @@ async def run(sweep_path: Path, start: str = "keyframes", country: str | None = 
 
     # ----- assemble item lines -----
     items: list[Item] = []
+    merged_away = {}
     for it in item_lines:
-        if it["id"] in excluded:
+        ids = [it["id"], *it["merged_ids"]]
+        if excluded & set(ids):  # the policyholder excluded this object in one of its views
             continue
-        kinds = {e.get("statement_type") for e in ev["by_track"].get(it["id"], [])}
+        if it["merged_ids"]:
+            merged_away[it["id"]] = it["merged_ids"]
+        events = [e for i in ids for e in ev["by_track"].get(i, [])]
+        kinds = {e.get("statement_type") for e in events}
         item = Item(id=it["id"], category=it["category"], description=it["description"], material=it["material"],
                     brand_model=it["brand_model"], frame_ref=frame_ref(sd, it["frame"]),
                     frames_seen=[frame_ref(sd, f) for f in it["frames"]], dimensions_cm=Dimensions(**it["dims"]),
                     confidence=it["confidence"],
-                    user_notes=[f"{e.get('statement_type')}: {e.get('details', '')}" for e in ev["by_track"].get(it["id"], [])])
+                    user_notes=[f"{e.get('statement_type')}: {e.get('details', '')}" for e in events])
         reason = item_needs_appraisal(it["category"], kinds)
         agg = item_prices.get(it["id"])
         if reason:
@@ -522,7 +531,7 @@ async def run(sweep_path: Path, start: str = "keyframes", country: str | None = 
     live = sd.stage("live_metrics")
     pipe = m.to_dict()
     pipe["cost_usd"]["per_sweep_total_incl_live"] = round(pipe["cost_usd"]["total"] + ((live or {}).get("cost_usd") or {}).get("total", 0), 4)
-    packet.stage_metrics = {**pipe, "spine_calibration": cal, "live_session": live, "excluded_by_user": ev["excluded"], "scale_frames": len(meas["scale"]["frames"]),
+    packet.stage_metrics = {**pipe, "spine_calibration": cal, "items_merged": merged_away, "live_session": live, "excluded_by_user": ev["excluded"], "scale_frames": len(meas["scale"]["frames"]),
                             "frames_without_scale": len(meas["scale"]["frames_without_scale"])}
     write_json(sd.root / out_name, packet.model_dump())
     write_report(packet, sd.root / out_name.replace(".json", ".html").replace("claim_packet", "report"))

@@ -506,3 +506,26 @@ def test_catalogue_used_only_when_it_agrees_and_calibrates_the_rest():
     cal = calibration(pairs)
     assert cal == {"books": 12, "height": 1.05, "thickness": 1.3}
     assert calibration(pairs[:5])["thickness"] == 1.0          # too few books: no change
+
+
+def test_repeat_items_merged():
+    """One carpet seen 3 times is 1 line; 2 chairs seen together stay 2; a named poster never merges with a
+    generic one; a laptop on a table is a laptop, not a table."""
+    from pipeline.item_merge import merge_repeats, noun
+
+    def ln(i, desc, frames, cat="furniture"):
+        return {"id": i, "category": cat, "description": desc, "frames": frames, "confidence": 0.6}
+
+    lines = [ln("c1", "patterned carpet floor", ["f1"], "rug"), ln("c2", "patterned geometric floor rug", ["f5"], "rug"),
+             ln("c3", "Multi-colored patterned carpet floor", ["f9"], "rug"),
+             ln("ch1", "purple plastic chair", ["f1", "f2"]), ln("ch2", "purple plastic school chair", ["f2"]),
+             ln("ch3", "purple plastic chair", ["f7"]),
+             ln("p1", "poster reading BOOKS UNITE US", ["f3"], "art"), ln("p2", "Books Unite Us / Censorship Divides Us poster", ["f8"], "decor"),
+             ln("p3", "Censorship poster on wall", ["f9"], "art"), ln("p4", "wall poster", ["f4"], "art")]
+    out = {o["id"]: o for o in merge_repeats(lines)}
+    assert sum(1 for o in out.values() if noun(o["description"]) == "carpet") == 1
+    assert sum(1 for o in out.values() if noun(o["description"]) == "chair") == 2   # 2 seen together in f2
+    named = [o for o in out.values() if "unite" in o["description"].lower()]
+    assert len(named) == 1 and set(named[0]["merged_ids"]) == {"p2", "p3"} and named[0]["category"] == "art"
+    assert "p4" in out and out["p4"]["merged_ids"] == []
+    assert noun("silver laptop on wooden table") == "laptop" and noun("blue backpack on chair") == "bag"

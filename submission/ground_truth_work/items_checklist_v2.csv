@@ -1,0 +1,27 @@
+n,item_id,category,app_description,photo,REALLY IN ROOM? (y/n),correct category? (y/n),true count
+1,I0006,furniture,large wooden study table with dark metal legs,frames/f_000062.jpg,y,y,1
+2,I0010,furniture,purple plastic school chair,frames/f_000064.jpg,y,y,8 (all chairs together)
+3,I0011,furniture,purple plastic school chair,frames/f_000064.jpg,y,y,see first chair row
+4,I0007,furniture,purple plastic school chair with metal legs,frames/f_000064.jpg,y,y,see first chair row
+5,I0009,furniture,purple plastic chair,frames/f_000060.jpg,y,y,see first chair row
+6,I0121,furniture,purple plastic chair near foreground table,frames/f_000077.jpg,y,y,see first chair row
+7,I0020,furniture,purple plastic chair,frames/f_000060.jpg,y,y,see first chair row
+8,I0005,rug,patterned carpet flooring,frames/f_000032.jpg,y,y,1
+9,I0016,shelving,wooden wall bookshelf system,frames/f_000074.jpg,y,y,1
+10,I0015,shelving,wall-mounted library bookshelf units,frames/f_000001.jpg,y,y,1
+11,I0014,shelving,metal double-sided library bookshelf aisle,frames/f_000048.jpg,y,y,1
+12,I0332,shelving,metal wire book display rack,frames/f_000100.jpg,y,y,1
+13,I0371,shelving,metal wire easel / book display stand,frames/f_000099.jpg,y,y,1
+14,I0017,art,library poster reading BOOKS UNITE US,frames/f_000001.jpg,y,y,1
+15,I0018,art,large colorful wall mural of a dragon and a lion,frames/f_000077.jpg,y,y,1
+16,I0475,art,framed poster artwork above bookshelf,frames/f_000120.jpg,y,y,1
+17,I0075,art,small poster on wall,frames/f_000073.jpg,y,y,1
+18,I0050,art,poster READING IS MIND-BENDING!,frames/f_000089.jpg,y,y,1
+19,I0644,art,Medicine and War informational wall poster,frames/f_000170.jpg,y,y,1
+20,I0333,decor,TEEN BOOKS sign hanging on wall,frames/f_000096.jpg,y,y,1
+21,I0513,decor,sign poster with text NEVER MISSING NEVER FOUND,frames/f_000119.jpg,y,y,1
+22,I0958,decor,shelf label holder TEEN GRAPHIC NOVELS,frames/f_000203.jpg,y,y,1
+23,I1045,decor,grey metal bookend,frames/f_000206.jpg,y,y,1
+24,I0019,lamp,overhead fluorescent ceiling light panels,frames/f_000003.jpg,y,y,1
+25,I0013,electronics,silver laptop on wooden table,frames/f_000077.jpg,y,y,1 (owner: the person filming)
+26,I0115,textile,blue backpack on chair,frames/f_000074.jpg,y,y,1 (owner: the person filming)

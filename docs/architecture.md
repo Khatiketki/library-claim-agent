@@ -70,6 +70,9 @@ below that line when:
    0.25-0.40 m, the room is flagged with a WARNING and confidence drops to 0.15. It takes about 3 minutes per photo on a CPU, so it is off by default and the results are
    cached.
 
+**Repeat items:** detections of the same kind of object (with overlapping text, for posters and signs) are merged,
+keeping as many as were ever visible together in one frame (`pipeline/item_merge.py`).
+
 **Spine sizes (per book, after the frame scale):**
 1. **Thickness from the row:** overlapping spine boxes are scaled down so that each shelf row's widths add up to
    the row's length. A "thickness" over 40% of the height is a face-out cover and is left blank.

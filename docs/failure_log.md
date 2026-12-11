@@ -139,6 +139,38 @@
   - Still short of the bar (80% of 20 books within 15% on both). Video thickness is still noisy book to book,
     and the catalogue is not the library's copy. Tests: `test_catalogue_used_only_when_it_agrees_and_calibrates_the_rest`.
 
+### 1e. Book prices against a hand check (ground truth)
+
+- **Check:** the user looked up the new price of 15 confidently identified books on Amazon
+  (`eval/ground_truth/books.csv`, list in `price_sample_to_check.csv`).
+- **Result:** **3/15 within 25% (FAIL; the bar is 80%).** The app's prices are higher on 12 of 15, a median
+  of about 1.9x (e.g. Caraval $15.99 vs $6.28, A Monster Calls $16.59 vs $8.49).
+- **Likely cause:** the app prices from the median of eBay "new" Buy-It-Now listings. Those include sellers'
+  mark-ups and are not the cheapest new copy. Amazon's discounted price for a mass-market paperback is often
+  half that. Some of the hand-checked prices are also very low for a new print copy (Althea & Oliver $3.64,
+  Caraval $6.28), so they may be a Kindle, used or marketplace price. The format behind each price is not yet
+  confirmed.
+- **Possible fix (not done):** price from a retail list-price source (publisher or Google Books `listPrice`),
+  or use a low percentile of eBay new listings instead of the median.
+
+### 1f. The same item listed many times (fixed offline)
+
+- **What happened:** 64 item lines for one small room. The carpet appeared 8 times, the "Books Unite Us" poster 6
+  times, and there were 13 chairs. Tracking links an item only across neighbouring frames, so each time the camera
+  walked back along a wall, the same object started a new track. The items total was inflated about 2x.
+- **Fix:** `pipeline/item_merge.py`.
+  1. Group detections of the same kind of object (chair, carpet, poster, …). For objects with their own text,
+     the text must also overlap; a generic "wall poster" never merges with a named one.
+  2. Keep as many lines per group as the most members seen together in **one** frame. Chairs seen side by side
+     stay separate; a carpet is never in one photo twice.
+  3. Kept lines take over the merged ones' frames and user statements. An exclusion on any view excludes the object.
+  4. `stage_metrics.items_merged` lists what was folded in. `ITEM_MERGE=0` turns it off.
+  Test: `test_repeat_items_merged`.
+- **Result:** 64 -> **26 items**: 1 carpet, 1 table, 6 chairs, 1 mural, 3 shelving runs, 2 display racks, 1 "Books
+  Unite Us" poster, etc. Items total $2,171-$3,784 -> **$1,158-$1,976**. Books are unchanged.
+- **Limit:** the count per group is a lower bound (6 chairs, if no photo showed all of them at once). Two
+  different generic posters that are never in one photo together can be merged.
+
 ### 2. Room area not computed
 
 - **What happened (with numbers):** all three walls were marked from speech (t = 40 s, 79 s, 134 s) and a wall

@@ -1,0 +1,1304 @@
+﻿id,shelf,position,status,title,author,id_confidence,confident,spine_text_read,spine_height_cm,spine_thickness_cm,replacement_cost_usd,frame
+B0001,U1,1,unidentified,,,0,no,,26.3,3.2,,frames/f_000001.jpg@2.8s
+B0002,U1,2,unidentified,,,0,no,,23.9,2.9,,frames/f_000001.jpg@2.8s
+B0003,U1,3,unidentified,,,0,no,,17.4,,,frames/f_000001.jpg@2.8s
+B0004,U1,4,unidentified,,,0,no,,10.6,,,frames/f_000001.jpg@2.8s
+B0023,U1,5,unidentified,,,0,no,,22.4,2.2,,frames/f_000044.jpg@24.4s
+B0024,U1,6,unidentified,,,0,no,,21.8,2.2,,frames/f_000044.jpg@24.4s
+B0025,U1,7,unidentified,,,0,no,,19.5,2.4,,frames/f_000044.jpg@24.4s
+B0026,U1,8,unidentified,,,0,no,,17.6,2.4,,frames/f_000044.jpg@24.4s
+B0044,U1,9,identified,Escape from Desire,Penny Jordan,0.7,no,ESCAPE FROM,17.9,2.2,,frames/f_000087.jpg@45.8s
+B0043,U1,10,identified,The House Saphir,Marissa Meyer,1.0,yes,HOUSE SAPHIR,18.3,2.1,18.49,frames/f_000077.jpg@40.8s
+B0042,U1,11,identified,The Escape,David Baldacci,0.84,no,ESCAPE,18.9,2.3,24.49,frames/f_000073.jpg@38.7s
+B0041,U1,12,unidentified,,,0,no,,18.0,3.2,,frames/f_000064.jpg@34.4s
+B0040,U1,13,unidentified,,,0,no,,18.4,2.7,,frames/f_000064.jpg@34.4s
+B0039,U1,14,identified,The Civil War Round Table,"Civil War Round Table (Chicago, Ill.)",0.84,no,CIVIL WAR,21.4,2.2,,frames/f_000120.jpg@62.4s
+B0038,U1,15,unidentified,,,0,no,,18.6,2.7,,frames/f_000069.jpg@36.8s
+B0037,U1,16,identified,One Of Us Is Lying,"Karen M. McManus, Moisés Barcia Rodríguez, Yaʻel Akhmon",0.84,no,ONE OF US IS LYING,20.9,2.4,9.88,frames/f_000074.jpg@39.4s
+B0036,U1,17,identified,Colliding worlds,Arthur I. Miller,0.7,no,COLLIDED WORLDS,21.2,2.6,38.63,frames/f_000077.jpg@40.8s
+B0035,U1,18,unidentified,,,0,no,,21.6,2.6,,frames/f_000080.jpg@42.3s
+B0034,U1,19,identified,Broken Things: Why We Suffer,M. R. DeHaan,0.84,no,BROKEN THINGS,22.3,2.6,5.0,frames/f_000122.jpg@63.4s
+B0033,U1,20,identified,I Was Born for This,Alice Oseman,0.84,no,I WAS BORN FOR THIS,22.6,2.5,18.46,frames/f_000122.jpg@63.4s
+B0045,U1,21,unidentified,,,0,no,,19.4,3.2,,frames/f_000064.jpg@34.4s
+B0032,U1,22,unidentified,,,0,no,,20.5,3.8,,frames/f_000066.jpg@35.4s
+B0031,U1,23,unidentified,,,0,no,,20.9,3.9,,frames/f_000066.jpg@35.4s
+B0046,U1,24,unidentified,,,0,no,,22.3,3.2,,frames/f_000064.jpg@34.4s
+B0048,U1,25,unidentified,,,0,no,,22.0,3.0,,frames/f_000064.jpg@34.4s
+B0030,U1,26,identified,Ensaios Inéditos de Clare Winger Harris: Karla Marina (tradutora),Clare Winger Harris,0.84,no,WINGER,22.4,5.6,,frames/f_000069.jpg@36.8s
+B0049,U1,27,unidentified,,,0,no,,23.6,3.9,,frames/f_000066.jpg@35.4s
+B0047,U1,28,unidentified,,,0,no,,22.8,3.8,,frames/f_000064.jpg@34.4s
+B0066,U1,29,unidentified,,,0,no,,19.4,3.0,,frames/f_000066.jpg@35.4s
+B0067,U1,30,unidentified,,,0,no,,19.9,3.0,,frames/f_000066.jpg@35.4s
+B0059,U1,31,unidentified,,,0,no,,20.2,2.9,,frames/f_000066.jpg@35.4s
+B0060,U1,32,unidentified,,,0,no,,20.8,3.0,,frames/f_000066.jpg@35.4s
+B0068,U1,33,unidentified,,,0,no,,20.7,3.0,,frames/f_000066.jpg@35.4s
+B0052,U1,34,unidentified,,,0,no,,20.6,3.1,,frames/f_000066.jpg@35.4s
+B0069,U1,35,unidentified,,,0,no,,21.6,3.0,,frames/f_000066.jpg@35.4s
+B0061,U1,36,identified,The Reaper: Autobiography of One of the Deadliest Special Ops Snipers,"Nicholas Irving, Gary Brozek",0.84,no,Reaper,22.8,3.4,20.4,frames/f_000066.jpg@35.4s
+B0074,U1,37,identified,Smith,"Leon Garfield, Leon Garfield",0.84,no,Smith,20.1,,15.85,frames/f_000066.jpg@35.4s
+B0053,U1,38,unidentified,,,0,no,,20.1,3.7,,frames/f_000066.jpg@35.4s
+B0070,U1,39,unidentified,,,0,no,,23.4,4.2,,frames/f_000066.jpg@35.4s
+B0062,U1,40,unidentified,,,0,no,,22.2,3.8,,frames/f_000066.jpg@35.4s
+B0054,U1,41,unidentified,,,0,no,,20.7,3.0,,frames/f_000066.jpg@35.4s
+B0071,U1,42,unidentified,,,0,no,,22.8,4.2,,frames/f_000066.jpg@35.4s
+B0055,U1,43,unidentified,,,0,no,,20.9,3.0,,frames/f_000066.jpg@35.4s
+B0063,U1,44,identified,"Cemetery, the",D. E. Athkins,0.84,no,CEMETERY,22.5,3.8,,frames/f_000066.jpg@35.4s
+B0056,U1,45,unidentified,,,0,no,,21.6,3.2,,frames/f_000066.jpg@35.4s
+B0072,U1,46,unidentified,,,0,no,,23.7,4.0,,frames/f_000066.jpg@35.4s
+B0064,U1,47,unidentified,,,0,no,,23.1,3.8,,frames/f_000066.jpg@35.4s
+B0057,U1,48,unidentified,,,0,no,,22.2,3.2,,frames/f_000066.jpg@35.4s
+B0065,U1,49,identified,The Hate U Give,Angie Thomas,0.84,no,THE HATE U GIVE,23.4,3.6,9.99,frames/f_000066.jpg@35.4s
+B0073,U1,50,unidentified,,,0,no,,24.7,3.2,,frames/f_000066.jpg@35.4s
+B0058,U1,51,unidentified,,,0,no,,22.2,3.0,,frames/f_000066.jpg@35.4s
+B0087,U1,52,unidentified,,,0,no,,18.3,2.2,,frames/f_000080.jpg@42.3s
+B0086,U1,53,identified,With a Little Luck: A Novel,Caprice Crane,0.84,no,WITH A LITTLE LUCK,19.5,2.4,14.23,frames/f_000073.jpg@38.7s
+B0085,U1,54,identified,Free to Fall,Lauren Miller,0.84,no,FREE TO FALL,20.8,2.3,22.95,frames/f_000119.jpg@61.8s
+B0084,U1,55,unidentified,,,0,no,,18.1,2.6,,frames/f_000069.jpg@36.8s
+B0083,U1,56,identified,Dumplin',Julie Murphy,0.84,no,DUMPLIN',21.4,2.3,14.11,frames/f_000073.jpg@38.7s
+B0082,U1,57,identified,Heartstrings,"J.J. Luepke, B.J. Gordon",0.84,no,HEARTSTRINGS,21.5,2.4,24.73,frames/f_000122.jpg@63.4s
+B0081,U1,58,identified,Ballad,Maggie Stiefvater,0.84,no,BALLAD,21.4,2.4,,frames/f_000074.jpg@39.4s
+B0080,U1,59,unidentified,,,0,no,,21.6,2.2,,frames/f_000074.jpg@39.4s
+B0079,U1,60,identified,Broken Things: Why We Suffer,M. R. DeHaan,0.84,no,BROKEN THINGS,21.7,2.7,5.0,frames/f_000074.jpg@39.4s
+B0078,U1,61,unidentified,,,0,no,,21.3,2.3,,frames/f_000069.jpg@36.8s
+B0077,U1,62,unidentified,,,0,no,,22.0,,,frames/f_000069.jpg@36.8s
+B0090,U1,63,unidentified,,,0,no,,20.0,2.6,,frames/f_000069.jpg@36.8s
+B0088,U1,64,unidentified,,,0,no,,20.0,2.2,,frames/f_000069.jpg@36.8s
+B0076,U1,65,unidentified,,,0,no,,21.3,3.3,,frames/f_000069.jpg@36.8s
+B0091,U1,66,unidentified,,,0,no,,21.3,2.6,,frames/f_000069.jpg@36.8s
+B0089,U1,67,unidentified,,,0,no,,22.7,3.2,,frames/f_000069.jpg@36.8s
+B0092,U1,68,unidentified,,,0,no,,23.6,2.0,,frames/f_000069.jpg@36.8s
+B0109,U1,69,unidentified,,,0,no,,17.0,1.7,,frames/f_000071.jpg@37.9s
+B0097,U1,70,unidentified,,,0,no,,16.7,1.6,,frames/f_000071.jpg@37.9s
+B0094,U1,71,identified,Escape,Dwight R. Messimer,0.84,no,ESCAPE,17.9,1.7,25.0,frames/f_000077.jpg@40.8s
+B0110,U1,72,unidentified,,,0,no,,17.0,1.6,,frames/f_000071.jpg@37.9s
+B0098,U1,73,unidentified,,,0,no,,16.7,1.7,,frames/f_000071.jpg@37.9s
+B0099,U1,74,unidentified,,,0,no,,16.7,1.7,,frames/f_000071.jpg@37.9s
+B0100,U1,75,unidentified,,,0,no,,17.0,1.6,,frames/f_000071.jpg@37.9s
+B0101,U1,76,unidentified,,,0,no,,17.6,1.7,,frames/f_000071.jpg@37.9s
+B0102,U1,77,unidentified,,,0,no,,17.9,1.6,,frames/f_000071.jpg@37.9s
+B0103,U1,78,unidentified,,,0,no,,19.1,1.7,,frames/f_000071.jpg@37.9s
+B0111,U1,79,unidentified,,,0,no,,17.0,1.8,,frames/f_000071.jpg@37.9s
+B0104,U1,80,unidentified,,,0,no,,19.7,1.8,,frames/f_000071.jpg@37.9s
+B0095,U1,81,unidentified,,,0,no,,20.9,2.2,,frames/f_000074.jpg@39.4s
+B0105,U1,82,unidentified,,,0,no,,20.4,2.0,,frames/f_000071.jpg@37.9s
+B0112,U1,83,identified,Send Me a Sign,Tiffany Schmidt,0.84,no,Send Me A Sign,22.3,2.5,7.0,frames/f_000119.jpg@61.8s
+B0096,U1,84,unidentified,,,0,no,,21.5,2.4,,frames/f_000080.jpg@42.3s
+B0113,U1,85,identified,Send Me a Sign,Tiffany Schmidt,0.84,no,SEND ME A SIGN,21.7,2.5,7.0,frames/f_000074.jpg@39.4s
+B0106,U1,86,identified,The queen of swords,Judy Grahn,0.76,no,THE QUEEN'S SWORD,21.9,2.5,,frames/f_000073.jpg@38.7s
+B0107,U1,87,unidentified,,,0,no,A STEP INTO THE LIGHT,20.9,2.6,,frames/f_000074.jpg@39.4s
+B0108,U1,88,unidentified,,,0,no,,21.2,2.2,,frames/f_000071.jpg@37.9s
+B0118,U1,89,identified,With a Little Luck: A Novel,Caprice Crane,0.84,no,WITH A LITTLE LUCK,18.5,2.1,14.23,frames/f_000077.jpg@40.8s
+B0117,U1,90,identified,Crowns of Stars and Tides,Jenessa Ren,0.65,no,CROWN OF TIDES,20.5,,43.3,frames/f_000073.jpg@38.7s
+B0120,U1,91,unidentified,,,0,no,MINDMONSTER,23.6,3.5,,frames/f_000073.jpg@38.7s
+B0119,U1,92,identified,Fat Vampire,Johnny B. Truant,0.84,no,FAT VAMPIRE,21.0,2.2,16.59,frames/f_000120.jpg@62.4s
+B0122,U1,93,identified,House of Earth and Blood,Sarah J. Maas,1.0,yes,HOUSE OF EARTH AND BLOOD,18.9,2.0,23.71,frames/f_000087.jpg@45.8s
+B0123,U1,94,identified,Wish you were here,"Rita Mae Brown, Kate Forbes",0.84,no,WISH YOU WERE HERE,19.5,2.0,,frames/f_000087.jpg@45.8s
+B0124,U1,95,identified,Free to Fall,Lauren Miller,0.84,no,FREE TO FALL,19.9,2.0,22.95,frames/f_000087.jpg@45.8s
+B0125,U1,96,unidentified,,,0,no,,19.5,1.4,,frames/f_000074.jpg@39.4s
+B0126,U1,97,unidentified,,,0,no,,20.1,1.8,,frames/f_000080.jpg@42.3s
+B0127,U1,98,identified,A Girl Named Rosa: The True Story of Rosa Parks (American Girl: A Girl Named),Denise Lewis Patrick,1.0,yes,A GIRL NAMED ROSA,20.9,2.2,19.95,frames/f_000077.jpg@40.8s
+B0128,U1,99,unidentified,,,0,no,,20.1,1.4,,frames/f_000074.jpg@39.4s
+B0129,U1,100,identified,The Civil War Round Table,"Civil War Round Table (Chicago, Ill.)",0.84,no,CIVIL WAR,20.6,2.2,,frames/f_000087.jpg@45.8s
+B0130,U1,101,unidentified,,,0,no,,20.1,1.2,,frames/f_000074.jpg@39.4s
+B0131,U1,102,identified,The Civil War Round Table,"Civil War Round Table (Chicago, Ill.)",0.84,no,CIVIL WAR,21.4,2.1,,frames/f_000077.jpg@40.8s
+B0132,U1,103,unidentified,,,0,no,,20.9,1.6,,frames/f_000074.jpg@39.4s
+B0133,U1,104,identified,Dumplin',Julie Murphy,0.84,no,DUMPLIN',21.0,2.2,14.11,frames/f_000085.jpg@44.8s
+B0137,U1,105,identified,Can't Take That Away,Steven Salvatore,0.84,no,CAN'T TAKE THAT AWAY,21.0,2.5,14.13,frames/f_000117.jpg@60.9s
+B0138,U1,106,identified,Midnight Sun,Stephenie Meyer,1.0,yes,MIDNIGHT SUN,23.4,3.9,21.9,frames/f_000074.jpg@39.4s
+B0136,U1,107,identified,The Inheritance Games,Jennifer Lynn Barnes,1.0,yes,THE INHERITANCE GAMES,20.5,2.0,9.32,frames/f_000074.jpg@39.4s
+B0134,U1,108,unidentified,,,0,no,,23.8,3.0,,frames/f_000080.jpg@42.3s
+B0135,U1,109,unidentified,,,0,no,,22.1,2.2,,frames/f_000074.jpg@39.4s
+B0142,U1,110,unidentified,,,0,no,,19.2,1.6,,frames/f_000077.jpg@40.8s
+B0143,U1,111,unidentified,,,0,no,,19.2,2.1,,frames/f_000080.jpg@42.3s
+B0144,U1,112,unidentified,,,0,no,,19.2,2.1,,frames/f_000080.jpg@42.3s
+B0145,U1,113,unidentified,,,0,no,,19.2,2.0,,frames/f_000080.jpg@42.3s
+B0146,U1,114,unidentified,,,0,no,,19.2,1.9,,frames/f_000080.jpg@42.3s
+B0147,U1,115,unidentified,,,0,no,,19.5,2.1,,frames/f_000080.jpg@42.3s
+B0148,U1,116,unidentified,,,0,no,,19.8,1.7,,frames/f_000080.jpg@42.3s
+B0149,U1,117,unidentified,,,0,no,JAMES PATTERSON,20.0,2.1,,frames/f_000077.jpg@40.8s
+B0140,U1,118,identified,Crowntide,Alex Aster,1.0,yes,CROWNTIDE,19.2,,28.94,frames/f_000117.jpg@60.9s
+B0150,U1,119,unidentified,,,0,no,LOREST GRIMSHAW,22.6,2.0,,frames/f_000077.jpg@40.8s
+B0152,U1,120,identified,Feral,"George Monbiot, Ana Momplet Chico",0.84,no,FERAL,24.3,3.4,,frames/f_000077.jpg@40.8s
+B0141,U1,121,unidentified,,,0,no,,22.4,,,frames/f_000082.jpg@43.2s
+B0151,U1,122,identified,Off the Wall. a Content Analysis of Ewom (Word-Of-Mouth) on Vans' Facebook Community,Chris Huebner,0.7,no,ONE WORD OFF,22.8,2.6,,frames/f_000077.jpg@40.8s
+B0156,U1,123,unidentified,,,0,no,,14.9,2.4,,frames/f_000080.jpg@42.3s
+B0168,U1,124,unidentified,,,0,no,,14.5,2.3,,frames/f_000080.jpg@42.3s
+B0157,U1,125,unidentified,,,0,no,,15.5,2.2,,frames/f_000080.jpg@42.3s
+B0169,U1,126,unidentified,,,0,no,,15.2,2.3,,frames/f_000080.jpg@42.3s
+B0158,U1,127,unidentified,,,0,no,,15.5,1.8,,frames/f_000080.jpg@42.3s
+B0170,U1,128,unidentified,,,0,no,,15.2,2.4,,frames/f_000080.jpg@42.3s
+B0159,U1,129,unidentified,,,0,no,,15.8,2.0,,frames/f_000080.jpg@42.3s
+B0160,U1,130,unidentified,,,0,no,,16.1,2.4,,frames/f_000080.jpg@42.3s
+B0171,U1,131,unidentified,,,0,no,,15.2,2.2,,frames/f_000080.jpg@42.3s
+B0172,U1,132,unidentified,,,0,no,,15.5,2.3,,frames/f_000080.jpg@42.3s
+B0161,U1,133,unidentified,,,0,no,,16.4,2.2,,frames/f_000080.jpg@42.3s
+B0162,U1,134,unidentified,,,0,no,,16.4,2.6,,frames/f_000080.jpg@42.3s
+B0173,U1,135,unidentified,,,0,no,,15.8,2.2,,frames/f_000080.jpg@42.3s
+B0174,U1,136,unidentified,,,0,no,,16.1,3.0,,frames/f_000080.jpg@42.3s
+B0163,U1,137,unidentified,,,0,no,,16.4,2.6,,frames/f_000080.jpg@42.3s
+B0175,U1,138,unidentified,,,0,no,,16.7,2.9,,frames/f_000080.jpg@42.3s
+B0164,U1,139,unidentified,,,0,no,,16.4,2.8,,frames/f_000080.jpg@42.3s
+B0165,U1,140,unidentified,,,0,no,,16.4,2.6,,frames/f_000080.jpg@42.3s
+B0176,U1,141,unidentified,,,0,no,,17.0,2.9,,frames/f_000080.jpg@42.3s
+B0166,U1,142,unidentified,,,0,no,,17.0,3.0,,frames/f_000080.jpg@42.3s
+B0177,U1,143,unidentified,,,0,no,,16.4,2.6,,frames/f_000080.jpg@42.3s
+B0178,U1,144,unidentified,,,0,no,,17.3,2.6,,frames/f_000080.jpg@42.3s
+B0179,U1,145,unidentified,,,0,no,,17.3,2.6,,frames/f_000080.jpg@42.3s
+B0180,U1,146,unidentified,,,0,no,,17.0,2.6,,frames/f_000080.jpg@42.3s
+B0181,U1,147,unidentified,,,0,no,,17.0,2.9,,frames/f_000080.jpg@42.3s
+B0182,U1,148,unidentified,,,0,no,,20.1,2.0,,frames/f_000080.jpg@42.3s
+B0183,U1,149,unidentified,,,0,no,,20.4,2.0,,frames/f_000080.jpg@42.3s
+B0184,U1,150,unidentified,,,0,no,,20.4,1.9,,frames/f_000080.jpg@42.3s
+B0185,U1,151,unidentified,,,0,no,,20.7,2.2,,frames/f_000080.jpg@42.3s
+B0186,U1,152,unidentified,,,0,no,,20.9,1.9,,frames/f_000080.jpg@42.3s
+B0187,U1,153,unidentified,,,0,no,,20.7,2.0,,frames/f_000080.jpg@42.3s
+B0188,U1,154,unidentified,,,0,no,,21.2,2.2,,frames/f_000080.jpg@42.3s
+B0189,U1,155,unidentified,,,0,no,,21.9,2.2,,frames/f_000080.jpg@42.3s
+B0190,U1,156,unidentified,,,0,no,,22.2,2.2,,frames/f_000080.jpg@42.3s
+B0191,U1,157,unidentified,,,0,no,,21.9,1.9,,frames/f_000080.jpg@42.3s
+B0167,U1,158,unidentified,,,0,no,,22.2,2.6,,frames/f_000080.jpg@42.3s
+B0192,U1,159,unidentified,,,0,no,,22.5,2.1,,frames/f_000080.jpg@42.3s
+B0193,U1,160,unidentified,,,0,no,,22.5,2.5,,frames/f_000080.jpg@42.3s
+B0194,U1,161,unidentified,,,0,no,,22.5,2.5,,frames/f_000080.jpg@42.3s
+B0195,U1,162,unidentified,,,0,no,,23.0,2.6,,frames/f_000080.jpg@42.3s
+B0196,U1,163,unidentified,,,0,no,,23.4,2.7,,frames/f_000080.jpg@42.3s
+B0197,U1,164,unidentified,,,0,no,,24.0,3.0,,frames/f_000080.jpg@42.3s
+B0198,U1,165,unidentified,,,0,no,,24.3,2.7,,frames/f_000080.jpg@42.3s
+B0199,U1,166,unidentified,,,0,no,,22.0,4.5,,frames/f_000085.jpg@44.8s
+B0155,U1,167,identified,Nancy Drew,Daniella Burr,1.0,yes,NANCY DREW,22.7,2.9,,frames/f_000082.jpg@43.2s
+B0200,U1,168,identified,Romance,"Joseph Conrad, Ford Madox Ford",0.84,no,ROMANCE,17.0,,27.32,frames/f_000087.jpg@45.8s
+B0201,U1,169,unidentified,,,0,no,,20.6,6.2,,frames/f_000082.jpg@43.2s
+B0202,U1,170,identified,Find Him Where You Left Him Dead,Kristen Simmons,1.0,yes,FIND HIM WHERE YOU LEFT HIM DEAD,21.0,1.7,16.99,frames/f_000102.jpg@53.3s
+B0207,U1,171,identified,Chaos Theory,Nic Stone,1.0,yes,NIC STONE CHAOS THEORY,20.4,3.2,14.04,frames/f_000099.jpg@51.9s
+B0210,U1,172,unidentified,,,0,no,,20.7,2.7,,frames/f_000082.jpg@43.2s
+B0203,U1,173,identified,She Waits for You Beyond the Dark,Kristen Simmons,1.0,yes,SHE WAITS FOR YOU BEYOND THE DARK,20.6,2.5,18.75,frames/f_000102.jpg@53.3s
+B0211,U1,174,unidentified,,,0,no,Womxn of Color,18.0,2.4,,frames/f_000102.jpg@53.3s
+B0204,U1,175,identified,Dear Wendy,Ann Zhao,1.0,yes,Dear Wendy,20.6,2.5,16.45,frames/f_000102.jpg@53.3s
+B0208,U1,176,identified,Dear Martin,Nic Stone,0.84,no,Dear Martin,20.4,2.5,12.29,frames/f_000100.jpg@52.3s
+B0205,U1,177,identified,The Boyfriend,Freida McFadden,0.84,no,THE BOYFRIEND,22.5,2.2,12.53,frames/f_000087.jpg@45.8s
+B0209,U1,178,identified,Kill You Last,Todd Strasser,1.0,yes,kill you last,20.5,3.0,,frames/f_000102.jpg@53.3s
+B0212,U1,179,identified,Youngbloods: Impostors 4,Scott Westerfeld,0.84,no,WESTERFELD IMPOSTORS,18.2,2.8,35.47,frames/f_000099.jpg@51.9s
+B0206,U1,180,identified,The Way I Used to Be: The TikTok sensation,Amber Smith,0.84,no,THE WAY I USED TO BE,20.7,2.6,19.8,frames/f_000099.jpg@51.9s
+B0220,U1,181,unidentified,,,0,no,,9.4,,,frames/f_000085.jpg@44.8s
+B0216,U1,182,unidentified,,,0,no,,11.3,,,frames/f_000085.jpg@44.8s
+B0217,U1,183,unidentified,,,0,no,,11.5,,,frames/f_000085.jpg@44.8s
+B0221,U1,184,unidentified,,,0,no,,19.0,5.9,,frames/f_000085.jpg@44.8s
+B0218,U1,185,unidentified,,,0,no,,5.7,,,frames/f_000085.jpg@44.8s
+B0222,U1,186,identified,Chaos Theory,Nic Stone,1.0,yes,NIC STONE CHAOS THEORY,20.8,1.5,14.04,frames/f_000096.jpg@50.4s
+B0229,U1,187,identified,Places We've Never Been,Kasie West,1.0,yes,KASIE WEST Places We've Never Been,21.0,1.8,14.67,frames/f_000099.jpg@51.9s
+B0230,U1,188,identified,"Shatter City (Impostors, Book 2)",Scott Westerfeld,1.0,yes,SHATTER CITY WESTERFELD,18.0,2.3,24.4,frames/f_000100.jpg@52.3s
+B0213,U1,189,unidentified,,,0,no,L.J. SMITH,15.6,,,frames/f_000085.jpg@44.8s
+B0223,U1,190,identified,"What Are You Hungry For?: The Chopra Solution to Permanent Weight Loss, Well-Being, and Lightness of Soul","Deepak Chopra, M.D.",0.7,no,HUNGRY,20.5,2.8,13.59,frames/f_000100.jpg@52.3s
+B0215,U1,191,identified,The Way I Used to Be: The TikTok sensation,Amber Smith,0.84,no,THE WAY I USED TO BE,22.6,2.8,19.8,frames/f_000085.jpg@44.8s
+B0231,U1,192,identified,Shatter City,Jennifer Nielsen,0.84,no,SHATTER CITY,18.0,2.8,7.32,frames/f_000102.jpg@53.3s
+B0214,U1,193,identified,Ensaios Inéditos de Clare Winger Harris: Karla Marina (tradutora),Clare Winger Harris,0.84,no,WINGER,21.3,2.8,,frames/f_000096.jpg@50.4s
+B0224,U1,194,identified,In Case I Go Missing,Beth Morris,1.0,yes,IN CASE I GO MISSING,20.5,3.1,20.37,frames/f_000102.jpg@53.3s
+B0232,U1,195,unidentified,,,0,no,WHITE IN THE CHAOS STAR,18.3,2.2,,frames/f_000099.jpg@51.9s
+B0225,U1,196,identified,All My Rage: A Novel,Sabaa Tahir,1.0,yes,ALL MY RAGE,21.5,2.4,14.63,frames/f_000094.jpg@49.2s
+B0219,U1,197,unidentified,,,0,no,,11.0,,,frames/f_000085.jpg@44.8s
+B0233,U1,198,identified,Chaos Walking,Patrick Ness,0.84,no,CHAOS WALKING,18.3,2.1,17.45,frames/f_000094.jpg@49.2s
+B0226,U1,199,identified,All My Rage: A Novel,Sabaa Tahir,1.0,yes,SABAA TAHIR ALL MY RAGE,20.7,2.7,14.63,frames/f_000099.jpg@51.9s
+B0234,U1,200,identified,Let me list the ways,Sarah White,1.0,yes,LET ME LIST THE WAYS,18.5,2.5,16.73,frames/f_000102.jpg@53.3s
+B0235,U1,201,identified,Heiress Takes All,"Emily Wibberley, Austin Siegemund-Broka",1.0,yes,HEIRESS TAKES ALL,18.5,2.5,12.98,frames/f_000100.jpg@52.3s
+B0227,U1,202,identified,A Reaper at the Gates,Sabaa Tahir,1.0,yes,REAPER AT THE GATES,20.8,3.0,19.81,frames/f_000100.jpg@52.3s
+B0236,U1,203,unidentified,,,0,no,,22.3,2.4,,frames/f_000085.jpg@44.8s
+B0228,U1,204,identified,A torch against the night,Sabaa Tahir,1.0,yes,A TORCH AGAINST THE NIGHT,24.0,3.7,17.53,frames/f_000096.jpg@50.4s
+B0240,U1,205,unidentified,,,0,no,,17.6,2.6,,frames/f_000087.jpg@45.8s
+B0262,U1,206,unidentified,,,0,no,,14.9,2.6,,frames/f_000087.jpg@45.8s
+B0241,U1,207,unidentified,,,0,no,,17.6,2.6,,frames/f_000087.jpg@45.8s
+B0242,U1,208,unidentified,,,0,no,,18.0,2.4,,frames/f_000087.jpg@45.8s
+B0243,U1,209,unidentified,,,0,no,,18.0,3.2,,frames/f_000087.jpg@45.8s
+B0244,U1,210,unidentified,,,0,no,,18.0,2.9,,frames/f_000087.jpg@45.8s
+B0245,U1,211,unidentified,,,0,no,,18.0,2.9,,frames/f_000087.jpg@45.8s
+B0246,U1,212,unidentified,,,0,no,,18.0,3.5,,frames/f_000087.jpg@45.8s
+B0247,U1,213,unidentified,,,0,no,,18.0,3.5,,frames/f_000087.jpg@45.8s
+B0248,U1,214,unidentified,,,0,no,,18.0,,,frames/f_000087.jpg@45.8s
+B0263,U1,215,unidentified,,,0,no,,18.3,2.5,,frames/f_000087.jpg@45.8s
+B0296,U1,216,identified,Gallant,V. E. Schwab,0.84,no,GALLANT,18.0,3.7,22.41,frames/f_000087.jpg@45.8s
+B0264,U1,217,unidentified,,,0,no,,18.3,2.6,,frames/f_000087.jpg@45.8s
+B0265,U1,218,unidentified,,,0,no,,18.3,2.2,,frames/f_000087.jpg@45.8s
+B0266,U1,219,unidentified,,,0,no,,18.3,2.2,,frames/f_000087.jpg@45.8s
+B0267,U1,220,unidentified,,,0,no,,18.6,2.2,,frames/f_000087.jpg@45.8s
+B0249,U1,221,unidentified,,,0,no,,19.3,2.5,,frames/f_000087.jpg@45.8s
+B0268,U1,222,unidentified,,,0,no,,18.6,2.2,,frames/f_000087.jpg@45.8s
+B0269,U1,223,unidentified,,,0,no,,18.6,2.3,,frames/f_000087.jpg@45.8s
+B0270,U1,224,unidentified,,,0,no,,18.9,2.2,,frames/f_000087.jpg@45.8s
+B0271,U1,225,unidentified,,,0,no,,19.3,2.2,,frames/f_000087.jpg@45.8s
+B0272,U1,226,unidentified,,,0,no,,19.3,2.2,,frames/f_000087.jpg@45.8s
+B0250,U1,227,unidentified,,,0,no,,20.0,2.5,,frames/f_000087.jpg@45.8s
+B0273,U1,228,unidentified,,,0,no,,19.6,2.1,,frames/f_000087.jpg@45.8s
+B0274,U1,229,unidentified,,,0,no,,19.6,2.2,,frames/f_000087.jpg@45.8s
+B0275,U1,230,unidentified,,,0,no,FORGET GRAVITY,19.6,2.1,,frames/f_000087.jpg@45.8s
+B0251,U1,231,unidentified,,,0,no,FAITED,20.7,2.4,,frames/f_000087.jpg@45.8s
+B0276,U1,232,unidentified,,,0,no,,20.0,2.1,,frames/f_000087.jpg@45.8s
+B0252,U1,233,unidentified,,,0,no,,21.0,2.2,,frames/f_000087.jpg@45.8s
+B0277,U1,234,unidentified,,,0,no,,20.3,2.2,,frames/f_000087.jpg@45.8s
+B0253,U1,235,unidentified,,,0,no,,20.7,2.5,,frames/f_000087.jpg@45.8s
+B0278,U1,236,identified,Dodger,Terry Pratchett,0.84,no,DODGER,20.3,2.1,18.23,frames/f_000087.jpg@45.8s
+B0254,U1,237,unidentified,,,0,no,,20.7,2.4,,frames/f_000087.jpg@45.8s
+B0279,U1,238,unidentified,,,0,no,,20.3,2.1,,frames/f_000087.jpg@45.8s
+B0280,U1,239,unidentified,,,0,no,,20.7,2.2,,frames/f_000087.jpg@45.8s
+B0255,U1,240,unidentified,,,0,no,,21.0,2.7,,frames/f_000087.jpg@45.8s
+B0281,U1,241,unidentified,,,0,no,,21.0,2.2,,frames/f_000087.jpg@45.8s
+B0256,U1,242,unidentified,,,0,no,,21.7,2.2,,frames/f_000087.jpg@45.8s
+B0282,U1,243,unidentified,,,0,no,,20.7,2.1,,frames/f_000087.jpg@45.8s
+B0257,U1,244,identified,The Inner Side,,1.0,yes,THE INNER SIDE,22.4,3.1,20.14,frames/f_000087.jpg@45.8s
+B0283,U1,245,unidentified,,,0,no,SECRET RESCUE DOGS,21.0,2.1,,frames/f_000087.jpg@45.8s
+B0258,U1,246,identified,Broken Rainbow,Renae Manigault,0.84,no,BROKEN RAINBOW,21.7,2.6,,frames/f_000087.jpg@45.8s
+B0284,U1,247,unidentified,,,0,no,THE INNER BOY,21.0,2.2,,frames/f_000087.jpg@45.8s
+B0285,U1,248,identified,The Outsider,Stephen King,0.84,no,THE OUTSIDER,21.3,2.3,18.4,frames/f_000087.jpg@45.8s
+B0259,U1,249,unidentified,,,0,no,,21.5,2.2,,frames/f_000092.jpg@48.3s
+B0286,U1,250,identified,Caught in the Cross Fire,Robert Field,0.7,no,CAUGHT IN THE CROSS,21.3,2.3,,frames/f_000087.jpg@45.8s
+B0260,U1,251,unidentified,,,0,no,A VOICE BORN FOR THE,21.5,2.3,,frames/f_000087.jpg@45.8s
+B0287,U1,252,identified,Fat Vampire,Johnny B. Truant,0.84,no,FAT VAMPIRE,22.0,2.3,16.59,frames/f_000087.jpg@45.8s
+B0297,U1,253,unidentified,,,0,no,MINDMORE,24.0,4.0,,frames/f_000087.jpg@45.8s
+B0288,U1,254,unidentified,,,0,no,,22.0,2.5,,frames/f_000087.jpg@45.8s
+B0261,U1,255,identified,nancy drew the case of vanishing veil,,0.7,no,NANCY DREW The Case,21.5,2.3,10.08,frames/f_000087.jpg@45.8s
+B0289,U1,256,identified,Sound of Foot Steps2,Jae And Hekyu Lee,0.7,no,Sound of Foot,22.4,2.6,,frames/f_000087.jpg@45.8s
+B0238,U1,257,identified,Vampire Diaries,Lisa Jane Smith,0.95,yes,L. J. SMITH Vampire Diaries,21.8,,16.39,frames/f_000100.jpg@52.3s
+B0239,U1,258,unidentified,,,0,no,,29.8,,,frames/f_000087.jpg@45.8s
+B0290,U1,259,identified,"When You See Him, Know That's All Me",Caleigh Blue,0.7,no,YOU ALL ME,21.2,2.6,21.37,frames/f_000102.jpg@53.3s
+B0291,U1,260,identified,First Sight: First Sight to Have and to Hold Love at First Sight GIFT Jornal Netbook for Women,First Sight salih gift book,0.84,no,LOVE AT FIRST SIGHT,21.1,2.2,9.17,frames/f_000102.jpg@53.3s
+B0292,U1,261,identified,Poison for Breakfast,Lemony Snicket,1.0,yes,POISON FOR BREAKFAST,21.1,3.0,17.26,frames/f_000099.jpg@51.9s
+B0293,U1,262,identified,We Used to Be Friends,Marcy Campbell,0.84,no,WE USED TO BE FRIENDS,21.1,2.1,18.64,frames/f_000102.jpg@53.3s
+B0294,U1,263,identified,We Used to Be Friends,Marcy Campbell,0.84,no,WE USED TO BE FRIENDS,21.2,2.4,18.64,frames/f_000099.jpg@51.9s
+B0295,U1,264,identified,Sway: The Irresistible Pull of Irrational Behavior,"Ori Brafman, Rom Brafman",0.84,no,SWAY,20.9,2.3,17.43,frames/f_000099.jpg@51.9s
+B0299,U1,265,unidentified,,,0,no,,18.9,,,frames/f_000089.jpg@46.8s
+B0300,U1,266,unidentified,,,0,no,,18.7,4.2,,frames/f_000089.jpg@46.8s
+B0306,U1,267,identified,"The Case of the Missing Marquess (Enola Holmes, #1)",Nancy Springer,0.84,no,ENOLA HOLMES NANCY SPRINGER,20.9,2.2,19.89,frames/f_000100.jpg@52.3s
+B0330,U1,268,identified,Cemetery Boys,Aiden Thomas,0.84,no,CEMETERY BOYS,20.5,1.9,17.93,frames/f_000100.jpg@52.3s
+B0302,U1,269,identified,Queen of Air and Darkness,Cassandra Clare,1.0,yes,Queen of Air and Darkness CASSANDRA CLARE THE DARK ARTIFICES,25.4,,22.47,frames/f_000100.jpg@52.3s
+B0307,U1,270,unidentified,,,0,no,CLANGING COFFIN,20.9,2.2,,frames/f_000102.jpg@53.3s
+B0329,U1,271,identified,Cemetery Boys,Aiden Thomas,0.84,no,CEMETERY BOYS,20.5,2.6,17.93,frames/f_000096.jpg@50.4s
+B0308,U1,272,identified,Don't You Wish,Roxanne St. Claire,0.84,no,DON'T YOU WISH,21.0,2.6,4.22,frames/f_000099.jpg@51.9s
+B0328,U1,273,identified,Concrete Rose,Angie Thomas,0.84,no,CONCRETE ROSE,20.5,2.6,15.53,frames/f_000096.jpg@50.4s
+B0309,U1,274,identified,They All Fall Down,Cat Hogan,0.84,no,THEY ALL FALL DOWN,21.0,2.5,30.49,frames/f_000099.jpg@51.9s
+B0310,U1,275,identified,Faking Normal,Courtney C. Stevens,0.84,no,faking normal,21.0,2.5,17.02,frames/f_000102.jpg@53.3s
+B0311,U1,276,identified,"Call Down the Hawk (The Dreamer Trilogy, Book 1)",Maggie Stiefvater,0.84,no,Call Down the Hawk,21.1,2.8,21.56,frames/f_000100.jpg@52.3s
+B0326,U1,277,identified,On the Come Up,Angie Thomas,0.84,no,ON THE COME UP,20.6,2.7,13.19,frames/f_000099.jpg@51.9s
+B0303,U1,278,unidentified,,,0,no,OSHIRO CATCH THE LIGHT,21.9,,,frames/f_000100.jpg@52.3s
+B0312,U1,279,identified,Mister Impossible (Dreamer Trilogy #2) EBOOK,Maggie Stiefvater,0.84,no,MISTER IMPOSSIBLE,21.2,2.6,16.95,frames/f_000100.jpg@52.3s
+B0313,U1,280,identified,Greywaren (The Dreamer Trilogy #3) (ebook),Maggie Stiefvater,0.84,no,GREYWAREN,21.3,2.6,,frames/f_000100.jpg@52.3s
+B0327,U1,281,identified,Birdbox: Level E,"Grant McGovern, Glasgow (Scotland). Education Services",0.84,no,BIRDBOX,20.6,2.7,,frames/f_000099.jpg@51.9s
+B0314,U1,282,identified,The Raven Boys,Maggie Stiefvater,1.0,yes,THE RAVEN BOYS,21.0,2.1,16.16,frames/f_000100.jpg@52.3s
+B0315,U1,283,identified,"Blue Lily, Lily Blue",Maggie Stiefvater,0.84,no,"BLUE LILY, LILY BLUE",21.3,3.0,16.54,frames/f_000100.jpg@52.3s
+B0316,U1,284,identified,The Raven King,Maggie Stiefvater,0.84,no,THE RAVEN KING,21.3,3.1,18.45,frames/f_000100.jpg@52.3s
+B0301,U1,285,identified,Viva Lola Espinoza,Ella Cerón,1.0,yes,VIVA LOLA ESPINOZA! Cerón,20.8,,13.57,frames/f_000100.jpg@52.3s
+B0317,U1,286,identified,Can You Keep a Secret?,Robert Lawrence Stine,0.95,yes,CAN YOU KEEP A SECRET? R. L. STINE,21.8,2.5,15.64,frames/f_000100.jpg@52.3s
+B0318,U1,287,identified,Fear Street Novel - The Dead Boyfriend,Robert Lawrence Stine,0.91,yes,dead boyfriend R. L. STINE,21.4,2.3,16.05,frames/f_000100.jpg@52.3s
+B0304,U1,288,identified,Stateless,Elizabeth Wein,1.0,yes,STATELESS ELIZABETH WEIN,19.7,,14.61,frames/f_000102.jpg@53.3s
+B0319,U1,289,identified,Fear Street Novel - Don't Stay Up Late,"Robert Lawrence Stine, Brittany Pressley",0.92,yes,DON'T STAY UP LATE R. L. STINE,21.4,2.4,19.11,frames/f_000100.jpg@52.3s
+B0320,U1,290,identified,Fear Street Novel - Give Me a K-I-L-L,Robert Lawrence Stine,0.95,yes,Give Me a K-I-L-L R. L. STINE,21.4,2.5,31.89,frames/f_000100.jpg@52.3s
+B0331,U1,291,identified,Pandemic,Lisa Jackson,0.84,no,PANDEMIC,20.8,2.8,18.45,frames/f_000099.jpg@51.9s
+B0321,U1,292,identified,Fear Street Novel - The Lost Girl,Robert Lawrence Stine,0.81,no,THE LOST GIRL R. L. STINE,21.4,2.6,18.46,frames/f_000100.jpg@52.3s
+B0322,U1,293,identified,The Lost Girl: A Fear Street Novel,R. L. Stine,1.0,yes,THE LOST GIRL R.L. STINE,21.9,2.6,18.46,frames/f_000102.jpg@53.3s
+B0323,U1,294,identified,Jo & Laurie,"Melissa De La Cruz, Margaret Stohl",1.0,yes,JO&LAURIE,21.5,2.5,19.75,frames/f_000096.jpg@50.4s
+B0324,U1,295,identified,Jo & Laurie,"Margaret Stohl, Melissa de la Cruz",1.0,yes,JO & LAURIE,21.1,2.6,19.75,frames/f_000100.jpg@52.3s
+B0325,U1,296,identified,The Secret Princess,Jessica Hart,0.84,no,SECRET PRINCESS,21.7,3.2,,frames/f_000100.jpg@52.3s
+B0305,U1,297,unidentified,,,0,no,THE LOST DREAMER LISSETTE HUERTA,22.7,,,frames/f_000094.jpg@49.2s
+B0354,U1,298,identified,P.S.I Like You,Kasie West,1.0,yes,KASIE WEST P.S. I Like You,17.5,2.2,17.63,frames/f_000099.jpg@51.9s
+B0335,U1,299,identified,The Boyfriend,Freida McFadden,0.84,no,THE BOYFRIEND,20.9,2.2,12.53,frames/f_000102.jpg@53.3s
+B0334,U1,300,unidentified,,,0,no,,22.9,,,frames/f_000096.jpg@50.4s
+B0336,U1,301,identified,"Birds in Legend, Fable and Folklore: Exploring the Symbolic World of Winged Mythical Beings",Ernest Ingersoll,0.7,no,WINGED,21.2,3.0,22.48,frames/f_000100.jpg@52.3s
+B0355,U1,302,identified,Chaos Walking,"Cole, nono nadir",0.84,no,CHAOS WALKING,17.8,2.2,,frames/f_000102.jpg@53.3s
+B0356,U1,303,identified,Heiress Takes All,"Emily Wibberley, Austin Siegemund-Broka",1.0,yes,HEIRESS TAKES ALL,18.2,1.9,12.98,frames/f_000102.jpg@53.3s
+B0337,U1,304,unidentified,,,0,no,A SKY IN MULTICOLOR,20.4,2.5,,frames/f_000102.jpg@53.3s
+B0357,U1,305,identified,The Setting Sun,Osamu Dazai,0.84,no,Setting Sun,18.2,2.9,18.49,frames/f_000102.jpg@53.3s
+B0358,U1,306,identified,She Gets the Girl,"Rachael Lippincott, Alyson Derrick",1.0,yes,She gets the girl,17.8,2.0,15.27,frames/f_000102.jpg@53.3s
+B0359,U1,307,identified,Parachutes,John V. Mumma,0.84,no,PARACHUTES,18.5,2.6,,frames/f_000100.jpg@52.3s
+B0338,U1,308,identified,The Hate U Give: A Printz Honor Winner,Angie Thomas,0.84,no,THE HATE U GIVE ANGIE THOMAS,20.7,2.7,11.68,frames/f_000099.jpg@51.9s
+B0360,U1,309,identified,"Iron Men, Iron Will: The Nineteenth Indiana Regiment of the Iron Brigade",Craig L. Dunn,0.84,no,THE IRON WILL,18.6,2.7,,frames/f_000100.jpg@52.3s
+B0339,U1,310,identified,Little monsters. Ediz. italiana,Kara Thomas,1.0,yes,KARA THOMAS LITTLE MONSTERS,20.7,2.5,43.55,frames/f_000099.jpg@51.9s
+B0361,U1,311,identified,Love Decided,Shyla Starr,1.0,yes,Love Decided,18.5,2.2,16.09,frames/f_000099.jpg@51.9s
+B0362,U1,312,identified,Everything for Everyone,"M. E. O’Brien, Eman Abdelhadi",0.84,no,EVERYTHING EVERYONE,18.5,2.2,22.52,frames/f_000099.jpg@51.9s
+B0363,U1,313,identified,Everything for Everyone,"M. E. O’Brien, Eman Abdelhadi",0.84,no,EVERYTHING EVERYONE,18.5,2.3,22.52,frames/f_000099.jpg@51.9s
+B0340,U1,314,identified,The Lost Art of Keeping Secrets,Eva Rice,0.75,no,the art of secret keeping,20.7,2.8,22.76,frames/f_000100.jpg@52.3s
+B0364,U1,315,identified,Instructions for Dancing,Nicola Yoon,0.84,no,INSTRUCTIONS FOR DANCING,18.5,2.3,14.79,frames/f_000099.jpg@51.9s
+B0365,U1,316,identified,Instructions for Dancing,Nicola Yoon,0.84,no,INSTRUCTIONS FOR DANCING,18.5,2.4,14.79,frames/f_000099.jpg@51.9s
+B0341,U1,317,unidentified,,,0,no,THOMAS SIMON THE MOON RIDER,20.7,2.7,,frames/f_000099.jpg@51.9s
+B0366,U1,318,identified,The Sun Is Also a Star,Nicola Yoon,0.84,no,THE SUN IS ALSO A STAR,18.5,2.5,12.0,frames/f_000099.jpg@51.9s
+B0342,U1,319,identified,This Day Changes Everything,Edward Underhill,1.0,yes,THIS DAY CHANGES EVERYTHING,20.7,1.8,19.91,frames/f_000102.jpg@53.3s
+B0367,U1,320,unidentified,,,0,no,AND THE RIVER DRAGS ME DOWN,18.5,2.5,,frames/f_000102.jpg@53.3s
+B0343,U1,321,identified,This Day Changes Everything,Edward Underhill,1.0,yes,THIS DAY CHANGES EVERYTHING,20.7,2.0,19.91,frames/f_000099.jpg@51.9s
+B0344,U1,322,identified,Kiss me again,Rachel Vail,1.0,yes,VAIL Kiss me again,20.7,2.1,12.61,frames/f_000099.jpg@51.9s
+B0368,U1,323,identified,Bridge of Clay,Markus Zusak,1.0,yes,bridge of clay markus zusak,24.0,4.1,17.27,frames/f_000100.jpg@52.3s
+B0345,U1,324,unidentified,,,0,no,VAIL IF I LIE,20.7,2.4,,frames/f_000099.jpg@51.9s
+B0369,U1,325,identified,Bridge of Clay,Markus Zusak,1.0,yes,markus zusak bridge of clay,24.0,4.1,17.27,frames/f_000099.jpg@51.9s
+B0346,U1,326,identified,Falling for Forever,Melissa Chambers,0.7,no,Fall for Forever,20.7,2.5,,frames/f_000099.jpg@51.9s
+B0347,U1,327,identified,Pandemic,Lisa Jackson,0.84,no,PANDEMIC,20.9,3.0,18.45,frames/f_000096.jpg@50.4s
+B0348,U1,328,identified,Haunted,Chuck Palahniuk,0.84,no,HAUNTED,20.9,3.0,17.76,frames/f_000099.jpg@51.9s
+B0349,U1,329,identified,My Heart and Other Black Holes,Jasmine Warga,1.0,yes,MY HEART AND OTHER BLACK,22.0,2.7,14.41,frames/f_000099.jpg@51.9s
+B0350,U1,330,identified,The Blonde Dies First,Joelle Wellington,1.0,yes,THE BLONDE DIES FIRST,21.0,3.0,16.8,frames/f_000102.jpg@53.3s
+B0351,U1,331,identified,Her Good Side,Rebekah Weatherspoon,1.0,yes,HER GOOD SIDE,21.6,2.5,13.24,frames/f_000099.jpg@51.9s
+B0352,U1,332,identified,The Blonde Dies First,Joelle Wellington,1.0,yes,THE BLONDE DIES FIRST,21.0,3.0,16.8,frames/f_000100.jpg@52.3s
+B0353,U1,333,unidentified,,,0,no,RIPPER CODES AND CONSPIRACIES,21.7,2.6,,frames/f_000099.jpg@51.9s
+B0373,U1,334,identified,Angela's Ashes,Frank McCourt,0.7,no,ASHES,20.8,2.6,13.01,frames/f_000100.jpg@52.3s
+B0377,U1,335,identified,What Souls Are Made Of: A Wuthering Heights Remix,Tasha Suri,1.0,yes,WHAT SOULS ARE MADE OF,20.7,2.5,13.28,frames/f_000102.jpg@53.3s
+B0376,U1,336,identified,We Used to Be Friends,Marcy Campbell,0.84,no,WE USED TO BE FRIENDS,21.2,1.8,18.64,frames/f_000102.jpg@53.3s
+B0378,U1,337,identified,The Blonde Dies First,Joelle Wellington,1.0,yes,THE BLONDE DIES FIRST,21.0,3.0,16.8,frames/f_000102.jpg@53.3s
+B0405,U2,1,identified,An Arrow to the Moon,Emily X.R. Pan,1.0,yes,AN ARROW TO THE MOON,19.9,3.0,20.59,frames/f_000122.jpg@63.4s
+B0436,U2,2,identified,If Anything Happens to Me,Luanne Rice,1.0,yes,IF ANYTHING HAPPENS TO ME,19.7,1.9,19.65,frames/f_000117.jpg@60.9s
+B0455,U2,3,identified,Gallant,V. E. Schwab,0.84,no,GALLANT,19.2,2.4,22.41,frames/f_000117.jpg@60.9s
+B0406,U2,4,unidentified,,,0,no,WHAT'S EATING ANIE CHOW?,19.9,2.8,,frames/f_000119.jpg@61.8s
+B0382,U2,5,identified,Escape,Dwight R. Messimer,0.84,no,ESCAPE,20.9,2.8,25.0,frames/f_000120.jpg@62.4s
+B0437,U2,6,unidentified,,,0,no,THE DESOLATIONS OF DEVILS ACADEMY,19.9,3.0,,frames/f_000119.jpg@61.8s
+B0383,U2,7,unidentified,,,0,no,THE HOUSE SAPPHIR,22.9,2.9,,frames/f_000122.jpg@63.4s
+B0407,U2,8,unidentified,,,0,no,The Anatomist's Guide to Raising the Dead,19.9,2.6,,frames/f_000119.jpg@61.8s
+B0456,U2,9,identified,Firekeeper's Daughter,Angeline Boulley,0.84,no,FIREKEEPER'S DAUGHTER,19.6,2.3,14.96,frames/f_000117.jpg@60.9s
+B0438,U2,10,identified,Extraordinary Disappointments of Leopold Berry 9-Copy Floor Display W RISER,Ransom Riggs,0.7,no,LEOPOLD BERRY,20.0,2.7,,frames/f_000119.jpg@61.8s
+B0408,U2,11,identified,My Sister's Wedding,READ Educational Trust (South Africa),0.76,no,MY SISTER'S INDIAN WEDDING,19.8,2.9,,frames/f_000119.jpg@61.8s
+B0439,U2,12,identified,Hollow City: The Graphic Novel: The Second Novel of Miss Peregrine's Peculiar Children,Ransom Riggs,0.84,no,HOLLOW CITY,20.0,2.9,12.87,frames/f_000119.jpg@61.8s
+B0409,U2,13,identified,Sleepless in Dubai,Sajni Patel,1.0,yes,Sleepless in Dubai,19.8,2.8,15.55,frames/f_000119.jpg@61.8s
+B0457,U2,14,unidentified,,,0,no,LOVE LETTERS FOR JOY,19.8,2.4,,frames/f_000117.jpg@60.9s
+B0410,U2,15,identified,Revived,Cat Patrick,0.84,no,REVIVED,19.8,2.6,20.59,frames/f_000119.jpg@61.8s
+B0458,U2,16,unidentified,,,0,no,SEGURA NIGHTMARES AND SUBURBS,19.9,2.3,,frames/f_000119.jpg@61.8s
+B0411,U2,17,identified,City of the Dead: a Maximum Ride Novel: (Hawk 2),James Patterson,1.0,yes,JAMES PATTERSON CITY OF THE DEAD,19.8,2.2,20.09,frames/f_000119.jpg@61.8s
+B0385,U2,18,identified,Beating Heart Baby,Lio Min,1.0,yes,BEATING HEART BABY,20.7,2.6,15.3,frames/f_000120.jpg@62.4s
+B0440,U2,19,identified,A Map of Days,Ransom Riggs,0.84,no,A MAP OF DAYS,20.8,2.6,16.59,frames/f_000119.jpg@61.8s
+B0459,U2,20,unidentified,,,0,no,NIGHTMARES AND SUITCASES,20.1,2.6,,frames/f_000120.jpg@62.4s
+B0460,U2,21,unidentified,,,0,no,RITA SEPETYS FOUNTAINS OF SILENCE,20.2,2.5,,frames/f_000119.jpg@61.8s
+B0441,U2,22,unidentified,,,0,no,THE DESOLATION OF DEVILS ACADEMY,20.8,2.5,,frames/f_000119.jpg@61.8s
+B0412,U2,23,identified,Hawk,James Patterson,1.0,yes,JAMES PATTERSON HAWK,20.6,2.7,15.0,frames/f_000120.jpg@62.4s
+B0461,U2,24,identified,Famous in Love,Rebecca Serle,1.0,yes,FAMOUS IN LOVE,20.5,3.0,20.59,frames/f_000119.jpg@61.8s
+B0442,U2,25,identified,She Who Became the Sun,Shelley Parker-Chan,1.0,yes,She Who Became the Sun,21.8,2.2,19.61,frames/f_000119.jpg@61.8s
+B0386,U2,26,identified,A Girl Named Digit,Annabel Monaghan,1.0,yes,A GIRL NAMED DIGIT,22.0,2.1,21.04,frames/f_000120.jpg@62.4s
+B0413,U2,27,identified,Hawk,James Patterson,1.0,yes,JAMES PATTERSON HAWK,19.8,2.2,15.0,frames/f_000119.jpg@61.8s
+B0462,U2,28,identified,I'll See You in My Dreams (Hell Yeah! Book 8),Sable Hunter,0.7,no,I'll Yeah,20.2,2.2,,frames/f_000117.jpg@60.9s
+B0443,U2,29,identified,Almost There,Vivienne Behrens,0.84,no,Almost There,20.0,2.4,58.49,frames/f_000122.jpg@63.4s
+B0387,U2,30,identified,In the Realm of Hungry Ghosts,Gabor Maté,0.7,no,Realm of,21.1,2.1,23.09,frames/f_000120.jpg@62.4s
+B0414,U2,31,identified,Faking Perfect,Rebecca Phillips,1.0,yes,FAKING PERFECT,21.0,1.7,7.99,frames/f_000120.jpg@62.4s
+B0463,U2,32,unidentified,,,0,no,"Oh Yeah, No",20.6,2.4,,frames/f_000119.jpg@61.8s
+B0415,U2,33,identified,Faking Perfect,Rebecca Phillips,1.0,yes,FAKING PERFECT,21.0,1.7,7.99,frames/f_000119.jpg@61.8s
+B0464,U2,34,identified,Youngblood,Sasha Laurens,0.84,no,YOUNGBLOOD,20.4,2.1,15.66,frames/f_000119.jpg@61.8s
+B0444,U2,35,unidentified,,,0,no,THIRD DAY CHARM,19.7,1.9,,frames/f_000122.jpg@63.4s
+B0416,U2,36,identified,Shatter,John Farris,0.84,no,SHATTER,20.0,2.4,,frames/f_000119.jpg@61.8s
+B0389,U2,37,identified,Althea & Oliver,Cristina Moracho,1.0,yes,ALTHEA & OLIVER,21.0,2.5,11.4,frames/f_000117.jpg@60.9s
+B0445,U2,38,identified,I'd Rather Burn Than Bloom,Shannon C. F. Rogers,1.0,yes,I'd Rather Burn Than,20.4,2.3,15.62,frames/f_000119.jpg@61.8s
+B0417,U2,39,identified,Burn Our Bodies Down,Rory Power,1.0,yes,burn our bodies down,21.0,1.8,13.58,frames/f_000119.jpg@61.8s
+B0446,U2,40,identified,Carry On,Rainbow Rowell,0.84,no,CARRY ON,20.4,2.8,16.92,frames/f_000122.jpg@63.4s
+B0418,U2,41,identified,Summary of Anatomy : a Love Story by Dana Schwartz,Nita Graham,0.7,no,ANATOMY A LOVE STORY,20.1,2.2,13.5,frames/f_000120.jpg@62.4s
+B0390,U2,42,unidentified,,,0,no,ALYTHEA & OLIVE,21.3,2.4,,frames/f_000122.jpg@63.4s
+B0447,U2,43,identified,Scattered Showers: Stories,Rainbow Rowell,0.84,no,Rainbow Rowell Scattered Showers,21.9,2.2,15.0,frames/f_000119.jpg@61.8s
+B0419,U2,44,unidentified,,,0,no,KING DORK,20.0,1.9,,frames/f_000119.jpg@61.8s
+B0391,U2,45,unidentified,,,0,no,ARSENAL DISEASE,20.7,2.3,,frames/f_000122.jpg@63.4s
+B0380,U2,46,identified,Such Charming Liars,Karen M. McManus,1.0,yes,McMANUS SUCH CHARMING LIARS,21.2,,19.99,frames/f_000119.jpg@61.8s
+B0448,U2,47,identified,Any Way the Wind Blows,Rainbow Rowell,1.0,yes,SIMON SNOW WAY THE WIND BLOWS Rainbow Rowell,22.3,2.2,20.87,frames/f_000119.jpg@61.8s
+B0465,U2,48,unidentified,,,0,no,SHEPARD A Good Girl,20.8,1.8,,frames/f_000119.jpg@61.8s
+B0420,U2,49,identified,"The Trials at Large of Robert Watt and David Downie, for High Treason, at the Session of Oyer and Terminer, at Edinburgh, August 27th, September 3d, ... They Were Both Found Guilty, and Sentenced",Robert Watt,0.7,no,AND THEY WERE BOTH,20.0,2.2,,frames/f_000120.jpg@62.4s
+B0449,U2,50,identified,Any Way the Wind Blows,Rainbow Rowell,1.0,yes,SIMON SNOW ANY WAY THE WIND BLOWS Rainbow Rowell,22.1,3.1,20.87,frames/f_000119.jpg@61.8s
+B0392,U2,51,identified,When the World Tips Over,Jandy Nelson,1.0,yes,WHEN THE WORLD TIPS OVER,21.0,3.0,17.47,frames/f_000120.jpg@62.4s
+B0421,U2,52,identified,Wilder Girls,Rory Power,1.0,yes,WILDER GIRLS,20.0,2.2,14.73,frames/f_000117.jpg@60.9s
+B0422,U2,53,identified,Wilder Girls,Rory Power,1.0,yes,WILDER GIRLS,20.3,2.4,14.73,frames/f_000119.jpg@61.8s
+B0466,U2,54,unidentified,,,0,no,GRACE SHIN THE NOH,21.0,1.8,,frames/f_000119.jpg@61.8s
+B0393,U2,55,unidentified,,,0,no,WHEN THE WORLD GOES OVER,21.5,2.7,,frames/f_000122.jpg@63.4s
+B0423,U2,56,identified,Dodger,Terry Pratchett,1.0,yes,TERRY PRATCHETT Dodger,21.3,2.5,18.23,frames/f_000119.jpg@61.8s
+B0467,U2,57,identified,The Noh Family,Grace K. Shim,1.0,yes,THE NOH FAMILY,21.1,2.5,13.73,frames/f_000117.jpg@60.9s
+B0450,U2,58,identified,An Absolutely Remarkable Thing,Hank Green,1.0,yes,An Absolutely Remarkable Thing,22.2,3.1,18.14,frames/f_000119.jpg@61.8s
+B0394,U2,59,identified,All the Right Pieces,Nakeia Homer,0.7,no,ALL THE RIGHT,21.7,2.6,17.79,frames/f_000122.jpg@63.4s
+B0424,U2,60,identified,The Forest Grimm,Kathryn Purdie,0.84,no,THE FOREST GRIMM,20.6,2.5,19.19,frames/f_000120.jpg@62.4s
+B0468,U2,61,unidentified,,,0,no,"Normally, Learning not to care",21.3,1.5,,frames/f_000117.jpg@60.9s
+B0451,U2,62,unidentified,,,0,no,Inconceivable Logical,20.8,2.6,,frames/f_000122.jpg@63.4s
+B0425,U2,63,identified,Don't You Forget About Me,"Cecily von Ziegesar, Cecily von Ziegesaar",0.84,no,(Don't You) Forget About Me,20.3,2.2,18.87,frames/f_000119.jpg@61.8s
+B0469,U2,64,identified,The Noh Family,Grace K. Shim,1.0,yes,THE NOH FAMILY,21.1,2.5,13.73,frames/f_000120.jpg@62.4s
+B0395,U2,65,identified,Frogkisser!,Garth Nix,0.84,no,FROGKISSER!,21.6,2.6,19.16,frames/f_000122.jpg@63.4s
+B0470,U2,66,identified,Breaking You,Taylor Wilson-West,1.0,yes,BREAKING YOU,21.5,1.5,,frames/f_000117.jpg@60.9s
+B0426,U2,67,identified,The Midnight: The Story of a Stolen Black Diamond,Erfan Rezaei,0.84,no,STOLEN MIDNIGHT,20.7,2.4,,frames/f_000120.jpg@62.4s
+B0396,U2,68,identified,Hungry Like Her Wolf: A Curvy Witch Meets Growly Wolf Shifter Fated Mates Romance,C.D. Gorri,0.7,no,fated,21.7,2.2,25.49,frames/f_000122.jpg@63.4s
+B0471,U2,69,identified,The Noh Family,Grace K. Shim,1.0,yes,THE NOH FAMILY,21.1,2.5,13.73,frames/f_000122.jpg@63.4s
+B0472,U2,70,identified,All Better Now,Neal Shusterman,0.84,no,ALL BETTER NOW,21.2,2.2,20.23,frames/f_000119.jpg@61.8s
+B0397,U2,71,identified,Colliding Worlds,,1.0,yes,COLLIDING WORLDS OF ME,22.2,1.8,24.32,frames/f_000117.jpg@60.9s
+B0427,U2,72,identified,MINUTES OF PROCEEDINGS AND EVIDENCE OF THE CANADA PARLIAMENT HOUSE OFF COMMONS SPECIAL COMMITTEE ON A NORTHERN GAS PIPELINE,CANADA.  PARLIAMENT.  HOUSE OF COMMONS.  SPECIAL COMMITTEE ON A NORTHERN GAS PIPELINE,0.74,no,ONE HOUSE OFF,20.3,2.4,,frames/f_000117.jpg@60.9s
+B0453,U2,73,identified,Feral,"George Monbiot, Ana Momplet Chico",0.84,no,feral,20.7,2.4,,frames/f_000117.jpg@60.9s
+B0473,U2,74,identified,The Survivor Wants to Die at the End,Adam Silvera,1.0,yes,THE SURVIVOR WANTS TO DIE AT THE END,21.0,4.0,22.59,frames/f_000117.jpg@60.9s
+B0428,U2,75,identified,In the Shadow of a Sword,"Thamizhini, Nedra Rodrigo (Translator)",0.7,no,A SWORD IN THE SHADOWS,20.7,2.3,,frames/f_000120.jpg@62.4s
+B0398,U2,76,identified,Worlds colliding,Rex J. Ahdar,0.84,no,COLLIDING WORLDS,23.2,2.8,65.28,frames/f_000122.jpg@63.4s
+B0429,U2,77,identified,The Queen's Spade,Sarah Raughley,1.0,yes,THE QUEEN'S SPADE,20.7,2.0,20.04,frames/f_000117.jpg@60.9s
+B0430,U2,78,identified,Secrets Never Die,Vincent Ralph,0.84,no,SECRETS NEVER DIE,20.7,2.4,12.28,frames/f_000120.jpg@62.4s
+B0431,U2,79,identified,The Queen's Spade,Sarah Raughley,1.0,yes,THE QUEEN'S SPADE,20.8,2.5,20.04,frames/f_000119.jpg@61.8s
+B0400,U2,80,identified,Everyone's Thinking It,Aleema Omotoni,0.7,no,EVERYONE'S THINK,23.1,1.9,18.3,frames/f_000117.jpg@60.9s
+B0432,U2,81,identified,A Study in Drowning,Ava Reid,1.0,yes,A STUDY IN DROWNING,20.9,2.2,19.65,frames/f_000120.jpg@62.4s
+B0381,U2,82,identified,"Never missing, never found",Amanda Panitch,0.84,no,NEVER MISSING NEVER FOUND,21.3,,19.62,frames/f_000117.jpg@60.9s
+B0402,U2,83,identified,Everyone's Thinking It,Aleema Omotoni,0.7,no,EVERYONE'S THINKING,22.4,2.8,18.3,frames/f_000122.jpg@63.4s
+B0434,U2,84,identified,All American Boys,"Jason Reynolds, Brendan Kiely",0.84,no,ALL AMERICAN BOYS,21.4,2.6,18.39,frames/f_000138.jpg@71.3s
+B0435,U2,85,identified,The boy in the black suit,Jason Reynolds,1.0,yes,THE BOY IN THE BLACK SUIT,21.0,2.3,17.57,frames/f_000120.jpg@62.4s
+B0404,U2,86,identified,Nick and Charlie,Alice Oseman,1.0,yes,NICK AND CHARLIE,22.7,2.7,14.91,frames/f_000122.jpg@63.4s
+B0477,U2,87,unidentified,,,0,no,,20.4,1.7,,frames/f_000119.jpg@61.8s
+B0490,U2,88,identified,If Anything Were to Happen I Love You,"Cheyenne Moyer, Akio Pinedo",0.7,no,IF ANYTHING HAPPENS TO YOU,20.0,2.3,,frames/f_000119.jpg@61.8s
+B0478,U2,89,identified,Of Dreams and Desires,Ed Green,0.93,yes,OF DREAMS AND DESIRE,20.7,2.3,,frames/f_000120.jpg@62.4s
+B0498,U2,90,identified,Gallant,V. E. Schwab,1.0,yes,SCHWAB GALLANT,19.4,2.0,22.41,frames/f_000119.jpg@61.8s
+B0491,U2,91,unidentified,,,0,no,THE CONSPIRACY OF DEVILS,20.1,2.8,,frames/f_000119.jpg@61.8s
+B0479,U2,92,identified,Escape,Dwight R. Messimer,0.84,no,ESCAPE,20.6,2.4,25.0,frames/f_000122.jpg@63.4s
+B0499,U2,93,identified,"Something, maybe",Elizabeth Scott,0.84,no,SOMETHING MAYBE,19.6,2.3,13.84,frames/f_000119.jpg@61.8s
+B0486,U2,94,identified,Speaking God's Love to a Broken World (A Trilogy of Father Pat's Books on Suffering),Father Patrick A. Martin,0.7,no,LOVE ON PAT,19.8,3.0,,frames/f_000119.jpg@61.8s
+B0500,U2,95,identified,Fire & Flood,Victoria Scott,1.0,yes,SCOTT FIRE & FLOOD,19.7,2.3,,frames/f_000119.jpg@61.8s
+B0501,U2,96,identified,Fire & Flood,Victoria Scott,0.84,no,FIRE & FLOOD,19.7,3.0,,frames/f_000120.jpg@62.4s
+B0480,U2,97,unidentified,,,0,no,THAT LITTLE LUC,23.1,2.9,,frames/f_000120.jpg@62.4s
+B0492,U2,98,identified,Library of Souls: The Third Novel of Miss Peregrine's Peculiar Children,Ransom Riggs,0.84,no,LIBRARY OF SOULS,20.8,2.6,14.62,frames/f_000119.jpg@61.8s
+B0481,U2,99,identified,Just Until,Joseph Moldover,1.0,yes,JUST UNTIL,21.7,2.7,19.36,frames/f_000120.jpg@62.4s
+B0493,U2,100,identified,Lies That Bind,Delinda McCann,0.84,no,LIES THAT BIND,19.2,2.0,24.68,frames/f_000119.jpg@61.8s
+B0494,U2,101,identified,Last seen leaving,Caleb Roehrig,0.84,no,LAST SEEN LEAVING,20.4,2.2,5.99,frames/f_000119.jpg@61.8s
+B0502,U2,102,identified,The drag queens of New York,Julian Fleisher,0.84,no,The Queens of New York,20.6,2.2,35.0,frames/f_000119.jpg@61.8s
+B0503,U2,103,identified,The drag queens of New York,Julian Fleisher,0.84,no,THE QUEENS OF NEW YORK,20.7,2.2,35.0,frames/f_000120.jpg@62.4s
+B0504,U2,104,identified,"Cross My Heart, Hope to Die",Sara Shepard,0.84,no,CROSS MY HEART HOPE TO DIE,20.7,2.2,17.51,frames/f_000119.jpg@61.8s
+B0505,U2,105,identified,A Deadly Education,Naomi Novik,0.7,no,DEADLY,20.5,2.2,18.07,frames/f_000119.jpg@61.8s
+B0487,U2,106,identified,"King Takes Bishop, Queen Takes King",Duke Pierce Reade,1.0,yes,Hawkeye BISHOP TAKES KING,19.9,2.2,,frames/f_000119.jpg@61.8s
+B0506,U2,107,identified,Hide and Seek,Wilkie Collins,0.84,no,HIDE AND SEEK,20.6,2.3,25.25,frames/f_000119.jpg@61.8s
+B0482,U2,108,identified,"Faith, Keyes, and Clark's Industrial chemicals",William Lawrence Faith,1.0,yes,FAITH,20.7,2.2,,frames/f_000122.jpg@63.4s
+B0507,U2,109,identified,Hide and Seek,Wilkie Collins,0.84,no,HIDE AND SEEK,20.8,2.0,25.25,frames/f_000120.jpg@62.4s
+B0495,U2,110,identified,The Hurricane Wars,Thea Guanzon,1.0,yes,HURRICANE WARS,22.2,1.9,24.85,frames/f_000119.jpg@61.8s
+B0508,U2,111,identified,The India Fan,Eleanor Burford,0.7,no,FAN,20.8,2.6,,frames/f_000119.jpg@61.8s
+B0509,U2,112,identified,Break to You,"Neal Shusterman, Debra Young, Michelle Knowlden",1.0,yes,BREAK TO YOU,21.9,2.4,17.21,frames/f_000119.jpg@61.8s
+B0510,U2,113,identified,"Mindworks: Electricity Magnetism, Student Reader",,0.84,no,MINDWORKS,21.3,3.0,,frames/f_000119.jpg@61.8s
+B0496,U2,114,identified,Feral,"George Monbiot, Ana Momplet Chico",0.84,no,feral,22.9,2.8,,frames/f_000119.jpg@61.8s
+B0511,U2,115,identified,The First to Die at the End,Adam Silvera,0.84,no,THE FIRST TO DIE AT THE END,21.5,2.9,17.54,frames/f_000119.jpg@61.8s
+B0484,U2,116,identified,Ballad & Dagger,Daniel José Older,1.0,yes,BALLAD & DAGGER,20.8,2.8,14.89,frames/f_000122.jpg@63.4s
+B0512,U2,117,identified,Mindworks,,0.94,yes,MINDWORK,23.5,3.2,16.91,frames/f_000120.jpg@62.4s
+B0488,U2,118,identified,Stamped,"Jason Reynolds, Ibram X. Kendi, Jason Reynolds ",0.84,no,STAMPED,20.9,2.2,12.04,frames/f_000119.jpg@61.8s
+B0485,U2,119,identified,This Winter (A Heartstopper novella),Alice Oseman,0.84,no,THIS WINTER,22.9,1.8,13.73,frames/f_000119.jpg@61.8s
+B0489,U2,120,identified,Soundtrack,Jessica Abel,0.84,no,SOUNDTRACK,21.4,1.6,,frames/f_000119.jpg@61.8s
+B0514,U2,121,identified,Of Curses and Kisses,Sandhya Menon,1.0,yes,CURSES & KISSES,20.8,1.9,15.98,frames/f_000120.jpg@62.4s
+B0516,U2,122,identified,The Girl in the Castle,"James Patterson, Emily Raymond",0.84,no,THE GIRL IN THE CASTLE,20.4,2.5,14.0,frames/f_000120.jpg@62.4s
+B0515,U2,123,identified,Dumplin',Julie Murphy,0.84,no,DUMPLIN',20.1,2.2,14.11,frames/f_000122.jpg@63.4s
+B0517,U2,124,identified,The First to Die at the End,Adam Silvera,0.84,no,THE FIRST TO DIE AT THE END,21.2,3.2,17.54,frames/f_000120.jpg@62.4s
+B0518,U2,125,identified,The Survivor Wants to Die at the End,Adam Silvera,1.0,yes,THE SURVIVOR WANTS TO DIE AT THE END,21.0,4.0,22.59,frames/f_000120.jpg@62.4s
+B0519,U2,126,unidentified,,,0,no,CROSS MY KISSER,20.7,2.1,,frames/f_000122.jpg@63.4s
+B0522,U2,127,unidentified,,,0,no,,20.1,2.9,,frames/f_000122.jpg@63.4s
+B0525,U2,128,unidentified,,,0,no,,19.4,2.3,,frames/f_000122.jpg@63.4s
+B0523,U2,129,unidentified,,,0,no,,20.0,2.8,,frames/f_000122.jpg@63.4s
+B0524,U2,130,unidentified,,,0,no,,20.3,2.3,,frames/f_000122.jpg@63.4s
+B0526,U2,131,unidentified,,,0,no,,20.1,1.9,,frames/f_000122.jpg@63.4s
+B0520,U2,132,identified,The Civil War Round Table,"Civil War Round Table (Chicago, Ill.)",0.84,no,MARVEL CIVIL WAR,21.9,2.1,,frames/f_000122.jpg@63.4s
+B0521,U2,133,identified,Lettres d'un Solitaire. Avec un supplément en forme de dialogues,Un Solitaire,0.84,no,SOLITAIRE,22.6,2.1,,frames/f_000122.jpg@63.4s
+B0528,U3,1,identified,Chain of Gold,Cassandra Clare,1.0,yes,Chain of Gold,24.4,4.2,16.9,frames/f_000138.jpg@71.3s
+B0547,U3,2,identified,Tear you apart,Sarah Cross,0.84,no,TEAR YOU APART,20.5,3.1,,frames/f_000138.jpg@71.3s
+B0529,U3,3,identified,Chain of Iron,Cassandra Clare,1.0,yes,Chain of Iron,24.8,4.2,18.81,frames/f_000138.jpg@71.3s
+B0573,U3,4,unidentified,,,0,no,THE RULES OF ROYALTY,18.5,2.7,,frames/f_000138.jpg@71.3s
+B0548,U3,5,identified,The Faint-Hearted Felon (Candlelight Regency #667),Pauline Pryor,0.7,no,NOT FOR THE FAINT HEARTED,20.7,2.6,,frames/f_000138.jpg@71.3s
+B0600,U3,6,identified,The Agathas,"Kathleen Glasgow, Liz Lawson",0.84,no,The Agathas,16.4,2.2,18.96,frames/f_000138.jpg@71.3s
+B0574,U3,7,identified,Homeland,R. A. Salvatore,0.84,no,HOMELAND,18.4,2.1,20.19,frames/f_000138.jpg@71.3s
+B0549,U3,8,identified,Strange and Brilliant Light,Eli Lee,0.7,no,Brillant Light,20.5,2.5,18.81,frames/f_000138.jpg@71.3s
+B0530,U3,9,identified,Chain of Thorns,Cassandra Clare,1.0,yes,Chain of Thorns,25.2,4.8,18.66,frames/f_000138.jpg@71.3s
+B0601,U3,10,identified,The Night in Question,"Kathleen Glasgow, Elizabeth Lawson",0.84,no,THE NIGHT IN QUESTION,16.6,2.0,14.84,frames/f_000138.jpg@71.3s
+B0575,U3,11,identified,Lost and found,Oliver Jeffers,0.84,no,LOST AND FOUND,18.6,2.2,20.5,frames/f_000138.jpg@71.3s
+B0550,U3,12,identified,Debating Darcy,Sayantani DasGupta,1.0,yes,Debating Darcy,20.8,2.2,10.0,frames/f_000138.jpg@71.3s
+B0602,U3,13,unidentified,,,0,no,GAMP CHAMPER,16.6,1.7,,frames/f_000138.jpg@71.3s
+B0551,U3,14,identified,All This Time,"Mikki Daughtry, Rachael Lippincott",0.84,no,ALL THIS TIME,20.8,2.3,13.37,frames/f_000138.jpg@71.3s
+B0576,U3,15,unidentified,,,0,no,POETS & SEO,18.5,2.2,,frames/f_000138.jpg@71.3s
+B0603,U3,16,identified,The Last Field Party,Abbi Glines,1.0,yes,THE LAST FIELD PARTY,16.9,1.8,16.14,frames/f_000138.jpg@71.3s
+B0531,U3,17,identified,City of Fallen Angels,Cassandra Clare,1.0,yes,City of Fallen Angels,24.4,2.8,17.45,frames/f_000138.jpg@71.3s
+B0552,U3,18,identified,Oxford blood,Antonia Fraser,0.84,no,OXFORD BLOOD,21.3,2.3,23.15,frames/f_000138.jpg@71.3s
+B0577,U3,19,identified,City of chains,William E. Pettit,1.0,yes,CITY OF CHAINS,18.5,2.1,,frames/f_000138.jpg@71.3s
+B0604,U3,20,identified,Losing the Field,Abbi Glines,1.0,yes,LOSING THE FIELD,16.9,1.8,16.49,frames/f_000138.jpg@71.3s
+B0532,U3,21,identified,Clockwork Princess,Cassandra Clare,1.0,yes,Clockwork Princess,26.2,3.4,19.81,frames/f_000138.jpg@71.3s
+B0578,U3,22,identified,Some Mistakes Were Made,Kristin Dwyer,1.0,yes,SOME MISTAKES WERE MADE,18.6,2.2,15.36,frames/f_000138.jpg@71.3s
+B0553,U3,23,identified,The King is Dead (Mentor Books),Ellery Queen,0.84,no,THE KING IS DEAD,20.8,2.7,33.83,frames/f_000138.jpg@71.3s
+B0605,U3,24,identified,Making a Play,Abbi Glines,0.84,no,MAKING A PLAY,17.2,1.8,16.49,frames/f_000138.jpg@71.3s
+B0579,U3,25,identified,Boys don't knit,"Easton, Tom (Children's fiction writer)",1.0,yes,BOYS DON'T KNIT,18.8,1.8,,frames/f_000138.jpg@71.3s
+B0606,U3,26,unidentified,,,0,no,Game Changer Me While I'm Up,17.3,2.1,,frames/f_000138.jpg@71.3s
+B0554,U3,27,identified,The Headmaster,William St. Cyr,0.84,no,THE HEADMASTER'S,20.8,2.7,31.8,frames/f_000138.jpg@71.3s
+B0533,U3,28,unidentified,,,0,no,CLARE,25.0,2.7,,frames/f_000142.jpg@73.3s
+B0580,U3,29,unidentified,,,0,no,THE FAE KEEPER,18.6,1.9,,frames/f_000138.jpg@71.3s
+B0607,U3,30,identified,Foul Heart Huntsman,Chloe Gong,0.7,no,FOUL HEART,17.9,2.6,18.66,frames/f_000137.jpg@70.8s
+B0555,U3,31,identified,Love and War,John Jakes,0.84,no,LOVE & WAR,20.7,2.4,14.79,frames/f_000138.jpg@71.3s
+B0534,U3,32,identified,The Sword and the Dagger,Ardath Mayhar,0.84,no,THE SWORD AND THE DAGGER,24.1,2.6,,frames/f_000138.jpg@71.3s
+B0581,U3,33,identified,The Witch King,H.E. Edgmon,0.84,no,THE WITCH KING,18.5,2.2,15.16,frames/f_000138.jpg@71.3s
+B0608,U3,34,unidentified,,,0,no,CHLOE GONG,18.2,1.8,,frames/f_000137.jpg@70.8s
+B0556,U3,35,identified,Snow and Poison,Melissa De La Cruz,1.0,yes,SNOW & POISON,21.3,2.2,14.1,frames/f_000138.jpg@71.3s
+B0582,U3,36,unidentified,,,0,no,EVIL IS THE TICK...,19.5,2.4,,frames/f_000137.jpg@70.8s
+B0535,U3,37,identified,Sam & Ilsa's last hurrah,"Rachel Cohn, David Levithan",1.0,yes,SAM & ILSA'S LAST HURRAH,23.9,2.6,11.36,frames/f_000138.jpg@71.3s
+B0609,U3,38,identified,Imaginary Enemy,Julie Gonzalez,0.84,no,imaginary enemy,18.9,1.4,,frames/f_000138.jpg@71.3s
+B0557,U3,39,identified,29 Dates,Melissa De La Cruz,0.84,no,29 DATES,21.3,2.6,18.13,frames/f_000138.jpg@71.3s
+B0610,U3,40,identified,Somewhere Only We Know,Maurene Goo,0.84,no,SOMEWHERE ONLY WE KNOW,19.7,1.9,22.36,frames/f_000138.jpg@71.3s
+B0583,U3,41,identified,Sleeping Murder,Agatha Christie,0.7,no,MURDER,18.5,2.3,20.24,frames/f_000138.jpg@71.3s
+B0536,U3,42,identified,Keep holding on,Susane Colasanti,0.84,no,Keep Holding On,24.2,2.8,13.31,frames/f_000138.jpg@71.3s
+B0611,U3,43,unidentified,,,0,no,THE BLACK GIRL LEFT STANDING,20.2,2.3,,frames/f_000137.jpg@70.8s
+B0558,U3,44,identified,After I do,Taylor Jenkins Reid,0.7,no,AFTER DO,21.5,2.3,16.38,frames/f_000138.jpg@71.3s
+B0584,U3,45,unidentified,,,0,no,THE STRANGE AND UNFORTUNATE FATE OF DANIEL WHO WAS BORN WITH A FLAME IN HIS CHEST,18.5,2.0,,frames/f_000138.jpg@71.3s
+B0537,U3,46,identified,Waiting for You,Heather B. Moore,0.84,no,Waiting for You,24.2,2.2,20.8,frames/f_000138.jpg@71.3s
+B0612,U3,47,identified,The Counselor,Cormac McCarthy,0.84,no,THE COUNSELOR,20.0,2.2,17.05,frames/f_000138.jpg@71.3s
+B0559,U3,48,identified,The Executioners Three,Susan Dennard,0.93,yes,THE EXECUTIONER'S THREE,23.0,2.2,21.11,frames/f_000138.jpg@71.3s
+B0585,U3,49,identified,The intuitive arts on family,Arlene Tognetti,0.7,no,THE FAMILY INTUITIVE,18.7,2.5,,frames/f_000138.jpg@71.3s
+B0538,U3,50,identified,The Blackwoods,Brandy Colbert,0.84,no,THE BLACKWOODS,24.4,2.6,14.85,frames/f_000138.jpg@71.3s
+B0613,U3,51,identified,The Legacy,R. A. Salvatore,0.84,no,THE LEGACY,20.5,2.2,21.79,frames/f_000138.jpg@71.3s
+B0560,U3,52,identified,Entertainment for a winter's evening: being a full and true account of a very strange and wonderful sight seen in Boston on the twenty-seventh of December at noon-day,"Green, Joseph",0.7,no,STRANGE EVEN A...,22.0,2.2,,frames/f_000137.jpg@70.8s
+B0586,U3,53,identified,The Life I'm In,Sharon G. Flake,1.0,yes,THE LIFE I'M IN,18.8,2.2,20.0,frames/f_000138.jpg@71.3s
+B0539,U3,54,identified,Write Me for You,Tillie Cole,1.0,yes,WRITE ME FOR YOU,24.8,2.5,18.89,frames/f_000138.jpg@71.3s
+B0614,U3,55,identified,The Awkward Truth,Lee Winter,1.0,yes,THE AWKWARD TRUTH,20.0,2.2,25.59,frames/f_000138.jpg@71.3s
+B0587,U3,56,identified,Twelfth Knight,Alexene Farol Follmuth,0.84,no,TWELFTH KNIGHT,18.8,2.3,15.0,frames/f_000138.jpg@71.3s
+B0561,U3,57,identified,Reasons Why We Broke Up,Ambre Blanes,1.0,yes,REASONS WE BROKE UP,23.7,2.9,,frames/f_000138.jpg@71.3s
+B0540,U3,58,identified,Tillie and the wall,Leo Lionni,0.7,no,Tillie,27.2,3.6,10.75,frames/f_000138.jpg@71.3s
+B0615,U3,59,identified,They Wish They Were Us,Jessica Goodman,1.0,yes,THEY WISH THEY WERE US,20.1,2.3,15.25,frames/f_000138.jpg@71.3s
+B0588,U3,60,unidentified,,,0,no,HEARTSTICK,18.8,2.4,,frames/f_000138.jpg@71.3s
+B0562,U3,61,identified,TJ Powar Has Something to Prove,Jesmeen Kaur Deo,1.0,yes,TJ Powar Has Something to Prove,21.1,2.5,18.12,frames/f_000138.jpg@71.3s
+B0541,U3,62,identified,All Alone with You,Amelia Diane Coombs,1.0,yes,ALL ALONE WITH YOU,25.2,2.6,17.14,frames/f_000137.jpg@70.8s
+B0616,U3,63,identified,What the Woods Took,Courtney Gould,1.0,yes,what the woods took,20.4,2.2,17.89,frames/f_000138.jpg@71.3s
+B0589,U3,64,identified,I Was Here,Gayle Forman,0.84,no,I WAS HERE,18.8,2.5,14.79,frames/f_000138.jpg@71.3s
+B0563,U3,65,identified,Bombay Blues,Tanuja Desai Hidier,0.84,no,Bumbay Blue,21.5,3.1,27.2,frames/f_000138.jpg@71.3s
+B0617,U3,66,identified,Where Echoes Die,Courtney Gould,0.84,no,where echoes die,20.5,2.1,19.77,frames/f_000138.jpg@71.3s
+B0542,U3,67,identified,No such person,Caroline B. Cooney,1.0,yes,NO SUCH PERSON,22.0,2.1,36.1,frames/f_000137.jpg@70.8s
+B0590,U3,68,identified,Where You See Yourself,Claire Forrest,1.0,yes,WHERE YOU SEE YOURSELF,19.2,2.3,18.55,frames/f_000142.jpg@73.3s
+B0618,U3,69,identified,Rez Ball,Byron Graves,1.0,yes,REZ BALL,20.6,1.9,19.95,frames/f_000138.jpg@71.3s
+B0564,U3,70,identified,Needy Little Things,Channelle Desamours,1.0,yes,NEED Y LITTLE THINGS,21.3,2.6,15.93,frames/f_000138.jpg@71.3s
+B0591,U3,71,identified,Where You See Yourself,Claire Forrest,1.0,yes,WHERE YOU SEE YOURSELF,18.7,2.5,18.55,frames/f_000138.jpg@71.3s
+B0543,U3,72,identified,No such person,Caroline B. Cooney,1.0,yes,NO SUCH PERSON,22.0,2.1,36.1,frames/f_000138.jpg@71.3s
+B0619,U3,73,identified,Storm of shadows,Christina Dodd,0.73,no,STORM & SHADOW,20.6,2.9,17.75,frames/f_000138.jpg@71.3s
+B0565,U3,74,identified,Along for the ride,Sarah Dessen,0.84,no,ALONG FOR THE RIDE,21.5,2.5,14.13,frames/f_000138.jpg@71.3s
+B0592,U3,75,identified,Star Wars - Thrawn - Alliances,Timothy Zahn,0.7,no,ALLIANCES,19.1,2.6,19.79,frames/f_000138.jpg@71.3s
+B0620,U3,76,identified,The Picture of Dorian Gray,Oscar Wilde,0.7,no,GRAY B,20.8,3.1,14.0,frames/f_000138.jpg@71.3s
+B0544,U3,77,identified,99 Days,Katie Cotugno,0.84,no,99 DAYS,25.7,3.7,15.48,frames/f_000138.jpg@71.3s
+B0566,U3,78,identified,Change of Plans,Nora Roberts,0.84,no,CHANGE OF PLANS,21.7,2.6,8.95,frames/f_000138.jpg@71.3s
+B0593,U3,79,unidentified,,,0,no,Sierra Furtado Life Up,19.5,2.9,,frames/f_000138.jpg@71.3s
+B0621,U3,80,identified,An Abundance of Katherines,John Green,1.0,yes,AN ABUNDANCE OF KATHERINES,18.8,2.3,12.88,frames/f_000138.jpg@71.3s
+B0594,U3,81,identified,"Beautiful Chaos (Beautiful Creatures Series, Book 3)","Kami Garcia, Margaret Stohl",0.84,no,BEAUTIFUL CHAOS,20.0,3.5,,frames/f_000138.jpg@71.3s
+B0567,U3,82,identified,Once and for all,Sarah Dessen,0.84,no,ONCE AND FOR ALL,21.8,3.0,15.02,frames/f_000138.jpg@71.3s
+B0622,U3,83,identified,Looking for Alaska,John Green,0.84,no,Looking for Alaska,20.7,2.6,14.82,frames/f_000138.jpg@71.3s
+B0623,U3,84,identified,Paper Towns,John Green,0.84,no,PAPER TOWNS,21.0,3.0,9.43,frames/f_000138.jpg@71.3s
+B0546,U3,85,unidentified,,,0,no,Chloe and Kaishad,26.4,3.8,,frames/f_000138.jpg@71.3s
+B0595,U3,86,identified,The Lion Hearted,Harriet May Savitz,1.0,yes,LION HEARTED,20.1,4.2,13.92,frames/f_000138.jpg@71.3s
+B0568,U3,87,identified,The Rest of the Story: Is Still Being Written,Everett Wayne Baum,0.84,no,The Rest of the Story,22.4,3.7,18.84,frames/f_000138.jpg@71.3s
+B0624,U3,88,identified,The Secret of Secrets,Dan Brown,0.84,no,SECRETS OF,21.1,3.0,16.96,frames/f_000138.jpg@71.3s
+B0596,U3,89,identified,Scarlett,Alexandra Ripley,0.84,no,SCARLETT,20.1,3.8,25.01,frames/f_000138.jpg@71.3s
+B0569,U3,90,identified,Payback time,Phil Town,0.84,no,PAYBACK TIME,22.8,3.2,18.83,frames/f_000138.jpg@71.3s
+B0625,U3,91,identified,"Will Grayson, Will Grayson","John Green, David Levithan",1.0,yes,"Will Grayson, Will Grayson",21.0,3.0,15.93,frames/f_000138.jpg@71.3s
+B0597,U3,92,identified,Life Unaware,Cole Gibsen,1.0,yes,LIFE UNAWARE,20.0,4.3,,frames/f_000138.jpg@71.3s
+B0626,U3,93,identified,Gay Club!,Simon James Green,1.0,yes,GAY CLUB!,21.2,3.6,16.27,frames/f_000138.jpg@71.3s
+B0570,U3,94,identified,Kismat Connection,Ananya Devarajan,1.0,yes,KISMAT CONNECTION,22.8,3.4,12.95,frames/f_000138.jpg@71.3s
+B0627,U3,95,identified,A KILLER COOKBOOK #1 Recipes to Accompany The Chef Who Died Sauteing,"Susan Smily, Honora Finkelstein",0.64,no,KILLER DISH,21.2,3.5,,frames/f_000138.jpg@71.3s
+B0571,U3,96,identified,Sanskari Sweetheart,Ananya Devarajan,1.0,yes,SANSKARI SWEETHEART,23.0,3.2,21.73,frames/f_000138.jpg@71.3s
+B0598,U3,97,identified,Be the Boss Everyone Wants to Work For,William A. Gentry,0.7,no,EVERYONE WANTS TO,20.5,3.6,29.2,frames/f_000138.jpg@71.3s
+B0572,U3,98,identified,Sunny G's Series of Rash Decisions,Navdeep Singh Dhillon,1.0,yes,SUNNY G'S SERIES OF RASH DECISIONS,23.3,3.7,9.66,frames/f_000142.jpg@73.3s
+B0599,U3,99,identified,Everyone wants to be fuehrer,David Harcourt,0.84,no,EVERYONE WANTS TO BE,21.1,3.7,,frames/f_000142.jpg@73.3s
+B0631,U3,100,identified,Poor little dead girls,Lizzie Friend,1.0,yes,POOR LITTLE DEAD GIRLS,18.8,2.9,16.74,frames/f_000138.jpg@71.3s
+B0630,U3,101,identified,"Hello, goodbye, and everything in between",Jennifer E. Smith,0.7,no,GOODBYE EVERYTHING,26.4,3.7,14.09,frames/f_000138.jpg@71.3s
+B0632,U3,102,unidentified,,,0,no,CHLOE GONG,18.6,1.4,,frames/f_000142.jpg@73.3s
+B0634,U4,1,unidentified,,,0,no,,21.1,1.4,,frames/f_000156.jpg@80.5s
+B0635,U4,2,unidentified,,,0,no,,20.7,1.2,,frames/f_000156.jpg@80.5s
+B0636,U4,3,unidentified,,,0,no,,20.7,1.4,,frames/f_000156.jpg@80.5s
+B0637,U4,4,unidentified,,,0,no,,20.7,1.7,,frames/f_000156.jpg@80.5s
+B0638,U4,5,unidentified,,,0,no,,26.0,1.6,,frames/f_000163.jpg@83.8s
+B0639,U4,6,unidentified,,,0,no,,25.9,1.7,,frames/f_000163.jpg@83.8s
+B0640,U4,7,identified,Batman: Private Casebook,"Paul Dini, Peter Milligan",1.0,yes,BATMAN PRIVATE CASEBOOK,34.3,1.4,,frames/f_000190.jpg@97.9s
+B0642,U4,8,identified,The Deep Dark,Amy Plenert,0.84,no,DEEP DARK,17.0,2.4,19.06,frames/f_000163.jpg@83.8s
+B0641,U4,9,unidentified,,,0,no,GEORGE R.R. MARTIN GAME OF THROONS,23.9,2.6,,frames/f_000181.jpg@93.4s
+B0660,U4,10,unidentified,,,0,no,,21.9,1.9,,frames/f_000163.jpg@83.8s
+B0684,U4,11,unidentified,,,0,no,,20.7,1.9,,frames/f_000163.jpg@83.8s
+B0661,U4,12,unidentified,,,0,no,,21.6,1.9,,frames/f_000163.jpg@83.8s
+B0685,U4,13,unidentified,,,0,no,,20.7,1.8,,frames/f_000163.jpg@83.8s
+B0686,U4,14,unidentified,,,0,no,,20.7,1.8,,frames/f_000163.jpg@83.8s
+B0662,U4,15,unidentified,,,0,no,,20.9,1.9,,frames/f_000163.jpg@83.8s
+B0687,U4,16,unidentified,,,0,no,,20.7,2.0,,frames/f_000163.jpg@83.8s
+B0647,U4,17,unidentified,,,0,no,,32.4,2.0,,frames/f_000163.jpg@83.8s
+B0663,U4,18,identified,"Alice 19th, 5",Yu Watase,1.0,yes,Alice 19th,17.8,2.0,,frames/f_000163.jpg@83.8s
+B0664,U4,19,identified,"Alice 19th, 5",Yu Watase,1.0,yes,Alice 19th,17.8,2.0,,frames/f_000163.jpg@83.8s
+B0665,U4,20,identified,"Alice 19th, 5",Yu Watase,1.0,yes,Alice 19th,17.8,2.0,,frames/f_000163.jpg@83.8s
+B0648,U4,21,identified,Batman vs. Superman: The Greatest Battles,"Jeph Loeb, Joe Kelly, John Byrne, Frank Miller",0.84,no,BATMAN VS. SUPERMAN,33.7,1.4,19.0,frames/f_000190.jpg@97.9s
+B0666,U4,22,identified,"Alice 19th, 5",Yu Watase,1.0,yes,Alice 19th,17.8,2.0,,frames/f_000163.jpg@83.8s
+B0649,U4,23,unidentified,,,0,no,BLACK PANTHER THE SAGA OF SHURI AND T'CHALLA,33.4,1.9,,frames/f_000181.jpg@93.4s
+B0667,U4,24,identified,"Alice 19th, 5",Yu Watase,1.0,yes,Alice 19th,26.5,2.0,,frames/f_000163.jpg@83.8s
+B0650,U4,25,identified,DC Pride: to the Farthest Reaches,"Phil Jimenez, Nicole Maines, Al Ewing, Ngozi Ukazu",0.92,yes,DC PRIDE TO THE FARTHEST REACH,30.6,2.1,19.7,frames/f_000184.jpg@94.8s
+B0668,U4,26,identified,"Alice 19th, 5",Yu Watase,1.0,yes,Alice 19th,26.2,2.0,,frames/f_000163.jpg@83.8s
+B0651,U4,27,unidentified,,,0,no,,25.6,1.9,,frames/f_000170.jpg@87.3s
+B0669,U4,28,identified,"Alice 19th, 5",Yu Watase,1.0,yes,Alice 19th,28.0,2.2,,frames/f_000163.jpg@83.8s
+B0652,U4,29,identified,Ex Machina,"Brian K. Vaughan, Tony Harris",1.0,yes,EX MACHINA BRIAN K. VAUGHAN TONY HARRIS,32.2,2.7,6.46,frames/f_000184.jpg@94.8s
+B0670,U4,30,identified,Amazing Spider-Man: Worldwide Vol. 7,"Dan Slott, Christos Gage",0.84,no,AMAZING SPIDER-MAN,20.1,1.9,32.8,frames/f_000190.jpg@97.9s
+B0671,U4,31,unidentified,,,0,no,,19.7,1.9,,frames/f_000163.jpg@83.8s
+B0672,U4,32,unidentified,,,0,no,APPLE CLINCH 5,20.1,2.0,,frames/f_000181.jpg@93.4s
+B0653,U4,33,identified,"The Golden Age, Book 1","Roxanne Moreil, Cyril Pedrosa",1.0,yes,MOREIL PEDROSA The Golden Age,34.0,3.3,,frames/f_000184.jpg@94.8s
+B0673,U4,34,unidentified,,,0,no,,19.7,2.0,,frames/f_000163.jpg@83.8s
+B0654,U4,35,unidentified,,,0,no,GREEN LANTERN/HARLEY QUINN,34.5,2.8,,frames/f_000184.jpg@94.8s
+B0655,U4,36,identified,Harriet Tubman : Demon Slayer Volume 1,David Crownson,0.84,no,HARRIET TUBMAN: DEMON SLAYER,27.6,2.6,20.85,frames/f_000181.jpg@93.4s
+B0656,U4,37,identified,Justice League,Geoff Johns,0.84,no,JUSTICE LEAGUE,27.6,2.7,19.95,frames/f_000190.jpg@97.9s
+B0657,U4,38,identified,Stephen King's N,Marc Guggenheim,1.0,yes,STEPHEN KING'S N.,28.2,2.5,17.43,frames/f_000181.jpg@93.4s
+B0658,U4,39,identified,Lore Olympus: Volume One,Rachel Smythe,0.68,no,LORE OLYMPUS VOLUME ONE,27.2,3.3,25.95,frames/f_000190.jpg@97.9s
+B0659,U4,40,identified,Lore Olympus: Volume One,Rachel Smythe,0.68,no,LORE OLYMPUS VOLUME TWO,27.2,3.4,19.71,frames/f_000190.jpg@97.9s
+B0688,U4,41,identified,"Check, Please!: Comical Stories about Dating, Relationships, and the Horrible Things We Say to Each Other",Andrew Bayroff,0.84,no,"CHECK, PLEASE!",17.3,1.9,30.49,frames/f_000163.jpg@83.8s
+B0689,U4,42,identified,"Check, Please!: Comical Stories about Dating, Relationships, and the Horrible Things We Say to Each Other",Andrew Bayroff,0.84,no,"CHECK, PLEASE!",17.3,1.9,30.49,frames/f_000163.jpg@83.8s
+B0690,U4,43,identified,"Check, Please!: Comical Stories about Dating, Relationships, and the Horrible Things We Say to Each Other",Andrew Bayroff,0.84,no,"CHECK, PLEASE!",17.3,1.9,30.49,frames/f_000163.jpg@83.8s
+B0674,U4,44,unidentified,,,0,no,01,18.8,2.0,,frames/f_000163.jpg@83.8s
+B0691,U4,45,identified,"Check, Please!: Comical Stories about Dating, Relationships, and the Horrible Things We Say to Each Other",Andrew Bayroff,0.84,no,"CHECK, PLEASE!",17.3,2.0,30.49,frames/f_000163.jpg@83.8s
+B0675,U4,46,unidentified,,,0,no,02,18.8,1.9,,frames/f_000163.jpg@83.8s
+B0676,U4,47,unidentified,,,0,no,03,18.8,1.9,,frames/f_000163.jpg@83.8s
+B0677,U4,48,unidentified,,,0,no,04,18.8,1.9,,frames/f_000163.jpg@83.8s
+B0678,U4,49,unidentified,,,0,no,05,18.8,1.9,,frames/f_000163.jpg@83.8s
+B0679,U4,50,unidentified,,,0,no,06,18.8,1.9,,frames/f_000163.jpg@83.8s
+B0680,U4,51,unidentified,,,0,no,07,18.8,1.9,,frames/f_000163.jpg@83.8s
+B0681,U4,52,unidentified,,,0,no,08,18.8,1.9,,frames/f_000163.jpg@83.8s
+B0682,U4,53,unidentified,,,0,no,09,18.8,1.9,,frames/f_000163.jpg@83.8s
+B0683,U4,54,unidentified,,,0,no,10,18.8,1.9,,frames/f_000163.jpg@83.8s
+B0700,U4,55,identified,Deep Dark,Lee Knox Ostertag,1.0,yes,DEEP DARK,20.8,2.2,25.87,frames/f_000166.jpg@85.4s
+B0696,U4,56,unidentified,,,0,no,APPLE DILCH 2,20.2,1.8,,frames/f_000184.jpg@94.8s
+B0697,U4,57,identified,Bleach 12: FLOWER ON THE PRECIPICE,Tite Kubo,0.84,no,BLEACH,21.7,1.9,10.57,frames/f_000166.jpg@85.4s
+B0692,U4,58,unidentified,,,0,no,,28.2,3.4,,frames/f_000166.jpg@85.4s
+B0698,U4,59,identified,Bleach 12: FLOWER ON THE PRECIPICE,Tite Kubo,0.84,no,Bleach,18.2,2.6,10.57,frames/f_000166.jpg@85.4s
+B0693,U4,60,unidentified,,,0,no,,22.0,3.0,,frames/f_000166.jpg@85.4s
+B0694,U4,61,unidentified,,,0,no,,22.3,2.6,,frames/f_000166.jpg@85.4s
+B0699,U4,62,identified,"One Piece, Vol. 56",Eiichiro Oda,0.84,no,ONE PIECE,20.1,2.9,37.94,frames/f_000207.jpg@107.2s
+B0695,U4,63,identified,Kaiju No. 8 Volume 11,Naoya Matsumoto,1.0,yes,KAIJU NO. 8,18.5,2.4,11.54,frames/f_000166.jpg@85.4s
+B0701,U4,64,unidentified,,,0,no,MONSTRESS AWAKENING,27.1,3.0,,frames/f_000181.jpg@93.4s
+B0702,U4,65,identified,Lore Olympus: Volume One,Rachel Smythe,0.68,no,LORE OLYMPUS VOLUME THREE,33.2,3.8,19.71,frames/f_000190.jpg@97.9s
+B0703,U4,66,identified,Poison Ivy,Peter Cheyney,0.84,no,POISON IVY,34.7,3.0,17.44,frames/f_000184.jpg@94.8s
+B0704,U4,67,identified,Poison Ivy,Peter Cheyney,0.84,no,POISON IVY,34.8,2.7,17.44,frames/f_000190.jpg@97.9s
+B0705,U4,68,unidentified,,,0,no,POISON IVY THE VIRTUE OF NECESSITY,34.5,2.7,,frames/f_000181.jpg@93.4s
+B0706,U4,69,identified,Poison Ivy,Peter Cheyney,0.84,no,POISON IVY,34.4,3.8,17.44,frames/f_000190.jpg@97.9s
+B0707,U4,70,unidentified,,,0,no,,25.0,6.7,,frames/f_000170.jpg@87.3s
+B0708,U4,71,unidentified,,,0,no,,17.9,4.2,,frames/f_000170.jpg@87.3s
+B0709,U4,72,unidentified,,,0,no,,20.0,,,frames/f_000170.jpg@87.3s
+B0710,U4,73,unidentified,,,0,no,,15.1,,,frames/f_000170.jpg@87.3s
+B0711,U4,74,unidentified,,,0,no,,16.1,,,frames/f_000170.jpg@87.3s
+B0712,U4,75,unidentified,,,0,no,,16.6,,,frames/f_000170.jpg@87.3s
+B0713,U4,76,unidentified,,,0,no,,16.3,,,frames/f_000170.jpg@87.3s
+B0714,U4,77,identified,All-star Batman,Scott Snyder,0.84,no,ALL-STAR BATMAN,35.8,2.0,6.46,frames/f_000190.jpg@97.9s
+B0715,U4,78,identified,Avatar: The High Ground Omnibus,"James Cameron, Sherri L. Smith",0.84,no,AVATAR THE HIGH GROUND,35.2,1.7,31.29,frames/f_000181.jpg@93.4s
+B0716,U4,79,identified,Avatar: The High Ground Volume 1,Sherri L. Smith,1.0,yes,AVATAR THE HIGH GROUND 1,36.0,1.8,27.29,frames/f_000190.jpg@97.9s
+B0730,U4,80,identified,"Absolute Boyfriend, Vol. 1",Yuu Watase,1.0,yes,Absolute Boyfriend 1,21.2,1.8,12.61,frames/f_000190.jpg@97.9s
+B0717,U4,81,identified,Avatar: The High Ground Volume 2,Sherri L. Smith,1.0,yes,AVATAR THE HIGH GROUND 2,35.9,2.0,,frames/f_000184.jpg@94.8s
+B0731,U4,82,identified,"Absolute Boyfriend, Vol. 2",Yuu Watase,1.0,yes,Absolute Boyfriend 2,21.0,1.6,11.0,frames/f_000190.jpg@97.9s
+B0718,U4,83,identified,Avatar: The High Ground Volume 3,Sherri L. Smith,0.84,no,AVATAR THE HIGH GROUND 3,37.1,1.5,,frames/f_000190.jpg@97.9s
+B0790,U4,84,identified,Cursed Princess Club Volume Two,LambCat,0.84,no,CURSED PRINCESS CLUB,24.0,2.9,23.28,frames/f_000190.jpg@97.9s
+B0732,U4,85,identified,Absolute Boyfriend: Absolute boyfriend,Yuu Watase,0.68,no,Absolute Boyfriend 3,21.2,1.7,17.18,frames/f_000190.jpg@97.9s
+B0719,U4,86,identified,Avatar: The High Ground Volume 3,Sherri L. Smith,0.84,no,AVATAR THE HIGH GROUND 3,36.2,1.4,,frames/f_000184.jpg@94.8s
+B0733,U4,87,identified,"Absolute Boyfriend, Vol. 4",Yuu Watase,1.0,yes,Absolute Boyfriend 4,21.0,1.5,14.91,frames/f_000190.jpg@97.9s
+B0720,U4,88,identified,Batman: Last Knight on Earth,Scott Snyder,1.0,yes,BATMAN LAST KNIGHT ON EARTH,35.0,1.1,15.59,frames/f_000184.jpg@94.8s
+B0791,U4,89,identified,Cursed Princess Club Volume Two,LambCat,0.84,no,CURSED PRINCESS CLUB,22.3,2.5,23.28,frames/f_000181.jpg@93.4s
+B0734,U4,90,identified,"Absolute Boyfriend, Vol. 6",Yuu Watase,1.0,yes,Absolute Boyfriend 6,21.0,1.7,13.86,frames/f_000190.jpg@97.9s
+B0721,U4,91,identified,Batman: Curse of the White Knight,Sean Murphy,0.84,no,BATMAN,36.2,1.4,8.48,frames/f_000190.jpg@97.9s
+B0735,U4,92,identified,Alice in the Country of Clover: Cheshire Cat Waltz Vol. 5,QuinRose,0.7,no,Alice in Clover,21.0,1.8,,frames/f_000190.jpg@97.9s
+B0722,U4,93,identified,"Batman: The Sunday Classics, 1943-1946",Bob Kane,1.0,yes,BATMAN SUNDAY CLASSICS 1943-1946,38.1,2.0,46.95,frames/f_000190.jpg@97.9s
+B0792,U4,94,identified,Dance class,Béka,0.84,no,DANCE CLASS,19.0,1.6,15.9,frames/f_000181.jpg@93.4s
+B0736,U4,95,identified,Alice in the Country of Clover: Cheshire Cat Waltz Vol. 5,QuinRose,0.7,no,Alice in Clover,20.2,1.8,,frames/f_000181.jpg@93.4s
+B0793,U4,96,identified,Deadpool,"Paul Scheer, Nick Giovannetti, Gerry Duggan, Christopher Hastings, Salva Espin",0.84,no,DEADPOOL,19.4,2.2,29.75,frames/f_000190.jpg@97.9s
+B0737,U4,97,identified,Alice in the Country of Clover: Cheshire Cat Waltz Vol. 5,QuinRose,0.7,no,Alice in Clover,21.2,1.8,,frames/f_000190.jpg@97.9s
+B0738,U4,98,identified,Alice in the Country of Clover: Cheshire Cat Waltz Vol. 5,QuinRose,0.7,no,Alice in Clover,20.6,1.7,,frames/f_000190.jpg@97.9s
+B0794,U4,99,identified,Deadpool,"Paul Scheer, Nick Giovannetti, Gerry Duggan, Christopher Hastings, Salva Espin",0.84,no,DEADPOOL,19.9,3.1,29.75,frames/f_000190.jpg@97.9s
+B0739,U4,100,identified,Alice in the Country of Clover: Cheshire Cat Waltz Vol. 5,QuinRose,0.7,no,Alice in Clover,21.2,1.7,,frames/f_000190.jpg@97.9s
+B0795,U4,101,identified,Deadpool,"Paul Scheer, Nick Giovannetti, Gerry Duggan, Christopher Hastings, Salva Espin",0.84,no,DEADPOOL,20.1,2.8,29.75,frames/f_000190.jpg@97.9s
+B0740,U4,102,identified,Alice in the Country of Clover: Cheshire Cat Waltz Vol. 5,QuinRose,0.7,no,Alice in Clover,21.2,1.7,,frames/f_000190.jpg@97.9s
+B0741,U4,103,identified,All-Star Superman,Grant Morrison,1.0,yes,ALL STAR SUPERMAN,26.4,1.5,33.93,frames/f_000190.jpg@97.9s
+B0796,U4,104,identified,Deadpool,"Paul Scheer, Nick Giovannetti, Gerry Duggan, Christopher Hastings, Salva Espin",0.84,no,DEADPOOL,20.3,2.8,29.75,frames/f_000190.jpg@97.9s
+B0742,U4,105,identified,American Born Chinese,Gene Luen Yang,0.84,no,AMERICAN BORN CHINESE,22.2,2.0,16.03,frames/f_000184.jpg@94.8s
+B0723,U4,106,identified,DC Pride,"Mariko Tamaki, Nicole Maines, Trung Le Nguyen, James Tynion IV",0.84,no,DC PRIDE,33.0,1.4,,frames/f_000190.jpg@97.9s
+B0743,U4,107,identified,Amazing Spider-Man: Full Circle,"Nick Spencer, Jonathan Hickman, Gerry Duggan, Al Ewing, Chip Zdarsky, Kelly Thompson, Jason Aaron",1.0,yes,AMAZING SPIDER-MAN FULL CIRCLE,23.3,2.7,10.81,frames/f_000184.jpg@94.8s
+B0797,U4,108,identified,The Deep Dark,Molly Knox Ostertag,0.84,no,THE DEEP DARK,22.3,3.6,25.21,frames/f_000181.jpg@93.4s
+B0798,U4,109,identified,Demon Slayer Coloring Book,sara coloring,0.68,no,DEMON SLAYER 1,18.6,2.0,,frames/f_000181.jpg@93.4s
+B0744,U4,110,unidentified,,,0,no,APPLE DILCH 3,20.5,1.7,,frames/f_000184.jpg@94.8s
+B0799,U4,111,identified,Demon Slayer Coloring Book,sara coloring,0.68,no,DEMON SLAYER 2,18.6,2.0,,frames/f_000181.jpg@93.4s
+B0800,U4,112,identified,Demon Slayer Coloring Book,sara coloring,0.68,no,DEMON SLAYER 3,18.6,1.9,,frames/f_000184.jpg@94.8s
+B0745,U4,113,identified,"The Crown of Wild Olive: Also Munera Pulveris; Pre-Raphaelitism; Arata Pentelici; The Ethics of the Dust; Fiction, Fair and Foul; The Elements of Drawing",John Ruskin,0.68,no,ARATA 1,20.7,1.8,29.58,frames/f_000181.jpg@93.4s
+B0801,U4,114,identified,D-Frag! Vol. 1,Tomoya Haruno,1.0,yes,D-FRAG! 1,18.1,1.6,,frames/f_000184.jpg@94.8s
+B0746,U4,115,identified,"Arata: The Legend, Vol. 2",Yuu Watase,0.84,no,ARATA 2,20.7,1.9,,frames/f_000181.jpg@93.4s
+B0802,U4,116,identified,D-Frag! Vol. 2,Tomoya Haruno,1.0,yes,D-FRAG! 2,17.0,1.5,,frames/f_000184.jpg@94.8s
+B0803,U4,117,identified,D-Frag!,Tomoya Haruno,0.68,no,D-FRAG! 3,19.9,1.5,,frames/f_000181.jpg@93.4s
+B0747,U4,118,unidentified,,,0,no,Twilight Grade 1,26.0,2.2,,frames/f_000181.jpg@93.4s
+B0804,U4,119,identified,Dream Is Over,Caleb Petersen,0.84,no,DREAM OVER,20.8,1.6,,frames/f_000190.jpg@97.9s
+B0805,U4,120,unidentified,,,0,no,DANI DIAZ BARBARA,22.0,2.2,,frames/f_000181.jpg@93.4s
+B0748,U4,121,identified,Atomic Robo,Brian Clevinger,0.84,no,ATOMIC Robo,27.2,2.4,22.95,frames/f_000190.jpg@97.9s
+B0749,U4,122,identified,Bakuman 1,"Tsugumi Ohba, Takeshi Obata",0.84,no,BAKUMAN.,26.8,2.4,11.05,frames/f_000190.jpg@97.9s
+B0770,U4,123,identified,Boxers,Gene Luen Yang,1.0,yes,BOXERS,21.5,2.2,20.94,frames/f_000184.jpg@94.8s
+B0806,U4,124,identified,"Mr. Worm & His Down-To-Earth Adventures, Vol. 1","Anna Marie Fabert, Anna Marie Fabert",0.7,no,EARTH WORM,19.5,1.8,,frames/f_000184.jpg@94.8s
+B0724,U4,125,identified,Lore Olympus: Volume One,Rachel Smythe,0.68,no,MARVEL LORE OLYMPUS VOLUME ONE RACHEL SMYTHE,32.0,4.2,25.95,frames/f_000181.jpg@93.4s
+B0750,U4,126,identified,Barda,Ngozi,0.84,no,BARDA,20.6,2.2,16.28,frames/f_000184.jpg@94.8s
+B0807,U4,127,identified,Edens Zero 1,Hiro Mashima,1.0,yes,EDENS ZERO 1,19.5,1.7,9.41,frames/f_000184.jpg@94.8s
+B0771,U4,128,unidentified,,,0,no,Brooms Wells &,24.4,2.7,,frames/f_000181.jpg@93.4s
+B0808,U4,129,identified,EDENS ZERO 2,Hiro Mashima,1.0,yes,EDENS ZERO 2,19.5,1.8,14.08,frames/f_000184.jpg@94.8s
+B0751,U4,130,identified,Barda,Ngozi,0.84,no,BARDA,28.2,1.8,16.28,frames/f_000190.jpg@97.9s
+B0772,U4,131,unidentified,,,0,no,Brooms Wells &,24.4,2.5,,frames/f_000181.jpg@93.4s
+B0809,U4,132,identified,Edens Zero 3,Hiro Mashima,1.0,yes,EDENS ZERO 3,19.5,1.8,13.38,frames/f_000184.jpg@94.8s
+B0773,U4,133,identified,Mai Bunti Bol Rahi Hoon,Manisha Gupta 'Bunti',0.84,no,BUNTI,22.5,2.7,,frames/f_000190.jpg@97.9s
+B0810,U4,134,identified,Edens zero,Hiro Mashima,0.68,no,EDENS ZERO 5,19.5,1.6,16.11,frames/f_000181.jpg@93.4s
+B0811,U4,135,identified,Edens zero,Hiro Mashima,0.68,no,EDENS ZERO 5,18.6,1.7,16.11,frames/f_000184.jpg@94.8s
+B0752,U4,136,identified,The Witch of Blackbird Pond,Elizabeth George Speare,0.68,no,BlackBird 29,20.7,1.8,,frames/f_000181.jpg@93.4s
+B0812,U4,137,identified,EDENS ZERO 7,Hiro Mashima,1.0,yes,EDENS ZERO 7,18.6,1.7,18.5,frames/f_000181.jpg@93.4s
+B0753,U4,138,identified,The Witch of Blackbird Pond,Elizabeth George Speare,0.68,no,BlackBird 16,20.7,1.5,,frames/f_000181.jpg@93.4s
+B0774,U4,139,identified,Cat + Gamer Volume 2,Wataru Nadatani,0.84,no,CAT+GAMER,18.3,1.6,15.04,frames/f_000190.jpg@97.9s
+B0813,U4,140,identified,EDENS ZERO 7,Hiro Mashima,1.0,yes,EDENS ZERO 7,17.7,1.6,18.5,frames/f_000184.jpg@94.8s
+B0754,U4,141,identified,"Black Bird Volume 9
+            
+                Black Bird",Kanoko Sakurakoji,1.0,yes,Black Bird 9,20.7,1.5,,frames/f_000190.jpg@97.9s
+B0775,U4,142,identified,Cat + Gamer Volume 2,Wataru Nadatani,0.84,no,CAT+GAMER,18.3,1.5,15.04,frames/f_000181.jpg@93.4s
+B0814,U4,143,identified,Edens zero,Hiro Mashima,0.68,no,EDENS ZERO 8,17.7,1.6,,frames/f_000184.jpg@94.8s
+B0755,U4,144,identified,Along Came a Black Bird,Elizabeth Wild,0.68,no,Black Bird 16,20.7,1.6,,frames/f_000190.jpg@97.9s
+B0776,U4,145,identified,Cat + Gamer Volume 2,Wataru Nadatani,0.84,no,CAT+GAMER,18.3,1.4,15.04,frames/f_000181.jpg@93.4s
+B0815,U4,146,identified,The Eternal Smile,"Gene Luen Yang, Derek Kirk Kim",0.84,no,THE ETERNAL SMILE,21.0,2.7,27.73,frames/f_000190.jpg@97.9s
+B0756,U4,147,identified,Black Butler,Yana Toboso,0.84,no,Black Butler,20.7,1.7,16.68,frames/f_000190.jpg@97.9s
+B0777,U4,148,identified,Cat + Gamer Volume 2,Wataru Nadatani,0.84,no,CAT+GAMER,18.3,1.5,15.04,frames/f_000190.jpg@97.9s
+B0757,U4,149,identified,Black Butler,Yana Toboso,0.84,no,Black Butler,20.7,1.5,16.68,frames/f_000190.jpg@97.9s
+B0816,U4,150,identified,Freyja,Margrét Ann Thors,0.84,no,Freyja,18.8,1.8,25.39,frames/f_000181.jpg@93.4s
+B0778,U4,151,identified,Cat + Gamer Volume 2,Wataru Nadatani,0.84,no,CAT+GAMER,18.3,1.5,15.04,frames/f_000181.jpg@93.4s
+B0725,U4,152,identified,Monstress #33,Marjorie Liu,0.84,no,MONSTRESS,34.5,2.9,,frames/f_000190.jpg@97.9s
+B0758,U4,153,identified,Black Butler,Yana Toboso,0.84,no,Black Butler,20.7,1.6,16.68,frames/f_000190.jpg@97.9s
+B0817,U4,154,identified,Freyja,Margrét Ann Thors,0.84,no,Freyja,19.9,1.8,25.39,frames/f_000181.jpg@93.4s
+B0779,U4,155,identified,Cat + Gamer Volume 2,Wataru Nadatani,0.84,no,CAT+GAMER,18.2,1.5,15.04,frames/f_000181.jpg@93.4s
+B0780,U4,156,identified,Charisma's Turn,"Monique W. Morris, Amanda Jones, Susan Arauz Barnes",1.0,yes,CHARISMA'S TURN,21.5,2.3,17.44,frames/f_000190.jpg@97.9s
+B0759,U4,157,identified,Black Butler,Yana Toboso,0.84,no,Black Butler,20.7,1.6,16.68,frames/f_000190.jpg@97.9s
+B0818,U4,158,identified,Freyja,Margrét Ann Thors,0.84,no,Freyja,19.9,2.0,25.39,frames/f_000181.jpg@93.4s
+B0760,U4,159,identified,Black Butler,Yana Toboso,0.84,no,Black Butler,20.7,1.5,16.68,frames/f_000181.jpg@93.4s
+B0819,U4,160,identified,Festival of Shadows,Michael La Ronn,0.84,no,Festival of Shadows,20.8,2.0,24.61,frames/f_000181.jpg@93.4s
+B0781,U4,161,identified,"Check, Please!: Comical Stories about Dating, Relationships, and the Horrible Things We Say to Each Other",Andrew Bayroff,0.84,no,"CHECK, PLEASE!",22.5,2.2,30.49,frames/f_000190.jpg@97.9s
+B0761,U4,162,identified,"Bleach (3-in-1 Edition), Vol. 9",Tite Kubo,0.84,no,BLEACH 1,20.7,1.4,,frames/f_000181.jpg@93.4s
+B0782,U4,163,identified,"Check, Please!: Comical Stories about Dating, Relationships, and the Horrible Things We Say to Each Other",Andrew Bayroff,0.84,no,"CHECK, PLEASE!",22.5,2.2,30.49,frames/f_000190.jpg@97.9s
+B0762,U4,164,identified,BLEACH―ブリーチ― 4,Tite Kubo,0.84,no,BLEACH 4,20.7,1.8,,frames/f_000181.jpg@93.4s
+B0820,U4,165,identified,Fighting Red,Jana` Chantel,1.0,yes,FIGHTING RED,24.7,2.7,16.26,frames/f_000181.jpg@93.4s
+B0783,U4,166,identified,"Cheeky Brat, Vol. 1",Miyuki Mitsubachi,1.0,yes,Cheeky Brat 1,18.6,1.8,12.35,frames/f_000184.jpg@94.8s
+B0763,U4,167,identified,BLEACH―ブリーチ― 5,Tite Kubo,0.84,no,BLEACH 5,20.7,1.7,,frames/f_000181.jpg@93.4s
+B0726,U4,168,identified,Poison Ivy,Peter Cheyney,0.84,no,POISON IVY,34.3,3.0,17.44,frames/f_000190.jpg@97.9s
+B0784,U4,169,identified,"Cheeky Brat, Vol. 1",Miyuki Mitsubachi,1.0,yes,Cheeky Brat,18.6,1.8,12.35,frames/f_000190.jpg@97.9s
+B0821,U4,170,identified,Higehiro,"Shimesaba, booota",1.0,yes,HIGEHIRO,23.3,2.6,18.21,frames/f_000181.jpg@93.4s
+B0764,U4,171,identified,Bleach,Tite Kubo,0.68,no,BLEACH 13,20.7,1.8,17.51,frames/f_000181.jpg@93.4s
+B0727,U4,172,identified,Poison Ivy,Peter Cheyney,0.84,no,POISON IVY,33.9,3.4,17.44,frames/f_000190.jpg@97.9s
+B0785,U4,173,identified,"Cheeky Brat, Vol. 1",Miyuki Mitsubachi,1.0,yes,Cheeky Brat,18.6,1.8,12.35,frames/f_000181.jpg@93.4s
+B0765,U4,174,identified,Bleach,Tite Kubo,0.68,no,BLEACH 16,20.7,1.8,14.98,frames/f_000181.jpg@93.4s
+B0786,U4,175,identified,"Cheeky Brat, Vol. 1",Miyuki Mitsubachi,1.0,yes,Cheeky Brat,18.6,1.8,12.35,frames/f_000181.jpg@93.4s
+B0728,U4,176,identified,"A Sea of Love: The Atlantic Correspondence of Francis and Mathilde Lieber, 1839-1845",Claudia Schnurmann,0.84,no,A SEA OF LOVE,33.6,3.8,,frames/f_000190.jpg@97.9s
+B0766,U4,177,identified,Bleach,Tite Kubo,0.68,no,BLEACH 17,20.7,1.9,14.98,frames/f_000181.jpg@93.4s
+B0787,U4,178,identified,"Cheeky Brat, Vol. 1",Miyuki Mitsubachi,1.0,yes,Cheeky Brat,18.6,1.8,12.35,frames/f_000181.jpg@93.4s
+B0767,U4,179,identified,Bleach,Tite Kubo,0.68,no,BLEACH 18,20.7,1.9,13.07,frames/f_000181.jpg@93.4s
+B0788,U4,180,identified,"Cheeky Brat, Vol. 1",Miyuki Mitsubachi,1.0,yes,Cheeky Brat,17.4,1.9,12.35,frames/f_000181.jpg@93.4s
+B0729,U4,181,identified,A Study in Scarlet,Arthur Conan Doyle,1.0,yes,A STUDY IN SCARLET,35.9,3.4,14.0,frames/f_000190.jpg@97.9s
+B0768,U4,182,identified,Bleach,Tite Kubo,0.68,no,BLEACH 26,20.7,2.0,13.07,frames/f_000181.jpg@93.4s
+B0789,U4,183,identified,"Cheeky Brat, Vol. 1",Miyuki Mitsubachi,1.0,yes,Cheeky Brat,17.4,2.0,12.35,frames/f_000181.jpg@93.4s
+B0769,U4,184,identified,Bleach,Tite Kubo,0.68,no,BLEACH 27,20.7,1.6,20.7,frames/f_000181.jpg@93.4s
+B0827,U4,185,unidentified,,,0,no,GUY FROM BONNEVILLE,24.9,1.8,,frames/f_000184.jpg@94.8s
+B0828,U4,186,unidentified,,,0,no,GUY FROM BONNEVILLE,24.5,1.5,,frames/f_000184.jpg@94.8s
+B0829,U4,187,unidentified,,,0,no,BOW-WOW CLASH,24.4,1.4,,frames/f_000184.jpg@94.8s
+B0853,U4,188,identified,Cursed Princess Club Volume 2,LambCat,1.0,yes,Cursed Princess Club 2,23.8,2.3,25.68,frames/f_000184.jpg@94.8s
+B0830,U4,189,unidentified,,,0,no,BOW-WOW CLASH,24.4,1.4,,frames/f_000184.jpg@94.8s
+B0831,U4,190,unidentified,,,0,no,BOW-WOW CLASH,24.4,1.4,,frames/f_000184.jpg@94.8s
+B0832,U4,191,unidentified,,,0,no,BOW-WOW CLASH,24.4,1.4,,frames/f_000184.jpg@94.8s
+B0833,U4,192,identified,Boruto,Masashi Kishimoto,0.84,no,BORUTO,19.7,1.5,13.73,frames/f_000190.jpg@97.9s
+B0834,U4,193,identified,Boruto,Masashi Kishimoto,0.84,no,BORUTO,19.7,1.4,13.73,frames/f_000190.jpg@97.9s
+B0854,U4,194,identified,Deadpool,"Paul Scheer, Nick Giovannetti, Gerry Duggan, Christopher Hastings, Salva Espin",0.84,no,DEADPOOL,22.4,2.3,29.75,frames/f_000190.jpg@97.9s
+B0835,U4,195,identified,Boruto,Masashi Kishimoto,0.84,no,BORUTO,19.7,1.4,13.73,frames/f_000190.jpg@97.9s
+B0836,U4,196,identified,Boruto,Masashi Kishimoto,0.68,no,BORUTO 4,19.7,1.5,12.94,frames/f_000184.jpg@94.8s
+B0837,U4,197,identified,Boruto,Masashi Kishimoto,0.84,no,BORUTO,19.7,1.4,13.73,frames/f_000190.jpg@97.9s
+B0838,U4,198,identified,Boruto,Masashi Kishimoto,0.84,no,BORUTO,19.7,1.4,13.73,frames/f_000190.jpg@97.9s
+B0839,U4,199,identified,Boruto,Masashi Kishimoto,0.84,no,BORUTO,19.7,1.4,13.73,frames/f_000190.jpg@97.9s
+B0840,U4,200,identified,Boruto,Masashi Kishimoto,0.84,no,BORUTO,19.7,1.4,13.73,frames/f_000190.jpg@97.9s
+B0841,U4,201,identified,Boruto,Masashi Kishimoto,0.84,no,BORUTO,19.7,1.4,13.73,frames/f_000190.jpg@97.9s
+B0842,U4,202,identified,Boruto,Masashi Kishimoto,0.84,no,BORUTO,19.7,1.4,13.73,frames/f_000190.jpg@97.9s
+B0843,U4,203,identified,Boruto,Masashi Kishimoto,0.84,no,BORUTO,19.7,1.4,13.73,frames/f_000190.jpg@97.9s
+B0844,U4,204,identified,Boruto,Masashi Kishimoto,0.84,no,BORUTO,19.7,1.4,13.73,frames/f_000190.jpg@97.9s
+B0845,U4,205,identified,Boruto,Masashi Kishimoto,0.84,no,BORUTO,19.7,1.4,13.73,frames/f_000190.jpg@97.9s
+B0846,U4,206,identified,Boruto,Masashi Kishimoto,0.84,no,BORUTO,19.7,1.4,13.73,frames/f_000190.jpg@97.9s
+B0847,U4,207,identified,Boruto,Masashi Kishimoto,0.84,no,BORUTO,19.7,1.4,13.73,frames/f_000190.jpg@97.9s
+B0848,U4,208,identified,Boruto,Masashi Kishimoto,0.84,no,BORUTO,19.7,1.4,13.73,frames/f_000190.jpg@97.9s
+B0823,U4,209,identified,"The Crown of Wild Olive: Also Munera Pulveris; Pre-Raphaelitism; Arata Pentelici; The Ethics of the Dust; Fiction, Fair and Foul; The Elements of Drawing",John Ruskin,0.68,no,ARATA 6,20.6,1.8,29.58,frames/f_000190.jpg@97.9s
+B0849,U4,210,identified,Boruto,Masashi Kishimoto,0.84,no,BORUTO,19.7,1.4,13.73,frames/f_000190.jpg@97.9s
+B0850,U4,211,identified,Boruto,Masashi Kishimoto,0.84,no,BORUTO,19.7,1.4,13.73,frames/f_000190.jpg@97.9s
+B0851,U4,212,identified,Boruto,Masashi Kishimoto,0.84,no,BORUTO,19.7,1.4,13.73,frames/f_000190.jpg@97.9s
+B0852,U4,213,identified,Boruto,Masashi Kishimoto,0.84,no,BORUTO,19.7,1.4,13.73,frames/f_000190.jpg@97.9s
+B0824,U4,214,identified,Batgirl,Bryan Q. Miller,0.84,no,BATGIRL,28.2,1.8,28.01,frames/f_000190.jpg@97.9s
+B0825,U4,215,identified,Batgirl,Bryan Q. Miller,0.84,no,BATGIRL,28.4,1.7,28.01,frames/f_000190.jpg@97.9s
+B0826,U4,216,identified,Bleach 12: FLOWER ON THE PRECIPICE,Tite Kubo,0.84,no,BLEACH,24.7,1.5,10.57,frames/f_000190.jpg@97.9s
+B0855,U4,217,identified,Fake it,Jennifer Byrne,1.0,yes,Fake it!,20.2,1.8,,frames/f_000190.jpg@97.9s
+B0822,U4,218,identified,Poison Ivy,Peter Cheyney,0.84,no,POISON IVY,34.3,2.6,17.44,frames/f_000184.jpg@94.8s
+B0856,U4,219,unidentified,,,0,no,,22.3,1.9,,frames/f_000184.jpg@94.8s
+B0859,U4,220,identified,Dark Ark,"Cullen Bunn, Mike Marts, Juan Doe",1.0,yes,DARK ARK,19.7,2.2,15.61,frames/f_000190.jpg@97.9s
+B0857,U4,221,identified,Boruto,Masashi Kishimoto,0.84,no,BORUTO,20.3,1.4,13.73,frames/f_000190.jpg@97.9s
+B0858,U4,222,identified,Boruto,Masashi Kishimoto,0.84,no,BORUTO,20.3,1.4,13.73,frames/f_000190.jpg@97.9s
+B0860,U4,223,identified,D-Frag! Vol. 8,Tomoya Haruno,1.0,yes,D-FRAG!,18.1,1.5,,frames/f_000190.jpg@97.9s
+B0861,U4,224,identified,Fake it,Jennifer Byrne,1.0,yes,Fake it!,19.2,1.5,,frames/f_000190.jpg@97.9s
+B0862,U5,1,identified,"I Want to Be a Wall, Vol. 1",Honami Shirono,1.0,yes,I Want to Be a Wall 1,24.2,1.6,14.12,frames/f_000207.jpg@107.2s
+B0927,U5,2,identified,"One Piece, Vol. 2",Eiichiro Oda,1.0,yes,ONE PIECE 2,18.9,1.9,30.31,frames/f_000203.jpg@105.1s
+B0863,U5,3,identified,If You'll Have Me,Eunnie,0.84,no,If You'll Have Me,25.0,3.4,21.02,frames/f_000207.jpg@107.2s
+B0895,U5,4,identified,Medalist 1,TSURUMAIKADA,0.84,no,MEDALIST 1,21.7,1.4,15.96,frames/f_000203.jpg@105.1s
+B0928,U5,5,identified,One Piece: Notebook I Carnet de Notes I Journal I Monkey D. Luffy I モンキー・d・ルフィ I Devil Fruit I Gomu Gomu No Mi I Fan I Manga,Mhmt ONE PIECE,0.68,no,ONE PIECE 18,18.7,1.8,32.49,frames/f_000203.jpg@105.1s
+B0896,U5,6,identified,Medalist 02,つるまいかだ,0.84,no,MEDALIST 2,21.7,1.4,,frames/f_000203.jpg@105.1s
+B0929,U5,7,identified,One Piece: Notebook I Carnet de Notes I Journal I Monkey D. Luffy I モンキー・d・ルフィ I Devil Fruit I Gomu Gomu No Mi I Fan I Manga,Mhmt ONE PIECE,0.68,no,ONE PIECE 25,18.7,1.8,32.49,frames/f_000203.jpg@105.1s
+B0897,U5,8,identified,Medalist 3,TSURUMAIKADA,0.84,no,MEDALIST 3,21.6,1.3,12.13,frames/f_000203.jpg@105.1s
+B0898,U5,9,identified,Medalist 4,TSURUMAIKADA,0.84,no,MEDALIST 4,21.6,1.3,12.14,frames/f_000203.jpg@105.1s
+B0930,U5,10,identified,One Punch Man - Beyond The Perfect Punch: Unauthorized Decoding,Black Publishing,0.68,no,ONE-PUNCH MAN 26,18.4,1.6,,frames/f_000203.jpg@105.1s
+B0864,U5,11,identified,The Infinity Particle: A Graphic Novel,Wendy Xu,1.0,yes,THE INFINITY PARTICLE,27.0,2.5,24.93,frames/f_000206.jpg@106.7s
+B0899,U5,12,identified,Frank B. Jewett: Eleventh Hoover Medalist,Hoover Medal Board of Award,0.68,no,MEDALIST 5,21.6,1.2,,frames/f_000203.jpg@105.1s
+B0931,U5,13,identified,One Punch Man - Beyond The Perfect Punch: Unauthorized Decoding,Black Publishing,0.68,no,ONE-PUNCH MAN 27,18.4,1.6,,frames/f_000203.jpg@105.1s
+B0865,U5,14,identified,"Magia negra, magia blanca",Miriam Araujo,0.68,no,MAGIA 1,21.8,1.8,,frames/f_000210.jpg@108.8s
+B0900,U5,15,identified,Frank B. Jewett: Eleventh Hoover Medalist,Hoover Medal Board of Award,0.68,no,MEDALIST 6,21.6,1.2,,frames/f_000203.jpg@105.1s
+B0932,U5,16,identified,One Punch Man - Beyond The Perfect Punch: Unauthorized Decoding,Black Publishing,0.68,no,ONE-PUNCH MAN 28,18.4,1.7,,frames/f_000203.jpg@105.1s
+B0866,U5,17,identified,Inuyasha Coloring Book,Tyrone Clark,0.68,no,InuYasha 2,21.4,1.7,,frames/f_000207.jpg@107.2s
+B0901,U5,18,identified,Frank B. Jewett: Eleventh Hoover Medalist,Hoover Medal Board of Award,0.68,no,MEDALIST 7,21.6,1.2,,frames/f_000203.jpg@105.1s
+B0933,U5,19,identified,One Punch Man - Beyond The Perfect Punch: Unauthorized Decoding,Black Publishing,0.68,no,ONE-PUNCH MAN 29,18.4,1.7,,frames/f_000203.jpg@105.1s
+B0902,U5,20,identified,Frank B. Jewett: Eleventh Hoover Medalist,Hoover Medal Board of Award,0.68,no,MEDALIST 8,21.5,1.2,,frames/f_000203.jpg@105.1s
+B0867,U5,21,identified,"Magia negra, magia blanca",Miriam Araujo,0.68,no,MAGIA 3,21.1,1.7,,frames/f_000210.jpg@108.8s
+B0952,U5,22,identified,Sherlock Bones 7,Yuma Ando,0.84,no,Sherlock Bones,17.5,2.0,,frames/f_000207.jpg@107.2s
+B0903,U5,23,identified,Frank B. Jewett: Eleventh Hoover Medalist,Hoover Medal Board of Award,0.68,no,MEDALIST 9,21.5,1.2,,frames/f_000203.jpg@105.1s
+B0934,U5,24,identified,"One-Punch Man, Vol. 30",ONE,1.0,yes,ONE-PUNCH MAN 30,18.4,1.7,9.95,frames/f_000203.jpg@105.1s
+B0868,U5,25,identified,Kaiju 8 nº 04 (Duplicate of OL28803335W),"松本直也, Blanca Mira",0.7,no,KAIJU NO. 8 4,21.1,1.6,,frames/f_000206.jpg@106.7s
+B0953,U5,26,identified,Sherlock Bones 7,Yuma Ando,0.84,no,Sherlock Bones,16.4,1.8,,frames/f_000203.jpg@105.1s
+B0904,U5,27,identified,Medalist 10,TSURUMAIKADA,0.84,no,MEDALIST 10,21.4,1.2,14.56,frames/f_000203.jpg@105.1s
+B0935,U5,28,identified,One Punch Man - Beyond The Perfect Punch: Unauthorized Decoding,Black Publishing,0.68,no,ONE-PUNCH MAN 31,18.4,1.7,,frames/f_000203.jpg@105.1s
+B0869,U5,29,identified,"Kaiju No. 8, Vol. 5",Naoya Matsumoto,1.0,yes,KAIJU NO. 8 5,21.1,1.7,13.94,frames/f_000206.jpg@106.7s
+B0905,U5,30,identified,Medalist – Band 11,Tsurumaikada,0.7,no,MEDALIST 11,21.5,1.2,9.26,frames/f_000203.jpg@105.1s
+B0936,U5,31,identified,One Punch Man - Beyond The Perfect Punch: Unauthorized Decoding,Black Publishing,0.68,no,ONE-PUNCH MAN 32,18.4,1.7,,frames/f_000203.jpg@105.1s
+B0870,U5,32,identified,"Kaiju No. 8, Vol. 6",Naoya Matsumoto,1.0,yes,KAIJU NO. 8 6,21.1,1.5,14.36,frames/f_000206.jpg@106.7s
+B0906,U5,33,identified,Frank B. Jewett: Eleventh Hoover Medalist,Hoover Medal Board of Award,0.68,no,MEDALIST 12,21.5,1.2,,frames/f_000207.jpg@107.2s
+B0871,U5,34,identified,"Kaiju No. 8, Vol. 7",Naoya Matsumoto,1.0,yes,KAIJU NO. 8 7,21.1,1.6,14.15,frames/f_000206.jpg@106.7s
+B0907,U5,35,identified,Frank B. Jewett: Eleventh Hoover Medalist,Hoover Medal Board of Award,0.68,no,MEDALIST 13,21.4,1.2,,frames/f_000203.jpg@105.1s
+B0872,U5,36,identified,"Kaiju No. 8, Vol. 9",Naoya Matsumoto,0.84,no,KAIJU NO. 8 8,20.8,1.5,13.94,frames/f_000206.jpg@106.7s
+B0908,U5,37,unidentified,,,0,no,MILES MORALES WITH GREAT POWER,22.8,1.4,,frames/f_000206.jpg@106.7s
+B0873,U5,38,identified,"Kaiju No. 8, Vol. 9",Naoya Matsumoto,1.0,yes,KAIJU NO. 8 9,20.7,1.5,13.94,frames/f_000206.jpg@106.7s
+B0937,U5,39,identified,Oshi no ko - T1,"Aka Akasaka, Mengo Yokoyari",0.68,no,OSHI NO KO 9,18.9,1.8,,frames/f_000210.jpg@108.8s
+B0909,U5,40,identified,"The Mortal Instruments, the Complete Collection: City of Bones; City of Ashes; City of Glass; City of Fallen Angels; City of Lost Souls; City of Heavenly Fire",Cassandra Clare,0.68,no,MORTAL INSTRUMENTS 1,21.3,1.4,129.99,frames/f_000206.jpg@106.7s
+B0874,U5,41,identified,"Magia negra, magia blanca",Miriam Araujo,0.68,no,MAGIA 10,20.7,1.5,,frames/f_000210.jpg@108.8s
+B0910,U5,42,identified,"The Mortal Instruments: The Graphic Novel, Vol. 2",Cassandra Clare,1.0,yes,MORTAL INSTRUMENTS 2,21.3,1.3,15.23,frames/f_000203.jpg@105.1s
+B0875,U5,43,identified,Kaiju No. 8 Volume 11,Naoya Matsumoto,1.0,yes,KAIJU NO. 8 11,20.7,1.5,11.54,frames/f_000206.jpg@106.7s
+B0911,U5,44,identified,"The Mortal Instruments, the Complete Collection: City of Bones; City of Ashes; City of Glass; City of Fallen Angels; City of Lost Souls; City of Heavenly Fire",Cassandra Clare,0.68,no,MORTAL INSTRUMENTS 3,21.2,1.3,129.99,frames/f_000203.jpg@105.1s
+B0938,U5,45,identified,Penguin Highway,Tomihiko Morimi,0.84,no,PENGUIN HIGHWAY,21.1,3.0,24.77,frames/f_000203.jpg@105.1s
+B0876,U5,46,identified,Inuyasha Coloring Book,Tyrone Clark,0.68,no,InuYasha 24,20.7,1.5,,frames/f_000207.jpg@107.2s
+B0912,U5,47,identified,"The Mortal Instruments, the Complete Collection: City of Bones; City of Ashes; City of Glass; City of Fallen Angels; City of Lost Souls; City of Heavenly Fire",Cassandra Clare,0.68,no,MORTAL INSTRUMENTS 4,21.2,1.4,129.99,frames/f_000203.jpg@105.1s
+B0877,U5,48,identified,"Jujutsu Kaisen, Vol. 1",Gege Akutami,1.0,yes,JUJUTSU KAISEN 1,20.4,1.7,20.84,frames/f_000206.jpg@106.7s
+B0878,U5,49,identified,"Jujutsu Kaisen, Vol. 4",Gege Akutami,1.0,yes,JUJUTSU KAISEN 4,20.4,1.8,121.0,frames/f_000207.jpg@107.2s
+B0913,U5,50,identified,My Hero Academia,"Hideyuki Furuhashi, Kohei Horikoshi, Andrea Bernal Asensio",0.68,no,MY HERO ACADEMIA 14,19.2,1.4,,frames/f_000203.jpg@105.1s
+B0939,U5,51,identified,Phantom Tales of the Night - Band 1,Matsuri,0.7,no,Phantom Tales,17.7,1.4,8.71,frames/f_000203.jpg@105.1s
+B0879,U5,52,identified,"Jujutsu Kaisen, Vol. 4",Gege Akutami,1.0,yes,JUJUTSU KAISEN 4,20.4,1.8,121.0,frames/f_000210.jpg@108.8s
+B0914,U5,53,identified,My Hero Academia,"Hideyuki Furuhashi, Kohei Horikoshi, Andrea Bernal Asensio",0.68,no,MY HERO ACADEMIA 15,19.7,1.4,,frames/f_000203.jpg@105.1s
+B0940,U5,54,identified,Phantom Tales of the Night - Band 1,Matsuri,0.7,no,Phantom Tales,17.8,1.5,8.71,frames/f_000203.jpg@105.1s
+B0880,U5,55,identified,Just Between Us,Deborah Bedford,0.84,no,Just Between Us,23.9,3.1,27.99,frames/f_000206.jpg@106.7s
+B0941,U5,56,identified,Phantom Tales of the Night - Band 1,Matsuri,0.7,no,Phantom Tales,17.8,1.5,8.71,frames/f_000203.jpg@105.1s
+B0915,U5,57,identified,Naruto 01,岸本斉史,0.84,no,NARUTO 1,19.7,1.2,,frames/f_000203.jpg@105.1s
+B0942,U5,58,identified,Phantom Tales of the Night - Band 1,Matsuri,0.7,no,Phantom Tales,17.8,1.5,8.71,frames/f_000203.jpg@105.1s
+B0916,U5,59,identified,Naruto 09,Masashi Kishimoto,1.0,yes,NARUTO 9,18.1,1.6,25.46,frames/f_000210.jpg@108.8s
+B0943,U5,60,identified,Phantom Tales of the Night - Band 1,Matsuri,0.7,no,Phantom Tales,17.9,1.4,8.71,frames/f_000203.jpg@105.1s
+B0881,U5,61,identified,"Kekkaishi, Volume 2 (Kekkaishi)",Yellow Tanabe,0.84,no,KEKKAISHI 2,22.3,1.8,,frames/f_000210.jpg@108.8s
+B0917,U5,62,identified,"Naruto, Vol. 38",Masashi Kishimoto,1.0,yes,NARUTO 38,18.9,1.2,12.99,frames/f_000210.jpg@108.8s
+B0944,U5,63,identified,Phantom Tales of the Night - Band 1,Matsuri,0.7,no,Phantom Tales,17.9,1.4,8.71,frames/f_000203.jpg@105.1s
+B0918,U5,64,unidentified,,,0,no,NARUTO 4,18.9,1.4,,frames/f_000203.jpg@105.1s
+B0945,U5,65,identified,Phantom Tales of the Night - Band 1,Matsuri,0.7,no,Phantom Tales,17.9,1.4,8.71,frames/f_000203.jpg@105.1s
+B0882,U5,66,identified,Kiss Number 8,Colleen AF Venable,0.84,no,KISS NUMBER 8,23.1,3.1,9.2,frames/f_000206.jpg@106.7s
+B0946,U5,67,identified,Phantom Tales of the Night - Band 1,Matsuri,0.7,no,Phantom Tales,17.9,1.4,8.71,frames/f_000203.jpg@105.1s
+B0919,U5,68,unidentified,,,0,no,NARUTO 5,18.9,1.4,,frames/f_000203.jpg@105.1s
+B0954,U5,69,identified,Star Wars: The Book of Boba Fett Historien fra serien,Star Wars,0.84,no,STAR WARS,21.7,3.2,22.18,frames/f_000206.jpg@106.7s
+B0883,U5,70,identified,Komi can't communicate 29,Tomohito Oda,1.0,yes,Komi Can't Communicate 29,20.5,1.9,13.23,frames/f_000210.jpg@108.8s
+B0947,U5,71,identified,Pluto,Naoki Urasawa,0.68,no,PLUTO 2,17.9,1.8,16.23,frames/f_000206.jpg@106.7s
+B0884,U5,72,unidentified,,,0,no,Komi Can't Communicate 27,20.1,2.1,,frames/f_000210.jpg@108.8s
+B0948,U5,73,identified,Pluto,Naoki Urasawa,0.68,no,PLUTO 3,17.7,1.6,16.23,frames/f_000206.jpg@106.7s
+B0955,U5,74,identified,Strange Bedfellows,Maggie MacKeever,0.84,no,STRANGE BEDFELLOWS,19.6,2.9,,frames/f_000203.jpg@105.1s
+B0920,U5,75,unidentified,,,0,no,NEW MASTERS THE END IS THE BEGINNING,26.6,3.4,,frames/f_000210.jpg@108.8s
+B0885,U5,76,unidentified,,,0,no,Komi Can't Communicate 27,20.1,2.2,,frames/f_000207.jpg@107.2s
+B0949,U5,77,identified,"Pluto, Vol. 4",Naoki Urasawa,1.0,yes,PLUTO 4,17.7,1.6,41.89,frames/f_000206.jpg@106.7s
+B0886,U5,78,unidentified,,,0,no,Komi Can't Communicate 28,21.6,1.6,,frames/f_000203.jpg@105.1s
+B0950,U5,79,identified,Pluto,Naoki Urasawa,0.68,no,PLUTO 5,17.7,1.7,20.15,frames/f_000206.jpg@106.7s
+B0921,U5,80,unidentified,,,0,no,NEW SUPERMAN MADE IN CHINA,26.6,3.4,,frames/f_000210.jpg@108.8s
+B0887,U5,81,unidentified,,,0,no,Komi Can't Communicate 28,20.1,1.8,,frames/f_000206.jpg@106.7s
+B0922,U5,82,identified,The New Teen Titans,"Marv Wolfman, George Pérez",1.0,yes,THE NEW TEEN TITANS,26.7,3.4,42.89,frames/f_000210.jpg@108.8s
+B0888,U5,83,unidentified,,,0,no,Komi Can't Communicate 31,20.2,1.8,,frames/f_000207.jpg@107.2s
+B0923,U5,84,identified,The New Teen Titans,"Marv Wolfman, George Pérez",1.0,yes,THE NEW TEEN TITANS,26.7,3.4,42.89,frames/f_000210.jpg@108.8s
+B0889,U5,85,identified,"Komi Can’t Communicate, Vol. 34",Tomohito Oda,1.0,yes,Komi Can't Communicate 34,20.2,1.7,14.92,frames/f_000207.jpg@107.2s
+B0924,U5,86,identified,The New Teen Titans,"Marv Wolfman, George Pérez",1.0,yes,THE NEW TEEN TITANS,26.6,3.3,42.89,frames/f_000210.jpg@108.8s
+B0890,U5,87,unidentified,,,0,no,Komi Can't Communicate 35,20.2,1.8,,frames/f_000207.jpg@107.2s
+B0925,U5,88,identified,The New Teen Titans,"Marv Wolfman, George Pérez",1.0,yes,THE NEW TEEN TITANS,26.6,3.7,42.89,frames/f_000210.jpg@108.8s
+B0891,U5,89,unidentified,,,0,no,Komi Can't Communicate 36,20.2,1.8,,frames/f_000206.jpg@106.7s
+B0926,U5,90,identified,The New Teen Titans,"Marv Wolfman, George Pérez",0.84,no,NEW TEEN TITANS,26.7,4.1,42.89,frames/f_000203.jpg@105.1s
+B0892,U5,91,identified,Last Pick: Born to Run,Jason Walz,1.0,yes,LAST PICK BORN TO RUN,21.1,1.7,21.59,frames/f_000210.jpg@108.8s
+B0956,U5,92,identified,The Summer I Turned Pretty,Jenny Han,0.7,no,SUMMER,18.0,5.0,8.0,frames/f_000203.jpg@105.1s
+B0893,U5,93,identified,Last Pick: Born to Run,Jason Walz,1.0,yes,LAST PICK BORN TO RUN,21.9,1.6,21.59,frames/f_000203.jpg@105.1s
+B0894,U5,94,unidentified,,,0,no,LAST PICK RISE UP,21.9,1.7,,frames/f_000203.jpg@105.1s
+B0962,U5,95,unidentified,,,0,no,,19.7,1.0,,frames/f_000206.jpg@106.7s
+B0974,U5,96,unidentified,,,0,no,,18.3,1.3,,frames/f_000206.jpg@106.7s
+B0963,U5,97,unidentified,,,0,no,,19.9,1.4,,frames/f_000206.jpg@106.7s
+B0975,U5,98,unidentified,,,0,no,,18.1,1.8,,frames/f_000206.jpg@106.7s
+B0964,U5,99,unidentified,,,0,no,,20.0,1.6,,frames/f_000206.jpg@106.7s
+B0976,U5,100,unidentified,,,0,no,,18.1,2.2,,frames/f_000206.jpg@106.7s
+B0965,U5,101,unidentified,,,0,no,,20.4,1.7,,frames/f_000206.jpg@106.7s
+B0977,U5,102,unidentified,,,0,no,,18.0,2.3,,frames/f_000206.jpg@106.7s
+B0966,U5,103,unidentified,,,0,no,,20.7,1.6,,frames/f_000206.jpg@106.7s
+B0967,U5,104,identified,Plato's Symposium: A Translation by Seth Benardete with Commentaries by Allan Bloom and Seth Benardete,"Plato, Allan Bloom",0.84,no,Bloom,22.8,2.7,25.79,frames/f_000206.jpg@106.7s
+B0978,U5,105,unidentified,,,0,no,,18.0,2.8,,frames/f_000206.jpg@106.7s
+B0979,U5,106,unidentified,,,0,no,,23.3,3.4,,frames/f_000206.jpg@106.7s
+B0959,U5,107,identified,"I Want to Be a Wall, Vol. 1",Honami Shirono,1.0,yes,I Want to Be a Wall 1,25.1,1.4,14.12,frames/f_000206.jpg@106.7s
+B0990,U5,108,unidentified,,,0,no,,23.3,1.4,,frames/f_000206.jpg@106.7s
+B0960,U5,109,identified,"I Want to Be a Wall, Vol. 2",Honami Shirono,1.0,yes,I Want to Be a Wall 2,24.7,1.6,,frames/f_000207.jpg@107.2s
+B1021,U5,110,unidentified,,,0,no,,11.6,2.7,,frames/f_000206.jpg@106.7s
+B0991,U5,111,unidentified,,,0,no,,23.5,1.2,,frames/f_000206.jpg@106.7s
+B0961,U5,112,identified,"I Want to Be a Wall, Vol. 3",Honami Shirono,1.0,yes,I Want to Be a Wall 3,24.8,1.4,14.67,frames/f_000207.jpg@107.2s
+B0992,U5,113,unidentified,,,0,no,,23.7,1.2,,frames/f_000206.jpg@106.7s
+B1022,U5,114,unidentified,,,0,no,,11.6,2.4,,frames/f_000206.jpg@106.7s
+B0993,U5,115,unidentified,,,0,no,,23.8,1.3,,frames/f_000206.jpg@106.7s
+B1023,U5,116,unidentified,,,0,no,,11.6,2.3,,frames/f_000206.jpg@106.7s
+B0994,U5,117,unidentified,,,0,no,,24.0,1.4,,frames/f_000206.jpg@106.7s
+B0995,U5,118,unidentified,,,0,no,,24.2,1.4,,frames/f_000206.jpg@106.7s
+B1024,U5,119,unidentified,,,0,no,,11.6,2.4,,frames/f_000206.jpg@106.7s
+B0996,U5,120,identified,Sherlock Bones 7,Yuma Ando,0.84,no,Sherlock Bones,16.0,1.8,,frames/f_000206.jpg@106.7s
+B1025,U5,121,unidentified,,,0,no,,11.6,2.5,,frames/f_000206.jpg@106.7s
+B0997,U5,122,unidentified,,,0,no,,17.6,1.1,,frames/f_000206.jpg@106.7s
+B1026,U5,123,unidentified,,,0,no,,11.6,2.4,,frames/f_000206.jpg@106.7s
+B0998,U5,124,unidentified,,,0,no,,17.8,1.1,,frames/f_000206.jpg@106.7s
+B0999,U5,125,unidentified,,,0,no,,18.1,1.1,,frames/f_000206.jpg@106.7s
+B1027,U5,126,unidentified,,,0,no,,11.6,2.4,,frames/f_000206.jpg@106.7s
+B0980,U5,127,identified,One Punch Man - Beyond The Perfect Punch: Unauthorized Decoding,Black Publishing,0.68,no,ONE-PUNCH MAN 32,18.2,1.6,,frames/f_000206.jpg@106.7s
+B1000,U5,128,identified,Spider-Man: Kraven's Last Hunt Marvel Select,Marc DeMatteis,0.84,no,SPIDER-MAN,25.0,2.1,,frames/f_000207.jpg@107.2s
+B0981,U5,129,identified,Prepared! the Expanded Collection of One-Shot Adventures (5E),Jon Sawatsky,0.7,no,The One-Shot Collection,26.9,1.4,,frames/f_000206.jpg@106.7s
+B1028,U5,130,unidentified,,,0,no,,11.6,2.4,,frames/f_000206.jpg@106.7s
+B1001,U5,131,unidentified,,,0,no,,24.9,1.2,,frames/f_000206.jpg@106.7s
+B0982,U5,132,identified,"[Oshi No Ko], Vol. 1",Aka Akasaka,0.84,no,OSHI NO KO,18.4,1.4,20.86,frames/f_000207.jpg@107.2s
+B1002,U5,133,identified,Spider-Man: Kraven's Last Hunt Marvel Select,Marc DeMatteis,0.84,no,SPIDER-MAN,23.5,1.8,,frames/f_000207.jpg@107.2s
+B0983,U5,134,identified,【推しの子】 8 [Oshi no Ko 8],AKA AKASAKA,1.0,yes,OSHI NO KO 8,20.5,2.1,,frames/f_000210.jpg@108.8s
+B1029,U5,135,unidentified,,,0,no,,11.6,2.4,,frames/f_000206.jpg@106.7s
+B1003,U5,136,identified,Spider-Man: Kraven's Last Hunt Marvel Select,Marc DeMatteis,0.84,no,SPIDER-MAN,19.6,2.5,,frames/f_000207.jpg@107.2s
+B0984,U5,137,identified,Peach Boy Riverside 6,"Coolkyousinnjya, Johanne",1.0,yes,PEACH BOY RIVERSIDE 6,22.6,2.1,14.06,frames/f_000210.jpg@108.8s
+B1030,U5,138,unidentified,,,0,no,,11.6,2.4,,frames/f_000206.jpg@106.7s
+B1004,U5,139,identified,Spider-Man: Kraven's Last Hunt Marvel Select,Marc DeMatteis,0.84,no,SPIDER-MAN,21.6,1.4,,frames/f_000206.jpg@106.7s
+B0985,U5,140,identified,Peach Boy Riverside 11,"Coolkyousinnjya, Johanne",1.0,yes,PEACH BOY RIVERSIDE 11,23.2,1.4,19.04,frames/f_000206.jpg@106.7s
+B1005,U5,141,identified,Star Trek: A Cultural History,M. Keith Booker,0.84,no,STAR TREK,21.8,1.4,53.09,frames/f_000206.jpg@106.7s
+B1031,U5,142,unidentified,,,0,no,,11.6,2.5,,frames/f_000206.jpg@106.7s
+B1006,U5,143,identified,Star Trek: A Cultural History,M. Keith Booker,0.84,no,STAR TREK,21.6,1.7,53.09,frames/f_000206.jpg@106.7s
+B1007,U5,144,identified,Star Trek Legion Of Superheroes,Jeffrey Moy,1.0,yes,STAR TREK LEGION,21.7,1.7,,frames/f_000206.jpg@106.7s
+B1032,U5,145,unidentified,,,0,no,,11.6,2.5,,frames/f_000206.jpg@106.7s
+B0968,U5,146,identified,The new mutants,Ramzi Fawaz,0.84,no,MARVEL THE NEW MUTANTS,23.7,1.3,47.58,frames/f_000206.jpg@106.7s
+B1008,U5,147,identified,Star Trek: A Cultural History,M. Keith Booker,0.84,no,STAR TREK,22.3,1.5,53.09,frames/f_000206.jpg@106.7s
+B0986,U5,148,identified,The seven deadly sins,Corey Taylor,0.68,no,The Seven Deadly Sins 4,17.5,1.4,,frames/f_000206.jpg@106.7s
+B1009,U5,149,identified,Star Trek: A Cultural History,M. Keith Booker,0.84,no,STAR TREK,22.4,1.5,53.09,frames/f_000206.jpg@106.7s
+B1033,U5,150,unidentified,,,0,no,,11.6,2.5,,frames/f_000206.jpg@106.7s
+B1010,U5,151,identified,Star Trek: A Cultural History,M. Keith Booker,0.84,no,STAR TREK,22.6,1.7,53.09,frames/f_000206.jpg@106.7s
+B1034,U5,152,unidentified,,,0,no,,11.6,2.5,,frames/f_000206.jpg@106.7s
+B1011,U5,153,identified,"Marvel Encyclopedia, New Edition","Stephen Wiacek, DK, Stan Lee, Adam Bray",0.7,no,MARVEL,22.8,1.7,32.56,frames/f_000206.jpg@106.7s
+B0969,U5,154,unidentified,,,0,no,NARUTO 5,19.8,1.1,,frames/f_000210.jpg@108.8s
+B1012,U5,155,identified,"Marvel Encyclopedia, New Edition","Stephen Wiacek, DK, Stan Lee, Adam Bray",0.7,no,MARVEL,22.8,1.7,32.56,frames/f_000206.jpg@106.7s
+B1035,U5,156,unidentified,,,0,no,,11.6,2.5,,frames/f_000206.jpg@106.7s
+B1013,U5,157,identified,Mandalorian,RH Disney,0.84,no,MANDALORIAN,17.6,1.8,12.53,frames/f_000206.jpg@106.7s
+B1014,U5,158,identified,Mandalorian,RH Disney,0.84,no,MANDALORIAN,17.8,1.8,12.53,frames/f_000206.jpg@106.7s
+B1036,U5,159,unidentified,,,0,no,,11.6,2.5,,frames/f_000206.jpg@106.7s
+B1015,U5,160,identified,Mandalorian,RH Disney,0.84,no,MANDALORIAN,18.0,1.8,12.53,frames/f_000206.jpg@106.7s
+B1016,U5,161,identified,Star Wars: The Book of Boba Fett Historien fra serien,Star Wars,0.84,no,STAR WARS,24.7,2.2,22.18,frames/f_000206.jpg@106.7s
+B1037,U5,162,unidentified,,,0,no,,11.6,2.5,,frames/f_000206.jpg@106.7s
+B0970,U5,163,unidentified,,,0,no,NARUTO 40,19.0,1.3,,frames/f_000210.jpg@108.8s
+B1038,U5,164,unidentified,,,0,no,,11.6,2.5,,frames/f_000206.jpg@106.7s
+B0971,U5,165,unidentified,,,0,no,NARUTO 42,19.6,1.4,,frames/f_000210.jpg@108.8s
+B1039,U5,166,unidentified,,,0,no,,11.6,2.5,,frames/f_000206.jpg@106.7s
+B0972,U5,167,identified,Nausicaä of the Valley of the Wind,Hayao Miyazaki,1.0,yes,NAUSICAÄ,30.5,3.0,45.72,frames/f_000206.jpg@106.7s
+B1017,U5,168,identified,Strange Bedfellows,Maggie MacKeever,0.84,no,STRANGE BEDFELLOWS,19.8,2.6,,frames/f_000206.jpg@106.7s
+B1040,U5,169,unidentified,,,0,no,,11.6,2.5,,frames/f_000206.jpg@106.7s
+B1018,U5,170,identified,Superman,Mark Millar,0.84,no,SUPERMAN,19.8,2.9,16.93,frames/f_000206.jpg@106.7s
+B1041,U5,171,unidentified,,,0,no,,11.6,2.5,,frames/f_000206.jpg@106.7s
+B0973,U5,172,identified,The New Teen Titans,"Marv Wolfman, George Pérez",1.0,yes,THE NEW TEEN TITANS,26.6,3.5,42.89,frames/f_000210.jpg@108.8s
+B1042,U5,173,unidentified,,,0,no,,11.6,2.5,,frames/f_000206.jpg@106.7s
+B1019,U5,174,identified,Superman Brainiac,Geoff Johns,0.84,no,SUPERMAN BRAINIAC,20.5,3.4,19.98,frames/f_000206.jpg@106.7s
+B0987,U5,175,identified,Meet Sailor Moon #1,武内 直子,0.84,no,Sailor Moon,19.9,2.7,,frames/f_000206.jpg@106.7s
+B1043,U5,176,unidentified,,,0,no,,11.6,2.5,,frames/f_000206.jpg@106.7s
+B1020,U5,177,identified,Superman,Mark Millar,0.84,no,SUPERMAN,20.7,2.5,16.93,frames/f_000206.jpg@106.7s
+B0988,U5,178,identified,Meet Sailor Moon #1,武内 直子,0.84,no,Sailor Moon,19.9,2.5,,frames/f_000206.jpg@106.7s
+B1044,U5,179,unidentified,,,0,no,,11.6,2.5,,frames/f_000206.jpg@106.7s
+B0989,U5,180,unidentified,,,0,no,,19.5,1.6,,frames/f_000206.jpg@106.7s
+B1046,U5,181,identified,One Punch Man - Beyond The Perfect Punch: Unauthorized Decoding,Black Publishing,0.68,no,ONE-PUNCH MAN 26,18.0,1.4,,frames/f_000210.jpg@108.8s
+B1047,U5,182,identified,Star Wars: The Book of Boba Fett Historien fra serien,Star Wars,0.84,no,STAR WARS,20.4,2.2,22.18,frames/f_000207.jpg@107.2s
+B1051,U5,183,identified,Plato's Symposium: A Translation by Seth Benardete with Commentaries by Allan Bloom and Seth Benardete,"Plato, Allan Bloom",0.84,no,Bloom,23.6,3.8,25.79,frames/f_000210.jpg@108.8s
+B1055,U5,184,identified,Piece by Piece: How Stephen Sondheim Made Musical Puzzles Come Alive,Erin Frankel,0.84,no,PIECE BY PIECE,20.1,1.1,19.25,frames/f_000210.jpg@108.8s
+B1057,U5,185,identified,Strange Bedfellows,Maggie MacKeever,0.84,no,STRANGE BEDFELLOWS,19.9,2.2,,frames/f_000210.jpg@108.8s
+B1052,U5,186,identified,The New Teen Titans,"Marv Wolfman, George Pérez",1.0,yes,THE NEW TEEN TITANS,26.2,3.8,42.89,frames/f_000210.jpg@108.8s
+B1053,U5,187,identified,The New Teen Titans,"Marv Wolfman, George Pérez",1.0,yes,THE NEW TEEN TITANS,26.2,3.8,42.89,frames/f_000210.jpg@108.8s
+B1048,U5,188,unidentified,,,0,no,Komi Can't Communicate 38,20.1,1.5,,frames/f_000210.jpg@108.8s
+B1054,U5,189,identified,"Robin, year one",Chuck Dixon,1.0,yes,Robin Year One,26.2,3.7,16.95,frames/f_000210.jpg@108.8s
+B1049,U5,190,unidentified,,,0,no,LAST PICK RISE UP,22.8,2.3,,frames/f_000210.jpg@108.8s
+B1056,U5,191,identified,“Simple” Project Management: for Noobs to Pros: Simple Enough for the First Project Complex Enough to be Steppingstones to the PMP certification,Ng Wei Kwan PMP,0.63,no,PROJECT NOUGH,19.6,3.8,31.82,frames/f_000210.jpg@108.8s
+B1058,U5,192,identified,This Place Kills Me: A Graphic Novel,Mariko Tamaki,1.0,yes,THIS PLACE KILLS ME,19.9,2.6,24.79,frames/f_000210.jpg@108.8s
+B1050,U5,193,identified,The Walz genealogical record,Roy Walz,1.0,yes,WALZ,22.8,2.6,,frames/f_000210.jpg@108.8s
+B1060,U5,194,unidentified,,,0,no,,21.6,1.2,,frames/f_000217.jpg@112.8s
+B1061,U5,195,unidentified,,,0,no,,21.4,1.5,,frames/f_000217.jpg@112.8s
+B1062,U5,196,unidentified,,,0,no,,21.0,1.6,,frames/f_000217.jpg@112.8s
+B1063,U5,197,unidentified,,,0,no,,21.0,1.6,,frames/f_000217.jpg@112.8s
+B1064,U5,198,identified,"Report of the Board of Managers of the St. John's Orphan Asylum, from the 10th of April 1851 to the 1st of June 1852, including fourteen months","St. John's Orphan Asylum (Philadelphia, Pa.)",0.84,no,JUNE ORPHAN,20.7,2.3,,frames/f_000217.jpg@112.8s
+B1065,U5,199,identified,"Report of the Board of Managers of the St. John's Orphan Asylum, from the 10th of April 1851 to the 1st of June 1852, including fourteen months","St. John's Orphan Asylum (Philadelphia, Pa.)",0.84,no,JUNE ORPHAN,19.5,2.1,,frames/f_000217.jpg@112.8s
+B1066,U5,200,identified,"Report of the Board of Managers of the St. John's Orphan Asylum, from the 10th of April 1851 to the 1st of June 1852, including fourteen months","St. John's Orphan Asylum (Philadelphia, Pa.)",0.84,no,JUNE ORPHAN,18.5,2.2,,frames/f_000217.jpg@112.8s
+B1067,U5,201,identified,Plato's Symposium: A Translation by Seth Benardete with Commentaries by Allan Bloom and Seth Benardete,"Plato, Allan Bloom",0.84,no,Bloom,15.5,2.2,25.79,frames/f_000217.jpg@112.8s
+B1121,U6,1,identified,Promise Me,Harlan Coben,0.67,no,Promises,17.9,1.2,13.27,frames/f_000230.jpg@134.8s
+B1150,U6,2,identified,Fearless,Lauren Roberts,0.84,no,FEARLESS,19.5,2.1,13.1,frames/f_000230.jpg@134.8s
+B1096,U6,3,identified,Gilded,Marissa Meyer,1.0,yes,GILDED MARISSA MEYER,24.6,3.0,23.68,frames/f_000230.jpg@134.8s
+B1071,U6,4,identified,I Am Number Four : the Lost Files,Pittacus Lore,1.0,yes,I AM NUMBER FOUR THE LOST FILES PITTACUS LORE,20.8,3.4,18.46,frames/f_000230.jpg@134.8s
+B1122,U6,5,unidentified,,,0,no,THE DEMON KING CASSANDRA CLARE,18.5,2.1,,frames/f_000230.jpg@134.8s
+B1151,U6,6,identified,Dark inside,Jeyn Roberts,1.0,yes,DARK INSIDE JEYN ROBERTS,19.8,2.5,16.07,frames/f_000230.jpg@134.8s
+B1097,U6,7,identified,Renegades,Marissa Meyer,1.0,yes,RENEGADES MARISSA MEYER,24.4,4.2,17.29,frames/f_000230.jpg@134.8s
+B1123,U6,8,identified,The Floating World,Axie Oh,1.0,yes,THE FLOATING WORLD AXIE OH,18.8,2.7,24.99,frames/f_000230.jpg@134.8s
+B1179,U6,9,identified,The Darkest Minds,Alexandra Bracken,0.99,yes,THE DARKEST MIND ALEXANDRA BRACKEN,17.9,2.6,11.57,frames/f_000230.jpg@134.8s
+B1072,U6,10,identified,The Legacy Chronicles: Out of the Shadows,Pittacus Lore,1.0,yes,THE LEGACY CHRONICLES PITTACUS LORE,20.7,3.4,12.91,frames/f_000230.jpg@134.8s
+B1152,U6,11,unidentified,,,0,no,BEMUSED N.H. SENZEL,20.2,2.5,,frames/f_000230.jpg@134.8s
+B1124,U6,12,identified,Star Wars - The High Republic - Midnight Horizon,Daniel José Older,1.0,yes,MIDNIGHT HORIZON DANIEL JOSÉ OLDER,19.2,2.5,15.84,frames/f_000230.jpg@134.8s
+B1098,U6,13,identified,Supernova,Marissa Meyer,1.0,yes,SUPERNOVA MARISSA MEYER,24.1,3.8,19.65,frames/f_000230.jpg@134.8s
+B1180,U6,14,identified,The Star Wars Archives. 1999–2005,"Paul Duncan, TASCHEN",0.84,no,STAR WARS ARCHIVES,18.2,2.8,64.49,frames/f_000230.jpg@134.8s
+B1153,U6,15,unidentified,,,0,no,Tide of Triumph ECHO BINGHAM,20.5,3.7,,frames/f_000230.jpg@134.8s
+B1073,U6,16,identified,Return to Zero,Pittacus Lore,1.0,yes,RETURN TO ZERO PITTACUS LORE,22.0,3.0,17.56,frames/f_000230.jpg@134.8s
+B1125,U6,17,identified,Little Thieves,Margaret Owen,1.0,yes,LITTLE THIEVES MARGARET OWEN,19.8,2.5,20.08,frames/f_000230.jpg@134.8s
+B1099,U6,18,identified,Winter,Marissa Meyer,1.0,yes,WINTER MARISSA MEYER,24.1,3.8,22.48,frames/f_000230.jpg@134.8s
+B1181,U6,19,identified,Cinder,Marissa Meyer,0.84,no,CINDER,18.4,3.0,17.18,frames/f_000230.jpg@134.8s
+B1154,U6,20,unidentified,,,0,no,LORD OF STEEL AND BONE L.B. BLACK,20.5,2.6,,frames/f_000230.jpg@134.8s
+B1126,U6,21,identified,Painted Devils,Margaret Owen,1.0,yes,PAINTED DEVILS MARGARET OWEN,20.2,2.8,19.03,frames/f_000230.jpg@134.8s
+B1074,U6,22,identified,United as One,Pittacus Lore,1.0,yes,UNITED AS ONE PITTACUS LORE,22.1,3.4,18.46,frames/f_000230.jpg@134.8s
+B1182,U6,23,unidentified,,,0,no,BRIGHTER THAN THE SUN ALEXANDRA BRACKEN,18.8,2.7,,frames/f_000230.jpg@134.8s
+B1100,U6,24,unidentified,,,0,no,Prince of Song & Sword RACHEL E. CARTER,22.0,1.5,,frames/f_000230.jpg@134.8s
+B1155,U6,25,unidentified,,,0,no,LADY OF STEEL AND STRAW L.B. BLACK,20.8,2.6,,frames/f_000230.jpg@134.8s
+B1127,U6,26,identified,Dark Rise,C. S. Pacat,1.0,yes,DARK RISE C.S. PACAT,20.7,3.0,19.88,frames/f_000230.jpg@134.8s
+B1075,U6,27,unidentified,,,0,no,BEAUTY REBORN MARIE LU,22.1,2.3,,frames/f_000230.jpg@134.8s
+B1101,U6,28,identified,Prisoner of night and fog,Anne Blankman,1.0,yes,Prisoner of Night and Fog ANNE BLANKMAN,21.1,3.3,18.2,frames/f_000230.jpg@134.8s
+B1183,U6,29,identified,A Darker Shade of Magic,V. E. Schwab,1.0,yes,DARKER SHADE OF MAGIC V.E. SCHWAB,19.2,2.5,20.24,frames/f_000230.jpg@134.8s
+B1156,U6,30,unidentified,,,0,no,FUGITIVE L.B. BLACK,21.1,2.7,,frames/f_000230.jpg@134.8s
+B1128,U6,31,identified,Dark Heir,C. S. Pacat,1.0,yes,DARK HEIR C.S. PACAT,21.1,3.0,23.27,frames/f_000230.jpg@134.8s
+B1076,U6,32,identified,The Kingdom of Back,"Marie Lu, Lauren Ezzo",1.0,yes,KINGDOM OF BACK MARIE LU,24.2,2.9,15.57,frames/f_000230.jpg@134.8s
+B1184,U6,33,unidentified,,,0,no,DARKER THAN FOUR L.B. BLACK,14.9,2.0,,frames/f_000230.jpg@134.8s
+B1102,U6,34,identified,Midnight City,J. Barton Mitchell,1.0,yes,MIDNIGHT CITY J. BARTON MITCHELL,20.7,3.1,22.46,frames/f_000230.jpg@134.8s
+B1157,U6,35,identified,Ruthless Vows,Rebecca Ross,1.0,yes,RUTHLESS VOWS REBECCA ROSS,18.4,1.7,34.98,frames/f_000230.jpg@134.8s
+B1077,U6,36,identified,Legend,Marie Lu,1.0,yes,LEGEND MARIE LU,21.3,3.0,16.12,frames/f_000230.jpg@134.8s
+B1129,U6,37,unidentified,,,0,no,DOROTHY MUST DIE DANIELE PAIGE,18.2,3.0,,frames/f_000230.jpg@134.8s
+B1185,U6,38,unidentified,,,0,no,NIGHT OF THE SOUL C.S. PACAT,15.3,2.2,,frames/f_000230.jpg@134.8s
+B1158,U6,39,identified,Allegiant,Veronica Roth,1.0,yes,ALLEGIANT VERONICA ROTH,20.0,5.0,9.5,frames/f_000230.jpg@134.8s
+B1103,U6,40,unidentified,,,0,no,SILVERED TOWER J. BARTON MITCHELL,20.7,2.7,,frames/f_000230.jpg@134.8s
+B1078,U6,41,identified,The Midnight Star,Marie Lu,1.0,yes,MIDNIGHT STAR MARIE LU,20.0,5.0,15.21,frames/f_000230.jpg@134.8s
+B1186,U6,42,identified,Strange the Dreamer,Laini Taylor,1.0,yes,STRANGE THE DREAMER LAINI TAYLOR,15.8,2.2,19.64,frames/f_000230.jpg@134.8s
+B1130,U6,43,unidentified,,,0,no,THE END OF OZ DANIELE PAIGE,18.5,2.3,,frames/f_000230.jpg@134.8s
+B1159,U6,44,unidentified,,,0,no,BOTH SIDES NOW VERONICA ROTH,16.7,2.2,,frames/f_000230.jpg@134.8s
+B1079,U6,45,identified,Rebel,Marie Lu,1.0,yes,REBEL MARIE LU,22.9,2.8,18.64,frames/f_000230.jpg@134.8s
+B1104,U6,46,identified,A Chorus Rises,Bethany C. Morrow,1.0,yes,A CHORUS RISES BETHANY C. MORROW,20.7,2.4,12.61,frames/f_000230.jpg@134.8s
+B1187,U6,47,identified,Muse of Nightmares,Laini Taylor,1.0,yes,MUSE OF NIGHTMARES LAINI TAYLOR,16.1,2.7,19.74,frames/f_000230.jpg@134.8s
+B1131,U6,48,unidentified,,,0,no,YELLOW BRICK WAR DANIELE PAIGE,18.8,2.2,,frames/f_000230.jpg@134.8s
+B1160,U6,49,identified,Carve the Mark,Veronica Roth,1.0,yes,CARVE THE MARK VERONICA ROTH,17.1,2.9,15.0,frames/f_000230.jpg@134.8s
+B1105,U6,50,identified,A Song Below Water,Bethany C. Morrow,1.0,yes,A Song Below Water BETHANY C. MORROW,20.8,2.8,13.21,frames/f_000230.jpg@134.8s
+B1080,U6,51,identified,The Rose Society,Marie Lu,1.0,yes,ROSE SOCIETY MARIE LU,20.0,5.0,16.78,frames/f_000230.jpg@134.8s
+B1188,U6,52,identified,Ghosts of the Shadow Market,"Cassandra Clare, Sarah Rees Brennan",1.0,yes,GHOSTS OF THE SHADOW MARKET CASSANDRA CLARE,13.9,2.7,20.14,frames/f_000230.jpg@134.8s
+B1132,U6,53,identified,A Drop of Venom,Sajni Patel,1.0,yes,A DROP OF VENOM SAJNI PATEL,19.0,2.3,17.17,frames/f_000230.jpg@134.8s
+B1161,U6,54,identified,Carve the Mark 2-Book Paperback Box Set: Carve the Mark and The Fates Divide,Veronica Roth,1.0,yes,THE FATES DIVIDE VERONICA ROTH,17.6,2.6,24.99,frames/f_000230.jpg@134.8s
+B1106,U6,55,unidentified,,,0,no,MISS BURN AMY A. TATE,21.1,2.2,,frames/f_000230.jpg@134.8s
+B1133,U6,56,identified,A Touch of Blood,Sajni Patel,1.0,yes,A TOUCH OF BLOOD SAJNI PATEL,19.5,2.6,16.72,frames/f_000230.jpg@134.8s
+B1189,U6,57,identified,Chain of Gold,Cassandra Clare,1.0,yes,CHAIN OF GOLD CASSANDRA CLARE,14.0,2.6,16.9,frames/f_000230.jpg@134.8s
+B1081,U6,58,identified,Steelstriker,Marie Lu,0.98,yes,STEELSTRIKE MARIE LU,23.1,2.9,14.34,frames/f_000230.jpg@134.8s
+B1162,U6,59,unidentified,,,0,no,BENEATH THESE CURSED TREES ROTH,19.5,2.5,,frames/f_000230.jpg@134.8s
+B1107,U6,60,identified,"A Monster Calls. Patrick Ness, Siobhan Dowd",Patrick Ness,0.84,no,NESS PATRICK NESS,21.5,1.4,19.9,frames/f_000230.jpg@134.8s
+B1134,U6,61,unidentified,,,0,no,BATTLES & SLAGS TAMORA PIERCE,19.8,2.7,,frames/f_000230.jpg@134.8s
+B1190,U6,62,identified,Stay Awake,Megan Goldin,1.0,yes,STAY AWAKE MEGAN GOLDIN,14.3,2.6,18.66,frames/f_000230.jpg@134.8s
+B1082,U6,63,identified,A Court of Frost and Starlight,Sarah J. Maas,1.0,yes,A COURT OF FROST AND STARLIGHT SARAH J. MAAS,23.4,2.2,19.18,frames/f_000230.jpg@134.8s
+B1108,U6,64,identified,A Monster Calls,"Patrick Ness, Jim Kay, Siobhan Dowd",1.0,yes,MONSTER PATRICK NESS,21.8,2.3,16.59,frames/f_000230.jpg@134.8s
+B1163,U6,65,unidentified,,,0,no,WHEN WE WERE CURSED ROTH,19.8,2.1,,frames/f_000230.jpg@134.8s
+B1191,U6,66,unidentified,,,0,no,BENEATH THE SURFACE L.B. BLACK,14.6,2.5,,frames/f_000230.jpg@134.8s
+B1135,U6,67,identified,"Tempests and Slaughter (The Numair Chronicles, Book One)",Tamora Pierce,1.0,yes,TEMPESTS AND SLAUGHTER TAMORA PIERCE,20.2,3.0,17.36,frames/f_000230.jpg@134.8s
+B1083,U6,68,unidentified,,,0,no,ALL THIS TIME MIKKI DOUGHTRY,23.6,2.6,,frames/f_000230.jpg@134.8s
+B1109,U6,69,identified,Chaos Walking,Patrick Ness,1.0,yes,CHAOS WALKING PATRICK NESS,22.0,2.5,17.45,frames/f_000230.jpg@134.8s
+B1164,U6,70,identified,Blood Like Fate,Liselle Sambury,1.0,yes,BLOOD LIKE FATE LISELLE SAMBURY,20.2,2.4,16.34,frames/f_000230.jpg@134.8s
+B1192,U6,71,unidentified,,,0,no,CELESTIAL MONSTER AXIE OH,14.9,2.1,,frames/f_000230.jpg@134.8s
+B1084,U6,72,unidentified,,,0,no,EVERY SPIRAL OF FALLING,23.9,3.4,,frames/f_000230.jpg@134.8s
+B1165,U6,73,identified,Blood Like Magic,Liselle Sambury,1.0,yes,BLOOD LIKE MAGIC LISELLE SAMBURY,20.5,2.6,15.91,frames/f_000230.jpg@134.8s
+B1110,U6,74,unidentified,,,0,no,The Floating Islands THALIA CHALTAS,22.0,3.6,,frames/f_000230.jpg@134.8s
+B1136,U6,75,unidentified,,,0,no,TOTALLY A SPICE OF LIFE TAMORA PIERCE,20.7,2.5,,frames/f_000230.jpg@134.8s
+B1193,U6,76,unidentified,,,0,no,A PECULIAR PERIL SAMUEL R. DELANY,15.3,3.0,,frames/f_000230.jpg@134.8s
+B1166,U6,77,identified,Cytonic,Brandon Sanderson,1.0,yes,CYTONIC BRANDON SANDERSON,20.8,2.8,20.49,frames/f_000230.jpg@134.8s
+B1137,U6,78,unidentified,,,0,no,THERE WILL COME A DARK SKY HANNAH PULLMAN,20.9,2.6,,frames/f_000230.jpg@134.8s
+B1085,U6,79,identified,These witches don't burn,Isabel Sterling,1.0,yes,THESE WITCHES DON'T BURN ISABEL STERLING,23.9,3.3,12.43,frames/f_000230.jpg@134.8s
+B1111,U6,80,identified,Girls of Paper and Fire,Natasha Ngan,1.0,yes,GIRLS OF PAPER AND FIRE NATASHA NGAN,22.3,2.6,12.99,frames/f_000230.jpg@134.8s
+B1194,U6,81,unidentified,,,0,no,THE PERILOUS LIFE DA PARTNERS,12.0,3.4,,frames/f_000230.jpg@134.8s
+B1138,U6,82,unidentified,,,0,no,WHAT WISE MEN DO PHILIP PULLMAN,22.8,2.8,,frames/f_000230.jpg@134.8s
+B1167,U6,83,identified,Defiant,Brandon Sanderson,1.0,yes,DEFIANT BRANDON SANDERSON,20.8,2.7,20.65,frames/f_000230.jpg@134.8s
+B1112,U6,84,identified,Girls of storm and shadow,Natasha Ngan,1.0,yes,GIRLS OF STORM AND SHADOW NATASHA NGAN,22.5,2.7,16.66,frames/f_000230.jpg@134.8s
+B1086,U6,85,identified,This Is How We Fly,Anna Meriano,1.0,yes,THIS IS HOW WE FLY ANNA MERIANO,24.1,3.4,11.68,frames/f_000230.jpg@134.8s
+B1195,U6,86,identified,Nexus,"Sasha Alsberg, Lindsay Cummings",1.0,yes,NEXUS SASHA ALSBERG,12.3,3.0,21.54,frames/f_000230.jpg@134.8s
+B1139,U6,87,identified,Indie Exclusive the Book of Dust,Philip Pullman,0.84,no,THE BOOK OF DUST PHILIP PULLMAN,22.9,2.6,,frames/f_000230.jpg@134.8s
+B1168,U6,88,identified,Starsight,Brandon Sanderson,1.0,yes,STARSIGHT BRANDON SANDERSON,16.9,2.9,19.13,frames/f_000230.jpg@134.8s
+B1113,U6,89,unidentified,,,0,no,THE DECEIVER'S HEART C.J. REDWINE,22.8,2.9,,frames/f_000230.jpg@134.8s
+B1140,U6,90,identified,The Secret Commonwealth,Philip Pullman,1.0,yes,THE SECRET COMMONWEALTH PHILIP PULLMAN,20.8,3.3,22.15,frames/f_000230.jpg@134.8s
+B1087,U6,91,unidentified,,,0,no,MAGIC BORDERS K.A. MANCUSI,24.6,3.2,,frames/f_000230.jpg@134.8s
+B1196,U6,92,unidentified,,,0,no,SWARM SASHA ALSBERG,12.7,3.0,,frames/f_000230.jpg@134.8s
+B1169,U6,93,identified,Sunreach,"Brandon Sanderson, Janci Patterson",1.0,yes,SUNREACH BRANDON SANDERSON,17.2,2.8,20.99,frames/f_000230.jpg@134.8s
+B1114,U6,94,unidentified,,,0,no,THE TRAITOR'S GAME C.J. REDWINE,22.9,2.7,,frames/f_000230.jpg@134.8s
+B1088,U6,95,identified,Dangerous Remedy,Kat Dunn,1.0,yes,DANGEROUS REMEDY KAT DUNN,24.4,2.9,14.75,frames/f_000230.jpg@134.8s
+B1141,U6,96,unidentified,,,0,no,THE CRIMSON THRONE PHILIP PULLMAN,20.9,3.7,,frames/f_000230.jpg@134.8s
+B1197,U6,97,identified,Zeroes,"Scott Westerfeld, Margo Lanagan, Deborah Biancotti",1.0,yes,ZEROES SCOTT WESTERFELD,13.2,3.9,16.0,frames/f_000230.jpg@134.8s
+B1170,U6,98,unidentified,,,0,no,THE PLAGUE OF TALES SCARRON,15.3,2.7,,frames/f_000230.jpg@134.8s
+B1115,U6,99,unidentified,,,0,no,THE WARRIOR'S CURSE C.J. REDWINE,23.1,2.5,,frames/f_000230.jpg@134.8s
+B1089,U6,100,identified,"Carnival of Souls (Untamed City Series, Book 1)",Melissa Marr,0.84,no,CARNIVAL OF SOULS MELISSA MARR,24.4,2.6,19.99,frames/f_000230.jpg@134.8s
+B1171,U6,101,identified,Shadows of Truth,Astrid Scholte,1.0,yes,SHADOWS OF TRUTH ASTRID SCHOLTE,15.3,2.8,19.94,frames/f_000230.jpg@134.8s
+B1142,U6,102,unidentified,,,0,no,THE BALL OF MAGIC SARA RAASCH,20.9,2.8,,frames/f_000230.jpg@134.8s
+B1198,U6,103,identified,Star Wars - Padawan,Kiersten White,1.0,yes,STAR WARS PADAWAN KIERSTEN WHITE,15.3,3.2,17.73,frames/f_000230.jpg@134.8s
+B1116,U6,104,identified,The Left-Handed Booksellers of London,Garth Nix,1.0,yes,LEFT-HANDED BOOKSELLERS GARTH NIX,23.1,2.7,18.8,frames/f_000230.jpg@134.8s
+B1090,U6,105,unidentified,,,0,no,VERITY VOX & CURSE OF FOXFIRE MELISSA MARR,24.4,2.6,,frames/f_000230.jpg@134.8s
+B1172,U6,106,unidentified,,,0,no,VANISHING ACT ASTRID SCHOLTE,15.3,2.6,,frames/f_000230.jpg@134.8s
+B1143,U6,107,identified,Night of the Witch,"Sara Raasch, Beth Revis",1.0,yes,NIGHT OF THE WITCH SARA RAASCH,20.9,2.6,14.37,frames/f_000230.jpg@134.8s
+B1117,U6,108,identified,Sinister Booksellers of Bath,Garth Nix,1.0,yes,SINISTER BOOKSELLERS GARTH NIX,23.4,2.6,16.74,frames/f_000230.jpg@134.8s
+B1199,U6,109,identified,The Last Star,Rick Yancey,1.0,yes,THE LAST STAR RICK YANCEY,17.4,3.3,14.23,frames/f_000230.jpg@134.8s
+B1091,U6,110,identified,The Challenger,Taran Matharu,1.0,yes,THE CHALLENGER TARAN MATHARU,24.4,2.6,13.75,frames/f_000230.jpg@134.8s
+B1173,U6,111,identified,Our Dark Duet,V. E. Schwab,1.0,yes,OUR DARK DUET V.E. SCHWAB,15.3,3.0,20.57,frames/f_000230.jpg@134.8s
+B1144,U6,112,identified,The Ivory Key,Akshaya Raman,0.84,no,IVORY KEY AKSHAYA RAMAN,20.9,3.0,14.17,frames/f_000230.jpg@134.8s
+B1118,U6,113,identified,Terciel and Elinor,Garth Nix,1.0,yes,TERCIEL & ELINOR GARTH NIX,23.7,2.6,18.04,frames/f_000230.jpg@134.8s
+B1092,U6,114,identified,Contender : the Champion,Taran Matharu,1.0,yes,THE CHAMPION TARAN MATHARU,24.6,4.5,24.58,frames/f_000230.jpg@134.8s
+B1200,U6,115,identified,The Infinite Sea,Rick Yancey,1.0,yes,THE INFINITE SEA RICK YANCEY,18.8,2.9,11.0,frames/f_000230.jpg@134.8s
+B1174,U6,116,identified,This Savage Song,V. E. Schwab,1.0,yes,THIS SAVAGE SONG V.E. SCHWAB,15.3,3.5,18.52,frames/f_000230.jpg@134.8s
+B1145,U6,117,identified,Crimson Fortress,Akshaya Raman,1.0,yes,CRIMSON FORTRESS AKSHAYA RAMAN,20.9,2.8,13.44,frames/f_000230.jpg@134.8s
+B1119,U6,118,identified,Lirael Daughter of the Clayr,Garth Nix,0.84,no,LIRAEL GARTH NIX,24.2,2.7,18.3,frames/f_000230.jpg@134.8s
+B1201,U6,119,identified,Ella Enchanted,Gail Carson Levine,1.0,yes,ELLA ENCHANTED GAIL CARSON LEVINE,18.1,2.1,17.8,frames/f_000230.jpg@134.8s
+B1093,U6,120,identified,Archenemies,Marissa Meyer,1.0,yes,ARCHENEMIES MARISSA MEYER,25.0,4.9,19.32,frames/f_000230.jpg@134.8s
+B1175,U6,121,identified,Lady Smoke,Laura Sebastian,1.0,yes,LADY SMOKE LAURA SEBASTIAN,15.1,3.5,21.79,frames/f_000230.jpg@134.8s
+B1120,U6,122,identified,Abhorsen,Garth Nix,1.0,yes,ABHORSEN GARTH NIX,24.8,4.9,16.71,frames/f_000230.jpg@134.8s
+B1146,U6,123,unidentified,,,0,no,A THEORY OF DREAMS REBECCA ROSS,20.8,2.6,,frames/f_000230.jpg@134.8s
+B1202,U6,124,unidentified,,,0,no,IN THE HALL OF THE MOUNTAIN KING THAD CIARK,16.5,2.5,,frames/f_000230.jpg@134.8s
+B1147,U6,125,identified,Immortal Longings,Chloe Gong,1.0,yes,IMMORTAL LONGINGS CHLOE GONG,20.8,2.6,13.5,frames/f_000230.jpg@134.8s
+B1176,U6,126,identified,OtherEarth,"Jason Segel, Kirsten Miller",1.0,yes,OTHEREARTH JASON SEGEL,14.9,3.0,14.42,frames/f_000230.jpg@134.8s
+B1203,U6,127,identified,The iron trial,"Holly Black, Cassandra Clare",1.0,yes,THE IRON TRIAL HOLLY BLACK,16.4,3.4,13.09,frames/f_000230.jpg@134.8s
+B1094,U6,128,identified,Cinder,Marissa Meyer,1.0,yes,CINDER MARISSA MEYER,25.3,4.2,17.18,frames/f_000230.jpg@134.8s
+B1148,U6,129,unidentified,,,0,no,VOW OF DECEPTION RITA A. SEYMOUR,20.8,3.0,,frames/f_000230.jpg@134.8s
+B1177,U6,130,identified,OtherLife,"Jason Segel, Kirsten Miller",1.0,yes,OTHERLIFE JASON SEGEL,14.8,2.7,14.51,frames/f_000230.jpg@134.8s
+B1095,U6,131,identified,Scarlet,Marissa Meyer,1.0,yes,SCARLET MARISSA MEYER,25.7,3.0,18.26,frames/f_000230.jpg@134.8s
+B1204,U6,132,identified,The Copper Gauntlet,"Holly Black, Cassandra Clare",1.0,yes,THE COPPER GAUNTLET HOLLY BLACK,16.3,3.0,11.74,frames/f_000230.jpg@134.8s
+B1149,U6,133,unidentified,,,0,no,SHADOW OF ROKU,20.8,1.6,,frames/f_000230.jpg@134.8s
+B1178,U6,134,identified,Otherworld,"Jason Segel, Kirsten Miller",1.0,yes,OTHERWORLD JASON SEGEL,14.6,1.1,13.19,frames/f_000230.jpg@134.8s
+B1206,U7,1,identified,The Hollow,Agatha Christie,0.84,no,HOLLOW,21.1,2.2,20.62,frames/f_000233.jpg@136.9s
+B1230,U7,2,unidentified,,,0,no,,19.5,1.5,,frames/f_000234.jpg@137.2s
+B1258,U7,3,unidentified,,,0,no,,16.7,1.3,,frames/f_000234.jpg@137.2s
+B1288,U7,4,identified,Gilded,Marissa Meyer,0.84,no,GILDED,14.5,1.3,23.68,frames/f_000233.jpg@136.9s
+B1345,U7,5,unidentified,,,0,no,,5.7,,,frames/f_000233.jpg@136.9s
+B1346,U7,6,unidentified,,,0,no,,5.4,,,frames/f_000233.jpg@136.9s
+B1347,U7,7,unidentified,,,0,no,,5.4,,,frames/f_000233.jpg@136.9s
+B1348,U7,8,unidentified,,,0,no,,4.6,,,frames/f_000233.jpg@136.9s
+B1313,U7,9,unidentified,,,0,no,...ANI...,14.5,1.8,,frames/f_000239.jpg@139.6s
+B1259,U7,10,identified,The Maze Runner,James Dashner,1.0,yes,THE MAZE RUNNER,16.2,1.4,8.5,frames/f_000233.jpg@136.9s
+B1231,U7,11,unidentified,,,0,no,,18.7,1.8,,frames/f_000233.jpg@136.9s
+B1289,U7,12,identified,The Gilded Ones,Namina Forna,0.7,no,GILDED ON,14.7,1.4,14.81,frames/f_000233.jpg@136.9s
+B1207,U7,13,identified,The Hollow,Agatha Christie,0.84,no,HOLLOW,20.7,2.6,20.62,frames/f_000234.jpg@137.2s
+B1260,U7,14,identified,The Kill Order,James Dashner,0.84,no,KILL ORDER,16.2,1.8,15.63,frames/f_000233.jpg@136.9s
+B1232,U7,15,identified,"Conceal, Don't Feel",Jen Calonita,1.0,yes,Conceal Don't Feel,19.1,1.8,16.99,frames/f_000233.jpg@136.9s
+B1314,U7,16,identified,Zurab Tsereteli,Zurab Ceretʻeli,0.84,no,ZURAB,14.5,1.7,,frames/f_000233.jpg@136.9s
+B1290,U7,17,identified,Merciless : Book One,Tamara Leigh,0.7,no,MERCILESS ONES,14.8,1.8,,frames/f_000233.jpg@136.9s
+B1261,U7,18,unidentified,,,0,no,ENCHANTED ENMITY,16.1,1.5,,frames/f_000233.jpg@136.9s
+B1208,U7,19,identified,Lightlark,Alex Aster,0.84,no,LIGHTLARK,21.1,3.2,15.99,frames/f_000233.jpg@136.9s
+B1233,U7,20,identified,"Conceal, Don't Feel",Jen Calonita,1.0,yes,Conceal Don't Feel,19.2,2.1,16.99,frames/f_000233.jpg@136.9s
+B1315,U7,21,identified,Winter,Marissa Meyer,0.68,no,WINTERING,14.1,2.1,22.48,frames/f_000244.jpg@142.6s
+B1291,U7,22,identified,Merciless,"Diana Palmer, Phil Gigante",0.84,no,MERCILESS,14.8,2.0,33.3,frames/f_000244.jpg@142.6s
+B1262,U7,23,identified,The Enchanters' Child,Navya Sarikonda,0.74,no,ENCHANTER'S CHILD,16.9,1.6,27.63,frames/f_000239.jpg@139.6s
+B1234,U7,24,identified,Go the Distance: From Disney's Hercules,David Zippel,0.84,no,Go the Distance,19.4,1.8,29.99,frames/f_000233.jpg@136.9s
+B1316,U7,25,identified,Arson,Paladin Press,0.84,no,ARSON,14.5,2.0,48.81,frames/f_000244.jpg@142.6s
+B1292,U7,26,identified,Caraval,Stephanie Garber,1.0,yes,CARAVAL,15.2,2.2,15.99,frames/f_000244.jpg@142.6s
+B1209,U7,27,identified,"After (After Series, Book 1)",Anna Todd,0.84,no,AFTER,20.7,3.3,16.87,frames/f_000242.jpg@141.4s
+B1263,U7,28,identified,The Dreamer,Pam Muñoz Ryan,0.84,no,DREAMER,16.0,1.7,12.24,frames/f_000233.jpg@136.9s
+B1235,U7,29,identified,"Conceal, Don't Feel",Jen Calonita,1.0,yes,"Conceal, Don't Feel",19.3,1.9,16.99,frames/f_000244.jpg@142.6s
+B1317,U7,30,unidentified,,,0,no,ABSCON,18.2,1.9,,frames/f_000233.jpg@136.9s
+B1264,U7,31,identified,The Anointed One,Jon Ralston,0.84,no,THE ANOINTED ONE,16.5,2.2,21.54,frames/f_000244.jpg@142.6s
+B1293,U7,32,identified,Coldwater,Mardi McConnochie,0.84,no,COLDWATER,16.0,2.1,2.18,frames/f_000244.jpg@142.6s
+B1210,U7,33,identified,"After (After Series, Book 1)",Anna Todd,0.84,no,AFTER,21.4,3.7,16.87,frames/f_000242.jpg@141.4s
+B1236,U7,34,identified,As Old As Time,Liz Braswell,0.84,no,As Old as Time,19.6,1.8,16.77,frames/f_000244.jpg@142.6s
+B1318,U7,35,identified,Ritual,Shantel Tessier,0.84,no,RITUAL,15.5,1.8,24.34,frames/f_000244.jpg@142.6s
+B1265,U7,36,identified,The Traveler: A Novel,John Twelve Hawks,0.84,no,TRAVELER,16.7,2.2,12.54,frames/f_000241.jpg@140.8s
+B1294,U7,37,identified,Tether,Anna Jarzab,0.84,no,TETHER,16.2,1.5,21.45,frames/f_000244.jpg@142.6s
+B1237,U7,38,identified,The forgotten,David Baldacci,0.84,no,THE FORGOTTEN,19.8,1.6,20.38,frames/f_000233.jpg@136.9s
+B1319,U7,39,identified,The Serpent's Shadow,Rick Riordan,0.7,no,THE SHADOW,15.8,1.5,16.14,frames/f_000244.jpg@142.6s
+B1266,U7,40,identified,Leo Hunter and the Lost Book of Magic,Ulrike W. Wray,0.7,no,HUNTER OF MAGIC,17.7,1.9,,frames/f_000233.jpg@136.9s
+B1295,U7,41,identified,A Darker Shade of Magic,V. E. Schwab,1.0,yes,A DARKER SHADE OF MAGIC,16.2,1.5,20.24,frames/f_000244.jpg@142.6s
+B1238,U7,42,identified,The Know,Martina Cole,0.7,no,THE KNOWING,20.1,1.7,17.45,frames/f_000244.jpg@142.6s
+B1211,U7,43,unidentified,,,0,no,BLADE BREAKER P.C. CAST,22.8,3.2,,frames/f_000242.jpg@141.4s
+B1320,U7,44,identified,The Call of the Wild,Jack London,0.7,no,THE CALL,15.8,1.6,10.48,frames/f_000244.jpg@142.6s
+B1267,U7,45,identified,The Luminaries,"Eleanor Catton, Celia Montolío, Mark Meadows",0.84,no,THE LUMINARIES,18.0,1.9,20.2,frames/f_000241.jpg@140.8s
+B1296,U7,46,identified,Stormbreaker,Anthony Horowitz,0.84,no,STORMBREAKER,16.4,1.6,14.17,frames/f_000244.jpg@142.6s
+B1321,U7,47,identified,Inferno,Dante Alighieri,0.84,no,INFERNO,18.2,1.5,21.31,frames/f_000233.jpg@136.9s
+B1239,U7,48,unidentified,,,0,no,AIMEE CARTER,20.0,1.8,,frames/f_000244.jpg@142.6s
+B1268,U7,49,identified,Bloodmark,Aurora Whittet,0.84,no,BLOODMARK,19.2,3.4,34.22,frames/f_000241.jpg@140.8s
+B1297,U7,50,identified,Bzrk,Michael Grant,1.0,yes,BZRK,16.6,1.8,22.91,frames/f_000244.jpg@142.6s
+B1322,U7,51,identified,Inferno,Dante Alighieri,0.84,no,INFERNO,16.3,1.7,21.31,frames/f_000244.jpg@142.6s
+B1240,U7,52,identified,The Goddess Inheritance (Goddess Test #3),Aimee Carter,1.0,yes,GODDESS INHERITANCE,21.3,2.2,,frames/f_000244.jpg@142.6s
+B1212,U7,53,identified,Broken Throne,Victoria Aveyard,1.0,yes,BROKEN THRONE VICTORIA AVEYARD,22.9,2.9,20.11,frames/f_000242.jpg@141.4s
+B1323,U7,54,unidentified,,,0,no,DREAMING,16.5,1.8,,frames/f_000244.jpg@142.6s
+B1298,U7,55,identified,Into the Dark,Peter Abrahams,1.0,yes,INTO DARK,20.8,2.5,10.94,frames/f_000242.jpg@141.4s
+B1241,U7,56,identified,Moon Chosen (Tales of a New World),P. C. Cast,0.84,no,P.C. CAST MOON CHOSEN,22.1,2.3,15.59,frames/f_000244.jpg@142.6s
+B1324,U7,57,identified,Catching Fire,Suzanne Collins,0.84,no,CATCHING FIRE,16.9,1.8,17.95,frames/f_000244.jpg@142.6s
+B1213,U7,58,identified,Broken Throne,Victoria Aveyard,1.0,yes,BROKEN THRONE VICTORIA AVEYARD,23.5,3.0,20.11,frames/f_000242.jpg@141.4s
+B1299,U7,59,identified,Bitten,Kelley Armstrong,0.84,no,BITTEN,16.4,1.8,24.45,frames/f_000242.jpg@141.4s
+B1269,U7,60,identified,Legend,Marie Lu,0.84,no,LEGEND,20.0,2.5,16.12,frames/f_000244.jpg@142.6s
+B1325,U7,61,identified,Spark,John J. Ratey,0.66,no,SPARKING,17.3,1.7,23.84,frames/f_000244.jpg@142.6s
+B1242,U7,62,identified,Warrior Rising,P. C. Cast,0.84,no,P.C. CAST WARRIOR,23.6,2.2,18.09,frames/f_000233.jpg@136.9s
+B1300,U7,63,identified,Nightfall,Shannon Messenger,0.84,no,NIGHTFALL,16.6,1.8,20.24,frames/f_000242.jpg@141.4s
+B1214,U7,64,unidentified,,,0,no,FATE BREAKER KIRI CRIST,23.4,2.4,,frames/f_000242.jpg@141.4s
+B1270,U7,65,identified,Legend,Marie Lu,0.84,no,LEGEND,19.7,2.7,16.12,frames/f_000244.jpg@142.6s
+B1326,U7,66,identified,Shatter Me (Enhanced Edition),Tahereh Mafi,0.84,no,SHATTER ME,17.8,1.8,12.34,frames/f_000244.jpg@142.6s
+B1243,U7,67,identified,Wind rider,"P. C. Cast, Caitlin Davies",1.0,yes,P.C. CAST WIND RIDER,23.5,2.6,,frames/f_000244.jpg@142.6s
+B1301,U7,68,identified,Bitten,Kelley Armstrong,0.84,no,BITTEN,17.0,1.8,24.45,frames/f_000244.jpg@142.6s
+B1215,U7,69,identified,Glass Sword,Victoria Aveyard,1.0,yes,GLASS SWORD VICTORIA AVEYARD,23.6,2.7,19.41,frames/f_000242.jpg@141.4s
+B1327,U7,70,identified,Unravel me,Tahereh Mafi,0.84,no,UNRAVEL ME,18.2,1.8,18.69,frames/f_000244.jpg@142.6s
+B1271,U7,71,identified,Oathbound,Tracy Deonn,0.84,no,OATHBOUND,20.2,2.6,21.74,frames/f_000244.jpg@142.6s
+B1302,U7,72,identified,Nightmare,Joan Lowery Nixon,0.84,no,NIGHTMARE,17.4,2.0,49.77,frames/f_000244.jpg@142.6s
+B1244,U7,73,identified,the book of unwritten rules,Rufus Purdy,0.7,no,THE BOOK OF THE UNWRITTEN,24.0,2.7,,frames/f_000244.jpg@142.6s
+B1328,U7,74,identified,Ignite Me,Tahereh Mafi,0.84,no,IGNITE ME,18.5,1.8,20.92,frames/f_000244.jpg@142.6s
+B1216,U7,75,identified,Realm Breaker,Victoria Aveyard,0.84,no,REALM BREAKER,24.1,2.8,12.0,frames/f_000241.jpg@140.8s
+B1303,U7,76,identified,Stargazer,Claudia Gray,0.84,no,STARGAZER,17.4,2.2,16.11,frames/f_000244.jpg@142.6s
+B1272,U7,77,identified,The Rebel and the Rose,Joan Wolf,0.84,no,REBEL ROSE,21.4,2.6,,frames/f_000244.jpg@142.6s
+B1329,U7,78,identified,Curious Tides,"Pascalle Lacelle, Pascale Lacelle",1.0,yes,CURIOUS TIDES,17.7,1.7,9.99,frames/f_000241.jpg@140.8s
+B1245,U7,79,identified,Flamecaster,Cinda Williams Chima,1.0,yes,FLAMECASTER,23.4,2.4,16.74,frames/f_000244.jpg@142.6s
+B1217,U7,80,identified,The Initiation,Chris Babu,1.0,yes,THE INITIATION CHRIS,24.6,2.9,14.93,frames/f_000242.jpg@141.4s
+B1304,U7,81,identified,The Crimson Shadow,R. A. Salvatore,0.84,no,CRIMSON SHADOW,17.8,2.2,21.94,frames/f_000244.jpg@142.6s
+B1330,U7,82,identified,Cursed,Benedict Jacka,0.84,no,CURSED,18.1,1.8,16.7,frames/f_000244.jpg@142.6s
+B1246,U7,83,identified,Shadowcaster,"Cinda Williams Chima, Kim Mai Guest",0.84,no,SHADOWCASTER,23.3,2.5,7.0,frames/f_000244.jpg@142.6s
+B1273,U7,84,identified,Wicked Saints,Emily A. Duncan,1.0,yes,WICKED SAINTS,22.1,2.3,10.03,frames/f_000244.jpg@142.6s
+B1305,U7,85,identified,172 Hours on the Moon,Johan Harstad,0.7,no,172 HOURS,17.7,2.3,28.07,frames/f_000244.jpg@142.6s
+B1331,U7,86,identified,Corrupt,Penelope Douglas,0.84,no,CORRUPT,19.7,2.1,20.52,frames/f_000244.jpg@142.6s
+B1218,U7,87,identified,Tool of war,"Paolo Bacigalupi, Sunil Malhotra",1.0,yes,TOOL OF WAR PAOLO BACIGALUPI,24.9,2.5,26.34,frames/f_000242.jpg@141.4s
+B1274,U7,88,identified,Godly Heathens,H. E. Edgmon,1.0,yes,GODLY HEATHENS,22.4,2.2,18.0,frames/f_000244.jpg@142.6s
+B1247,U7,89,identified,Stormcaster,Cinda Williams Chima,0.84,no,STORMCASTER,23.5,2.6,17.21,frames/f_000244.jpg@142.6s
+B1306,U7,90,identified,Shadow and Bone,Leigh Bardugo,0.84,no,Shadow and Bone,17.8,2.7,17.46,frames/f_000244.jpg@142.6s
+B1332,U7,91,unidentified,,,0,no,BRIARHEATH,20.0,2.2,,frames/f_000244.jpg@142.6s
+B1219,U7,92,unidentified,,,0,no,Flowerheart J.M. WHITNEY,25.0,2.4,,frames/f_000242.jpg@141.4s
+B1275,U7,93,identified,Angela's Ashes,Frank McCourt,0.7,no,ASHES,22.7,2.2,13.01,frames/f_000244.jpg@142.6s
+B1248,U7,94,identified,Stormcaster,Cinda Williams Chima,0.84,no,STORMCASTER,23.8,2.7,17.21,frames/f_000244.jpg@142.6s
+B1333,U7,95,identified,Dragon's Breath and Yellow Wellingtons,Chloe Bryde,0.7,no,BREATH AND DRAGON,19.2,2.3,,frames/f_000244.jpg@142.6s
+B1307,U7,96,identified,Together We Burn,Isabel Ibañez,0.84,no,TOGETHER WE BURN,18.0,2.6,14.28,frames/f_000242.jpg@141.4s
+B1220,U7,97,identified,I Must Betray You,Ruta Sepetys,1.0,yes,I MUST BETRAY YOU RUTA SEPETYS,25.3,2.3,16.74,frames/f_000242.jpg@141.4s
+B1276,U7,98,identified,"Wings (Wings Series, Book 1)",Aprilynne Pike,0.84,no,WINGS,22.3,2.1,,frames/f_000244.jpg@142.6s
+B1334,U7,99,identified,The Electric Kingdom,David Arnold,1.0,yes,THE ELECTRIC KINGDOM,20.6,2.3,16.78,frames/f_000244.jpg@142.6s
+B1221,U7,100,identified,I Must Betray You,Ruta Sepetys,1.0,yes,I MUST BETRAY YOU RUTA SEPETYS,24.7,2.4,16.74,frames/f_000242.jpg@141.4s
+B1249,U7,101,identified,Better in Black,Cassandra Clare,0.84,no,Better in Black,25.8,3.0,19.72,frames/f_000244.jpg@142.6s
+B1308,U7,102,identified,Recreant,Geffrey Kane,0.84,no,RECREANT,18.2,2.5,27.73,frames/f_000244.jpg@142.6s
+B1277,U7,103,identified,Wings of Ebony,J. Elle,1.0,yes,WINGS OF EBONY,22.4,2.3,16.02,frames/f_000241.jpg@140.8s
+B1335,U7,104,identified,The fever king,Victoria Lee,1.0,yes,THE FEVER KING,20.5,2.4,17.02,frames/f_000244.jpg@142.6s
+B1309,U7,105,identified,Together We Burn,Isabel Ibañez,0.84,no,TOGETHER WE BURN,20.5,3.0,14.28,frames/f_000244.jpg@142.6s
+B1222,U7,106,unidentified,,,0,no,NATASHA BOWEN CALL IS THE DARK,24.7,2.5,,frames/f_000242.jpg@141.4s
+B1250,U7,107,identified,Lord of Shadows,Cassandra Clare,0.84,no,Lord of Shadows,26.0,3.9,23.46,frames/f_000244.jpg@142.6s
+B1278,U7,108,identified,Nubia: The Awakening,"Omar Epps, Clarence A. Haynes",0.84,no,OMAR EPPS NUBIA,22.1,2.5,15.2,frames/f_000244.jpg@142.6s
+B1336,U7,109,identified,Celestial Realm,,1.0,yes,CELESTIAL REALM,21.6,2.5,25.7,frames/f_000244.jpg@142.6s
+B1310,U7,110,identified,Recreant,Geffrey Kane,0.84,no,RECREANT,20.7,3.1,27.73,frames/f_000244.jpg@142.6s
+B1223,U7,111,identified,Skin of the Sea,Natasha Bowen,1.0,yes,SKIN OF THE SEA NATASHA BOWEN,24.8,2.6,14.61,frames/f_000242.jpg@141.4s
+B1279,U7,112,identified,Nubia: The Awakening,"Omar Epps, Clarence A. Haynes",0.84,no,OMAR EPPS NUBIA,22.4,2.6,15.2,frames/f_000244.jpg@142.6s
+B1337,U7,113,unidentified,,,0,no,CELESTIAL REVOLT,20.8,2.6,,frames/f_000244.jpg@142.6s
+B1311,U7,114,identified,Pumpkinhead,Eric Rohmann,0.84,no,PUMPKINHEAD,20.9,3.4,11.62,frames/f_000244.jpg@142.6s
+B1224,U7,115,identified,Soul of the Deep,Natasha Bowen,1.0,yes,SOUL OF THE DEEP NATASHA BOWEN,24.9,2.8,13.61,frames/f_000242.jpg@141.4s
+B1251,U7,116,identified,Parched,Heather King,0.84,no,parched,24.6,3.0,28.97,frames/f_000244.jpg@142.6s
+B1280,U7,117,identified,Long Live the Pumpkin Queen,Shea Ernshaw,0.84,no,LONG LIVE THE PUMPKIN QUEEN,21.7,2.4,15.9,frames/f_000241.jpg@140.8s
+B1338,U7,118,unidentified,,,0,no,THE DRAGON'S PIN,21.4,2.9,,frames/f_000244.jpg@142.6s
+B1312,U7,119,identified,Out of the Shadows: the Shadow Work Workbook EXTENDED EDITION: Questions and Journaling Prompts for Inner Healing and Uncovering the Shadow Self,Woman of the Womb,0.84,no,OUT OF SHADOW,20.9,4.2,,frames/f_000244.jpg@142.6s
+B1339,U7,120,identified,Her Radiant Curse,Elizabeth Lim,0.7,no,HER RADIANT,22.6,3.0,17.9,frames/f_000244.jpg@142.6s
+B1225,U7,121,identified,Storm the Infinity Code Poster (Storm),E L Young,0.7,no,THE INFINITY CODE,25.0,2.8,,frames/f_000241.jpg@140.8s
+B1281,U7,122,identified,Cold Burn of Magic,Jennifer Estep,1.0,yes,Cold Burn of Magic,21.4,2.3,19.78,frames/f_000244.jpg@142.6s
+B1252,U7,123,unidentified,,,0,no,WARP THE RELUCTANT ASSASSIN EOIN COLFER,24.9,3.0,,frames/f_000242.jpg@141.4s
+B1340,U7,124,identified,Six Crimson Cranes,Elizabeth Lim,1.0,yes,SIX CRIMSON CRANES,22.6,3.3,18.13,frames/f_000244.jpg@142.6s
+B1282,U7,125,identified,Michael Vey: Rise of the Elgen,"Richard Paul Evans, Fred Berman",0.68,no,MICHAEL VEY 10,22.6,2.9,13.34,frames/f_000241.jpg@140.8s
+B1226,U7,126,identified,Contagion,Lisa Jackson,0.84,no,CONTAGION,25.0,2.9,19.31,frames/f_000241.jpg@140.8s
+B1253,U7,127,unidentified,,,0,no,WARP THE RELUCTANT ASSASSIN,25.5,3.8,,frames/f_000244.jpg@142.6s
+B1283,U7,128,identified,Michael Vey 6: Fall of Hades,Richard Paul Evans,1.0,yes,MICHAEL VEY 6,23.4,3.0,17.0,frames/f_000241.jpg@140.8s
+B1341,U7,129,identified,When You Wish upon a Star Your Dreams Come True,Suzanne's Dezigns,0.7,no,UPON YOUR WISH,22.4,3.4,,frames/f_000244.jpg@142.6s
+B1227,U7,130,identified,On immunity,Eula Biss,0.84,no,IMMUNITY,24.9,3.0,20.11,frames/f_000241.jpg@140.8s
+B1254,U7,131,identified,Swan's Reach,Margaret Way,0.7,no,REACH,28.0,4.6,,frames/f_000244.jpg@142.6s
+B1284,U7,132,identified,Michael Vey: Rise of the Elgen,"Richard Paul Evans, Fred Berman",0.68,no,MICHAEL VEY 4,24.3,3.2,13.34,frames/f_000244.jpg@142.6s
+B1228,U7,133,identified,On immunity,Eula Biss,0.84,no,IMMUNITY,25.8,2.8,20.11,frames/f_000233.jpg@136.9s
+B1342,U7,134,identified,Song of the Sea,Jean Ferris,0.84,no,SONG OF THE SEA,23.1,4.0,15.84,frames/f_000244.jpg@142.6s
+B1255,U7,135,identified,Breathe: A Life in Flow,"Rickson Gracie, Peter Maguire",0.84,no,BREATHE,27.1,4.2,28.53,frames/f_000244.jpg@142.6s
+B1285,U7,136,identified,The Final Spark (Michael Vey #7),Richard Paul Evans,0.7,no,MICHAEL VEY 7,24.8,3.3,,frames/f_000244.jpg@142.6s
+B1229,U7,137,unidentified,,,0,no,THE MIRROR VISITOR,24.6,4.6,,frames/f_000241.jpg@140.8s
+B1286,U7,138,identified,"Winter War Awakening (Blood Rose Rebellion, Book 3)",Rosalyn Eves,1.0,yes,WINTER WAR AWAKENING,25.1,4.1,,frames/f_000244.jpg@142.6s
+B1343,U7,139,identified,"Ghost Wolf (Avalon, Web of Magic / Quest for Magic #9)",Rachel Roberts,0.7,no,GHOST OF MAGIC,17.8,,,frames/f_000233.jpg@136.9s
+B1256,U7,140,identified,Resistance,Jennifer A. Nielsen,0.64,no,RESIST,26.8,4.6,12.72,frames/f_000244.jpg@142.6s
+B1287,U7,141,identified,A Steeping of Blood,Hafsah Faizal,1.0,yes,A STEEPING OF BLOOD,25.6,4.8,20.2,frames/f_000244.jpg@142.6s
+B1257,U7,142,identified,A Winter’s Promise,"Christelle Dabos, Hildegarde Serle",0.84,no,A WINTER'S PROMISE,24.9,4.3,16.91,frames/f_000244.jpg@142.6s
+B1344,U7,143,identified,"Ghost Wolf (Avalon, Web of Magic / Quest for Magic #9)",Rachel Roberts,0.7,no,GHOST OF MAGIC,17.9,3.5,,frames/f_000233.jpg@136.9s
+B1352,U7,144,unidentified,,,0,no,,15.2,1.4,,frames/f_000234.jpg@137.2s
+B1351,U7,145,identified,The Fever Code,James Dashner,1.0,yes,THE FEVER CODE,26.5,3.5,15.98,frames/f_000244.jpg@142.6s
+B1357,U7,146,unidentified,,,0,no,,19.0,4.9,,frames/f_000237.jpg@138.6s
+B1356,U7,147,unidentified,,,0,no,,18.6,4.2,,frames/f_000237.jpg@138.6s
+B1355,U7,148,unidentified,,,0,no,,18.5,4.4,,frames/f_000237.jpg@138.6s
+B1354,U7,149,unidentified,,,0,no,,18.0,4.4,,frames/f_000237.jpg@138.6s
+B1353,U7,150,unidentified,,,0,no,,17.8,4.2,,frames/f_000237.jpg@138.6s
+B1362,U7,151,unidentified,,,0,no,,12.2,3.4,,frames/f_000237.jpg@138.6s
+B1361,U7,152,unidentified,,,0,no,,11.9,,,frames/f_000237.jpg@138.6s
+B1360,U7,153,unidentified,,,0,no,,11.5,,,frames/f_000237.jpg@138.6s
+B1359,U7,154,unidentified,,,0,no,,11.2,,,frames/f_000237.jpg@138.6s
+B1358,U7,155,unidentified,,,0,no,,11.1,,,frames/f_000237.jpg@138.6s
+B1363,U7,156,identified,The Serpent's Shadow,Rick Riordan,0.7,no,THE SHADOW,15.7,1.8,16.14,frames/f_000244.jpg@142.6s
+B1367,U7,157,identified,Incantation,Alice Hoffman,0.84,no,INCANTATION,16.3,1.9,17.42,frames/f_000241.jpg@140.8s
+B1364,U7,158,identified,Go the Distance: From Disney's Hercules,David Zippel,0.84,no,Go the Distance,18.7,1.9,29.99,frames/f_000244.jpg@142.6s
+B1368,U7,159,identified,The Traveler: A Novel,John Twelve Hawks,0.84,no,TRAVELER,17.0,1.8,12.54,frames/f_000241.jpg@140.8s
+B1365,U7,160,identified,The forgotten,David Baldacci,0.84,no,THE FORGOTTEN,19.7,1.9,20.38,frames/f_000244.jpg@142.6s
+B1366,U7,161,identified,Sun Warrior: Tales of a New World,"P. C. Cast, Caitlin Davies",1.0,yes,P.C. CAST SUN WARRIOR,23.4,2.3,16.0,frames/f_000244.jpg@142.6s
+B1369,U7,162,identified,The Darkest Minds,"Alexandra Bracken, Amy McFadden, Montserrat Triviño Gonzalez",0.92,yes,THE DARKEST MIND,20.2,3.8,13.78,frames/f_000244.jpg@142.6s
+B1374,U7,163,identified,Zahra,"Naranji, Corine is pseud",0.84,no,ZAHRA,13.1,1.6,,frames/f_000244.jpg@142.6s
+B1373,U7,164,identified,Coldwater,Mardi McConnochie,0.84,no,COLDWATER,15.0,2.0,2.18,frames/f_000244.jpg@142.6s
+B1371,U7,165,identified,Bloodmark,Aurora Whittet,0.84,no,BLOODMARK,19.0,2.5,34.22,frames/f_000244.jpg@142.6s
+B1372,U7,166,identified,The Rose and the Dagger,Renée Ahdieh,1.0,yes,THE DAGGER AND THE ROSE,20.7,2.6,15.86,frames/f_000244.jpg@142.6s
+B1370,U7,167,identified,The little book of heartbreak,Meghan Laslocky,0.7,no,THE BOOK OF HEARTBREAK,22.9,2.5,28.6,frames/f_000242.jpg@141.4s
+B1375,U7,168,unidentified,,,0,no,Against Northstar,10.6,,,frames/f_000242.jpg@141.4s
+B1377,U7,169,unidentified,,,0,no,,14.8,1.6,,frames/f_000244.jpg@142.6s
+B1376,U7,170,identified,"GGerard de Nerval, 1808-1855, poet, traveler, dreamer",Solomon Alhadef Rhodes,0.7,no,TRAVELER DREAMER,17.5,1.7,,frames/f_000244.jpg@142.6s
