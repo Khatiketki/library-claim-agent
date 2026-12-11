@@ -93,11 +93,23 @@ def evaluate(packet: dict, gt_dir: Path) -> list[dict]:
     correct = sum(1 for i in legible if i in links and links[i].get("title") and same_title(links[i]["title"], gt_books[i]["title"]))
     gt_titles = [g["title"] for g in gt_books if g.get("title")]
     confident = [b for b in books if b["status"] == "identified" and b["id_confidence"] >= 0.85]
-    wrong = [b for b in confident if not any(same_title(b["title"], t) for t in gt_titles)]
     rate = correct / len(legible) if legible else 0
-    wrong_rate = len(wrong) / max(1, len(books))
-    rows.append({"measure": "Title identification", "bar": ">=70% of legible correct, <=3% confidently wrong",
-                 "result": f"{correct}/{len(legible)} legible correct ({rate:.0%}); {len(wrong)} confidently wrong ({wrong_rate:.1%})"
+    sample = bool(hand_count) and len(gt_titles) < 0.9 * hand_count
+    if sample:  # titles were hand-checked for a sample only: judge confident answers on those books alone
+        checked = [links[i] for i in legible if i in links]
+        wrong = [links[i] for i in legible if i in links and links[i]["status"] == "identified"
+                 and links[i]["id_confidence"] >= 0.85 and not same_title(links[i]["title"], gt_books[i]["title"])]
+        wrong_rate = len(wrong) / max(1, len(checked))
+    else:
+        wrong = [b for b in confident if not any(same_title(b["title"], t) for t in gt_titles)]
+        wrong_rate = len(wrong) / max(1, len(books))
+    if not legible:  # books.csv holds only a spine or price sample, so titles were not checked
+        rows.append({"measure": "Title identification", "bar": ">=70% of legible correct, <=3% confidently wrong",
+                     "result": "not measured (no rows marked legible in books.csv)", "pass": False})
+    else:
+      rows.append({"measure": "Title identification", "bar": ">=70% of legible correct, <=3% confidently wrong",
+                 "result": f"{correct}/{len(legible)} legible correct ({rate:.0%}); {len(wrong)} confidently wrong ({wrong_rate:.1%}"
+                           f"{' of the hand-checked sample' if sample else ''})"
                            + (f": {', '.join(b['id'] + ' ' + repr(b['title']) for b in wrong[:5])}" if wrong else ""),
                  "pass": rate >= 0.7 and wrong_rate <= 0.03})
 
