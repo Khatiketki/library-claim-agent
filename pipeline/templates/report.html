@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contents claim {{ p.sweep.id }}</title>
+<style>
+ body{font:14px/1.45 system-ui,sans-serif;margin:24px;color:#1a1a1a;background:#fff}
+ h1{font-size:20px} h2{font-size:16px;margin-top:28px;border-bottom:1px solid #ddd;padding-bottom:4px}
+ table{border-collapse:collapse;width:100%;font-size:12.5px} th,td{border-bottom:1px solid #eee;padding:4px 6px;text-align:left;vertical-align:top}
+ th{background:#f6f6f6} .num{text-align:right;white-space:nowrap} .muted{color:#777} .tag{padding:1px 6px;border-radius:8px;font-size:11px}
+ .identified{background:#e6f4ea} .unidentified{background:#fdecea} .needs_appraisal{background:#fff4e5} .range,.priced{background:#e8f0fe}
+ .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px}
+ .card{border:1px solid #e3e3e3;border-radius:6px;padding:8px 10px}.card b{display:block;font-size:18px}
+</style></head><body>
+<h1>Home library contents claim</h1>
+<p class="muted">Sweep {{ p.sweep.id }} · captured {{ p.sweep.captured_at }} · {{ p.sweep.duration_s }} s · {{ p.sweep.device }} · {{ p.sweep.country }} / {{ p.sweep.currency }}</p>
+
+<h2>Totals (computed in code from the lines below)</h2>
+<div class="grid">
+ <div class="card">Books<b>{{ p.totals.book_count }}</b>{{ p.totals.books_identified }} identified · {{ p.totals.books_unidentified }} unidentified · {{ p.totals.books_needs_appraisal }} appraisal</div>
+ <div class="card">Shelf run<b>{{ p.totals.shelf_run_m }} m</b></div>
+ <div class="card">Books, replacement<b>{{ p.totals.books_replacement_cost|money(cur) }}</b></div>
+ <div class="card">Books, used value<b>{{ p.totals.books_used_value|money(cur) }}</b></div>
+ <div class="card">Other contents, replacement<b>{{ p.totals.items_replacement_cost_low|money(cur) }} – {{ p.totals.items_replacement_cost_high|money(cur) }}</b></div>
+ <div class="card">Excluded from totals<b>{{ p.totals.excluded_from_totals }}</b>lines without a sourced price or awaiting appraisal</div>
+</div>
+
+<h2>Room</h2>
+<table><tr><th>Length</th><th>Width</th><th>Height</th><th>Floor</th><th>Walls (net)</th><th>Shelved wall</th><th>Confidence</th></tr>
+<tr><td>{{ p.room.length_m|num(' m') }}</td><td>{{ p.room.width_m|num(' m') }}</td><td>{{ p.room.height_m|num(' m') }}</td>
+<td>{{ p.room.floor_area_m2|num(' m²') }} / {{ p.room.floor_area_ft2|num(' ft²') }}</td>
+<td>{{ p.room.wall_area_m2|num(' m²') }} / {{ p.room.wall_area_ft2|num(' ft²') }}</td>
+<td>{{ p.room.shelved_wall_area_m2|num(' m²') }} / {{ p.room.shelved_wall_area_ft2|num(' ft²') }}</td><td>{{ p.room.confidence }}</td></tr></table>
+<p class="muted">Scale: {{ p.room.scale_method }}. Shape: {{ p.room.shape_note }}</p>
+<table><tr><th>Wall</th><th>Frame</th><th>Length</th><th>Height</th><th>Scale</th><th>Problems</th></tr>
+{% for w in p.room.walls %}<tr><td>{{ w.label }}</td><td>{% if w.frame_ref %}<a href="{{ w.frame_ref|href }}">{{ w.frame_ref }}</a>{% endif %}</td>
+<td class="num">{{ (w.length_cm|round(0)) if w.length_cm else '—' }} cm</td><td class="num">{{ (w.height_cm|round(0)) if w.height_cm else '—' }} cm</td>
+<td>{{ w.scale_source }}</td><td>{{ (w.problems or [])|join('; ') }}{{ w.problem or '' }}</td></tr>{% endfor %}</table>
+
+<h2>Books ({{ p.books|length }})</h2>
+<table><tr><th>ID</th><th>Shelf·pos</th><th>Status</th><th>Title / author</th><th>Edition / ISBN</th><th class="num">H×T cm</th>
+<th class="num">Replacement</th><th class="num">Used</th><th>Evidence</th></tr>
+{% for b in p.books %}<tr>
+<td>{{ b.id }}</td><td>{{ b.shelf }}·{{ b.position }}</td><td><span class="tag {{ b.status }}">{{ b.status }}</span>{% if b.id_confidence %} <span class="muted">{{ b.id_confidence }}</span>{% endif %}</td>
+<td>{% if b.title %}<b>{{ b.title }}</b><br>{{ b.author }}{% else %}<span class="muted">spine read: “{{ b.spine_text or 'nothing legible' }}”</span>{% endif %}
+ {% for n in b.user_notes %}<br><i>said: {{ n }}</i>{% endfor %}</td>
+<td>{{ b.edition }}<br><span class="muted">{{ b.isbn }}</span></td>
+<td class="num">{{ b.spine_height_cm|num }} × {{ b.spine_thickness_cm|num }}<br><span class="muted">{{ b.scale_source }}</span></td>
+<td class="num">{% if b.replacement_cost.amount is not none %}<a href="{{ b.replacement_cost.url }}">{{ b.replacement_cost.amount|money(cur) }}</a>{% if b.replacement_cost.converted %}<br><span class="muted">converted</span>{% endif %}<br><span class="muted">{{ b.replacement_cost.retrieved_at[:10] }}</span>{% else %}—{% endif %}</td>
+<td class="num">{% if b.used_value.amount is not none %}<a href="{{ b.used_value.url }}">{{ b.used_value.amount|money(cur) }}</a><br><span class="muted">{{ b.used_value.retrieved_at[:10] }}</span>{% else %}—{% endif %}</td>
+<td><a href="{{ b.frame_ref|href }}">{{ b.frame_ref }}</a>{% if b.match_source %}<br><span class="muted">{{ b.match_source[:60] }}</span>{% endif %}</td>
+</tr>{% endfor %}</table>
+<p class="muted">Used values assume “used, good”: the median of current used listings; condition is not graded from video.</p>
+
+<h2>Other contents ({{ p.items|length }})</h2>
+<table><tr><th>ID</th><th>Category</th><th>Description</th><th>Brand/model</th><th class="num">W×H cm</th><th>Status</th><th class="num">Replacement range</th><th>Evidence</th></tr>
+{% for i in p.items %}<tr><td>{{ i.id }}</td><td>{{ i.category }}</td><td>{{ i.description }}{% for n in i.user_notes %}<br><i>said: {{ n }}</i>{% endfor %}</td><td>{{ i.brand_model }}</td>
+<td class="num">{{ i.dimensions_cm.w|num }} × {{ i.dimensions_cm.h|num }}</td><td><span class="tag {{ i.status }}">{{ i.status }}</span></td>
+<td class="num">{% if i.replacement_cost.low is not none %}<a href="{{ i.replacement_cost.url }}">{{ i.replacement_cost.low|money(cur) }} – {{ i.replacement_cost.high|money(cur) }}</a><br><span class="muted">{{ i.replacement_cost.retrieved_at[:10] }}</span>{% else %}—{% endif %}</td>
+<td><a href="{{ i.frame_ref|href }}">{{ i.frame_ref }}</a></td></tr>{% endfor %}</table>
+
+<h2>Review queue ({{ p.review_queue|length }})</h2>
+<table><tr><th>Line</th><th>Reason</th></tr>{% for r in p.review_queue %}<tr><td>{{ r.ref_id }}</td><td>{{ r.reason }}</td></tr>{% endfor %}</table>
+
+<h2>Run metrics</h2>
+<pre class="muted">{{ p.stage_metrics | tojson(indent=1) }}</pre>
+</body></html>

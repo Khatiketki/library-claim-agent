@@ -1,0 +1,820 @@
+{
+  "I0005": {
+    "median": 74.57,
+    "p25": 46.61,
+    "p75": 134.9675,
+    "n": 34,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=patterned+carpet+flooring&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=patterned+carpet+flooring",
+    "retrieved_at": "2026-12-10T19:29:56+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/327337152312?_skw=patterned+carpet+flooring&hash=item4c36d08f38:g:5A8AAeSwa1BqlyAf&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nDE26Y3EJhPB9FkX9v%2F3KkvfmmFWNKswyAesig28FyRz%2F2x7OancPnxjFTCLRul5XK8A1HJtdsfWNCA2v6pmBdQ6RaaWXxaNXfzJ6SCYKNCoiRQ7l0vC4CwfE8Y2jm1Om8KvkI%2FtL%2B99R%2B%2Fa5Aihezl%2F6afNJpO3J1aMHIyuGZwLZAl7UEAvpDzdtszhrG8pRkZvQopiJHcjr71AfklccU9ueyscCXC%2F7z69fJogScwjWGuedZ8zgbrrz6fdWajTTHQ8aes45ODszeeFpL9vP1TFx32Fe7vb89CJrinIPQhY%2B9N46vI1FLM%2BtUpFXwTSw%3D",
+      "https://www.ebay.com/itm/377674436701?_skw=patterned+carpet+flooring&hash=item57ef26905d:g:pxoAAOSw3dVn8KHN&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7m2evmlxOeliCOay4rrPXVis34AQ8rYqCe2RfkR46AR4wizytP3C6Lvz9OOUM53SIjqLyqXroNxDfDIk1HSAZDI6yiATSqfu3kFS12UiAb3XFmcfIj3IZkwCGDtv321Xs1FNZz%2BbnNVQDIk37I5bd46iWUORRryIVBYqIe32h--cRCOE7RkfK%2FOXLNLkoy8SxsqTHYxeGYpuHItF6p6pN2%2Flp7UpqpKsKH1TKTYqCbDTz%2B8iR76uDDIqVVEbdiBU5ztjPBAjTRY2SBb%2BC3r4Qj1L%2BEBfHJLylrCzgHtvhC2DOuQ4LHobSHDOgSn03SJX7w%3D",
+      "https://www.ebay.com/itm/206748713832?_skw=patterned+carpet+flooring&hash=item30232f0368:g:~yEAAeSwOrtrFD~z&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lIMCDQ%2BuYTj37reLBPplBRMnJKaATAVr4ok1ntQ9ptdkVqKgn%2BPU2UhOrojYgjQEZDVGugpi%2FApOxznnxm3dA9x7LXVNg%2FBCHH9sY4mzpEEqSgwwpAB%2FsPr3JS4ptODdHTFClY%2B5EkFoTCDEk%2Fp%2B0T%2BDAK2dBqrqCS0Pu8YcI%2BJk5K4XNcjXqjx6VurfavilHGwvP6OoNFc%2BemOE8fxaNQmIdF8lqXOmW1JIVkNbS2tbIQ26Pl6ImGlZRavzs1KD7rpBgqY7qZ5%2BENJkHGcjDQghfdVCB5f1o2vtJS%2BnS2Iq%2BBy2df1YHCtdjZUbFi4c8%3D",
+      "https://www.ebay.com/itm/147134831069?_skw=patterned+carpet+flooring&hash=item2241eb59dd:g:Y64AAeSwMEJpgohp",
+      "https://www.ebay.com/itm/327380181833?_skw=patterned+carpet+flooring&hash=item4c39612349:g:6NQAAOSw9G1oB6Zi"
+    ],
+    "converted": false
+  },
+  "I0006": {
+    "median": 107.78,
+    "p25": 71.065,
+    "p75": 134.575,
+    "n": 19,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=large+wooden+study+table+with+dark+metal+legs&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=large+wooden+study+table+with+dark+metal+legs",
+    "retrieved_at": "2026-12-10T23:23:30+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/398259500403?_skw=large+wooden+study+table+with+dark+metal+legs&hash=item5cba1db573:g:h-YAAeSwFU5qdauF&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7mZi9H019VQda8riVzQyVfCvPPwRenDZQbQBsiJ2Uop0IafikMZVJS94%2Bxzq1U9FNhdzo3jjJv7Jem8KUwlRlF5zkiPUGsxBXVfjQe223bHVRrfBhiIETF0wLBuHrgwu4sVqKcC66V3FxUVSNZyPz0tp%2Fc0gePO1iM%2BdSf1sIG0%2B6ZYukGoZ7mf5GDy0x56GG8vhl4W9N3EXeDCxGSitMgeLVRUHEns4p8Kn3x9E%2F66desiKxqYepF57euBybK9KNyk%2BuH%2BhAQgWJsKOg2YlyOVPh635HmOtUPLbAuzeLgDabGKHapVgoVcXq2ngltZJWVRnLg9K80iMsM%2FlXMTFd7W",
+      "https://www.ebay.com/itm/840045662152?_skw=large+wooden+study+table+with+dark+metal+legs&hash=itemc3969f8fc8:g:AYoAAeSwu2Nq2Rk~&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7lKJWJ1l6c30tBUQ4vCMXcRiIMiXH7AhbegYwez7HBJZmcLjA6amlyivPMLXxD6ikzVdXgccnUBNqsaf6Ol7Qdu1mY4ufOa52jyaT3uCrxE3vu7yxUHuF3O13sPpUiLNV3UjXQou0Y9aqX3A1Zrw%2BECT358PJzU99IanrncQhszRS6LAMAWNgNT0Y0ENrl0q9NT6UmQMIV50zcv3GxZRGNWORtdJVxjHIbkEOYz4LxLIZ5U8VYvhykox1XPUbhjXSJNx7WJJEoCRY1loR8qLkNbIWqqyEpiP6i2w84ZAxZQWtci6MaVGLQmOMLJkVkkyh7H3h3to9icAOeIr55jK8XH",
+      "https://www.ebay.com/itm/900091662038?_skw=large+wooden+study+table+with+dark+metal+legs&hash=itemd191a4ced6:g:VeYAAeSwaHJq-Mk6&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7mTS1w0agPuRts19b3Eb7gYabXWt4KYYdUb9KgTxrJt6yafu%2FLEkMqeNKUi29sTdPssHw54hNGcO8bYA9hHyMwQ90WDG4rZN0Tm4MUaT86ugKbLv6UfYn7tGuE3Y7NXSjrNYMCvsUaWNWccQyNX3rkwJ6eLlD4olY70kZv%2FPJYmvCkM1LfapHjD9Pau5dOR7pJk4W7HFQh%2FWc7FvcXvY8XQXWcYGjvSs1voCCYnmxuIngr8cmVNMZQsytPZUqyNUFD8JK8e7uREo1qx8m7mfd8idVxotLbomSrxLoWJxdXu8WhoCAxrvuP5f0LBxxsToJiFO1HLrX845pM%2FzlsF%2BAZH",
+      "https://www.ebay.com/itm/178350648282?_skw=large+wooden+study+table+with+dark+metal+legs&var=477716929763&hash=item298686ebda:g:c7gAAeSwmA5qXcb7",
+      "https://www.ebay.com/itm/366553679482?_skw=large+wooden+study+table+with+dark+metal+legs&var=636253626095&hash=item55584d467a:g:mzsAAeSwAY9qXccA"
+    ],
+    "converted": false
+  },
+  "I0007": {
+    "median": 91.265,
+    "p25": 75.72749999999999,
+    "p75": 100.57,
+    "n": 50,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=purple+plastic+school+chair+with+metal+legs&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=purple+plastic+school+chair+with+metal+legs",
+    "retrieved_at": "2026-12-10T23:23:30+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/366869438063?_skw=purple+plastic+school+chair+with+metal+legs&hash=item556b1f5e6f:g:qLAAAOSwiVllOdk1",
+      "https://www.ebay.com/itm/801000121289?_skw=purple+plastic+school+chair+with+metal+legs&hash=itemba7f53e3c9:g:i8YAAOSwmTNlOdkw&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7nrM3VxZvXtYeG1xM7caSRMKiyvgGCzzTphXRIKrRWeYeUAzCPtkQ1h2gRCAzydt4UA%2Bjgt9C1hR1Z9qhksB6LFjIRrACd%2F8HW0q%2FMiktNKl0TGO1%2BtkggAKKQHxGkjQvi2S9Vhb3ac3dbnhLaTHoITQ0MUy%2BAWdrDHHDo%2BSBsxOZDkezAyLHwrkFBZl%2BuYLU30iu6%2B9rXQiPbgz6%2FlYYDstMbrNpmxvyCwNX%2BqFNzef7AIKmz9L%2BS%2FINYydiJXzvyJrhGMC5hBsxxTLSvxjH8cN1Sn9GLD%2F1XdlwpEZv2NwWNPR8icVsj4XQewr0MrqaOTGG4x1kVwmWxY7V5SwZrQ",
+      "https://www.ebay.com/itm/801021929877?_skw=purple+plastic+school+chair+with+metal+legs&hash=itemba80a0a995:g:ufYAAOSwpNRlOdkt",
+      "https://www.ebay.com/itm/128185982848?_skw=purple+plastic+school+chair+with+metal+legs&hash=item1dd87adf80:g:y-sAAeSwD~JqD9Uv",
+      "https://www.ebay.com/itm/860202069844?_skw=purple+plastic+school+chair+with+metal+legs&hash=itemc84809ef54:g:uwwAAOSwgW1kbw1q"
+    ],
+    "converted": false
+  },
+  "I0008": {
+    "median": 61.48,
+    "p25": 49.19,
+    "p75": 79.58,
+    "n": 36,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=purple+plastic+study+chair&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=purple+plastic+study+chair",
+    "retrieved_at": "2026-12-10T19:18:02+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/168915003631?_skw=purple+plastic+study+chair&hash=item27541e68ef:g:eQ0AAeSwazdrGQaV",
+      "https://www.ebay.com/itm/226024136749?_skw=purple+plastic+study+chair&var=525132880828&hash=item34a016a02d:g:J8AAAOSw8atl4FcV&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nf%2FLvF8tnfoJcgeozXujJlij%2BrnWxxXCIrHfWfiToa%2Fm87jfNxIX80UDBYbQn%2FObkibA7Knancr%2Bp7JlShEUSpz8SNItr4T51h2KFkoKYrP6e7ur5tBLXaac%2FTENO88ZVXVmcbdkCdgzDmsHRcAIfQVa%2BWQDNBhh3%2BWtuGWWGHg4aXn5pbooviEfLEFId5XxvU0hcS%2B7sxIzYY%2FfQNUY8xgZ5ThSb7myFh2xnB8n%2Bn1yMRl6E01SIcDuwuG9sIMzJr5vPe8vYSjeZq3KlSYoD2ByujYynDU9xM4yQGvTVz0SIjTQt9thhHYBECg1ZFwVs%3D",
+      "https://www.ebay.com/itm/318654324259?_skw=purple+plastic+study+chair&hash=item4a31471e23:g:qhEAAeSwMCZp8dlf",
+      "https://www.ebay.com/itm/407220571940?_skw=purple+plastic+study+chair&var=677391867262&hash=item5ed03ccf24:g:vskAAeSwJYxqqkp7",
+      "https://www.ebay.com/itm/206621293574?_skw=purple+plastic+study+chair&hash=item301b96bc06:g:v~4AAeSwSk9qzKHV"
+    ],
+    "converted": false
+  },
+  "I0009": {
+    "median": 86.95,
+    "p25": 62.99,
+    "p75": 100.58,
+    "n": 37,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=purple+plastic+chair&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=purple+plastic+chair",
+    "retrieved_at": "2026-12-10T19:18:06+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/801021929877?_skw=purple+plastic+chair&hash=itemba80a0a995:g:ufYAAOSwpNRlOdkt",
+      "https://www.ebay.com/itm/168897386804?_skw=purple+plastic+chair&var=468117905083&hash=item2753119934:g:~BEAAeSwRzZrDm1p&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kYB8yJ7Ghn4ngZVChaMPpjCAnXKO97u02wOvl5AysMdhR7drDaH6KuCtSFiRTeNLCt1zWxDrcSIXf%2B6PwGEORBggZKkDjPh5HD6ki9VMhSG92muApDX%2BdVEkgKKm6j1%2BT2ak8p0bsbT55X%2BJuNB2aJQHRNr7q1Tttplle8FWAAkmaomYJWKU3InneUZ1vkSSEqRyZxTc9A9eDF76C2p78HgMhG06G3APYlJxXpar45JdbL6uQ0T4N%2BfdLCRUU3RCfne4qEL2J%2BfbJHX0zkqIWajshl%2Fsn9ileXcXQrVElwSw%3D%3D",
+      "https://www.ebay.com/itm/366869447052?_skw=purple+plastic+chair&hash=item556b1f818c:g:JdoAAOSwNNFlOdkz&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nO1kQHHBDLRhD%2Bci2uz2KEwGyytLGW0qfY5T1zbAWVlut6Lsr4gDPNr%2Bicr%2Btm6Po8e81ojtFCve9KopZtZjkoSoyhzqO43njoQAADwHW9lYyVnzkkgt2qKdAjQ%2FmOg7P87gXpA2JmUmAS%2B1PSBMnbEbEYqZ%2F5V4xn0P7FrKPfAMcaYr%2Fqt23Rvp1c7u5eeBOXlm%2BUn24a0amODDlHEHjBWVe3sWlzEui9c5WeCZ6IgDnTVo23cUhA8HxJwdefW86QlyYkLepsrbfqys5uAX6rl9pUo%2FaAXrn1ApQiIhv%2FXQ%3D%3D",
+      "https://www.ebay.com/itm/366869438063?_skw=purple+plastic+chair&hash=item556b1f5e6f:g:qLAAAOSwiVllOdk1",
+      "https://www.ebay.com/itm/188883244188?_skw=purple+plastic+chair&hash=item2bfa51949c:g:Kf8AAeSwfoprE~LJ"
+    ],
+    "converted": false
+  },
+  "I0010": {
+    "median": 91.27,
+    "p25": 79.86,
+    "p75": 100.49249999999999,
+    "n": 50,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=purple+plastic+school+chair&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=purple+plastic+school+chair",
+    "retrieved_at": "2026-12-10T20:35:30+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/801021929877?_skw=purple+plastic+school+chair&hash=itemba80a0a995:g:ufYAAOSwpNRlOdkt",
+      "https://www.ebay.com/itm/377719687107?_skw=purple+plastic+school+chair&hash=item57f1d907c3:g:i8YAAOSwmTNlOdkw",
+      "https://www.ebay.com/itm/366869438063?_skw=purple+plastic+school+chair&hash=item556b1f5e6f:g:qLAAAOSwiVllOdk1",
+      "https://www.ebay.com/itm/820313101224?_skw=purple+plastic+school+chair&hash=itembefe7893a8:g:i8YAAOSwmTNlOdkw",
+      "https://www.ebay.com/itm/128185982848?_skw=purple+plastic+school+chair&hash=item1dd87adf80:g:y-sAAeSwD~JqD9Uv"
+    ],
+    "converted": false
+  },
+  "I0011": {
+    "median": 91.27,
+    "p25": 79.86,
+    "p75": 100.49249999999999,
+    "n": 50,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=purple+plastic+school+chair&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=purple+plastic+school+chair",
+    "retrieved_at": "2026-12-10T20:35:30+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/801021929877?_skw=purple+plastic+school+chair&hash=itemba80a0a995:g:ufYAAOSwpNRlOdkt",
+      "https://www.ebay.com/itm/377719687107?_skw=purple+plastic+school+chair&hash=item57f1d907c3:g:i8YAAOSwmTNlOdkw",
+      "https://www.ebay.com/itm/366869438063?_skw=purple+plastic+school+chair&hash=item556b1f5e6f:g:qLAAAOSwiVllOdk1",
+      "https://www.ebay.com/itm/820313101224?_skw=purple+plastic+school+chair&hash=itembefe7893a8:g:i8YAAOSwmTNlOdkw",
+      "https://www.ebay.com/itm/128185982848?_skw=purple+plastic+school+chair&hash=item1dd87adf80:g:y-sAAeSwD~JqD9Uv"
+    ],
+    "converted": false
+  },
+  "I0012": {
+    "median": 61.48,
+    "p25": 49.19,
+    "p75": 79.58,
+    "n": 36,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=purple+plastic+study+chair&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=purple+plastic+study+chair",
+    "retrieved_at": "2026-12-10T19:18:02+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/168915003631?_skw=purple+plastic+study+chair&hash=item27541e68ef:g:eQ0AAeSwazdrGQaV",
+      "https://www.ebay.com/itm/226024136749?_skw=purple+plastic+study+chair&var=525132880828&hash=item34a016a02d:g:J8AAAOSw8atl4FcV&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nf%2FLvF8tnfoJcgeozXujJlij%2BrnWxxXCIrHfWfiToa%2Fm87jfNxIX80UDBYbQn%2FObkibA7Knancr%2Bp7JlShEUSpz8SNItr4T51h2KFkoKYrP6e7ur5tBLXaac%2FTENO88ZVXVmcbdkCdgzDmsHRcAIfQVa%2BWQDNBhh3%2BWtuGWWGHg4aXn5pbooviEfLEFId5XxvU0hcS%2B7sxIzYY%2FfQNUY8xgZ5ThSb7myFh2xnB8n%2Bn1yMRl6E01SIcDuwuG9sIMzJr5vPe8vYSjeZq3KlSYoD2ByujYynDU9xM4yQGvTVz0SIjTQt9thhHYBECg1ZFwVs%3D",
+      "https://www.ebay.com/itm/318654324259?_skw=purple+plastic+study+chair&hash=item4a31471e23:g:qhEAAeSwMCZp8dlf",
+      "https://www.ebay.com/itm/407220571940?_skw=purple+plastic+study+chair&var=677391867262&hash=item5ed03ccf24:g:vskAAeSwJYxqqkp7",
+      "https://www.ebay.com/itm/206621293574?_skw=purple+plastic+study+chair&hash=item301b96bc06:g:v~4AAeSwSk9qzKHV"
+    ],
+    "converted": false
+  },
+  "I0013": {
+    "median": 291.25,
+    "p25": 202.83499999999998,
+    "p75": 364.3125,
+    "n": 26,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=hp&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=hp",
+    "retrieved_at": "2026-12-10T20:44:17+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/198851610042?_skw=hp&hash=item2e4c7ac5ba:g:LBEAAeSwPnxrFsil&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nFyZQm3OvttjLd2KwShNL1vXztJATz0i7pt%2B%2BRVKnvAWAEgzHqIG7umH66xB1ak8yydZY2E2Rq3%2B6%2FUYWKA29tsGcIqXXF3FmEOF%2Bx4O4VTy4n27tpF58Sh07zC2whzM%2FXHPMBy4ijz3z7A5n5pqhSgt8zrVrFnlosyapRxGWOT9lI0gEEdPbqwtDBvFXnUZQgx9Z6ANzovOQmpfs%2BnRBVafanfatBaclzFt42bDChVl1KlkE6Xf1gw%2FhrsEA79fGFwE3vjoMKIPzLY34nc74p",
+      "https://www.ebay.com/itm/377110758021?_skw=hp&hash=item57cd8d8285:g:W3sAAeSwAY9qaRCq&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7m%2Brk8XEZhOQNCb%2FGYR2yohRqXuLUuZ%2FcWjUi78YY9wgyQx6eBbya31i8rqYb5Exw3FTf5%2FnDeDvzslNV0H6sVZeAxWVo6GqUffFbm8liwz69%2FArSAXUqlWsPs%2FA7WLZ9Q9p18DhmTwz5ukrtyGESHEI7yDjXOzo8XWjAG1jErBho16JHhCXNq4BVTUlehmtdxXTqcLkjDhB1FCA925U3SwjeawgzGTzRPMTyLda6uyielVEwcrzNRE0DJpXlmpkzUSP4QX6YyoIkdi%2FAHeU8C%2F",
+      "https://www.ebay.com/itm/117298110114?_skw=hp&hash=item1b4f831ea2:g:lZUAAeSw5aRrGCLQ",
+      "https://www.ebay.com/itm/327114345674?_skw=hp&hash=item4c2988ccca:g:naoAAeSw3v1rFUed",
+      "https://www.ebay.com/itm/366091443040?_skw=hp&hash=item553cc01b60:g:ndkAAeSwhVxpVDYU&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nwiicD0rfsifHlCz2VWAgGYg1wWgTklxnfGFUC01Z%2BB1G%2B4o0c5eZ0HlpXslBLDyqrK6DX6EQqJehEFxG8XlUww4qxPRNlYVqMznJW%2FsHUthhcb%2BdDp9LSJbFfDHc0dTBfhpjskRsecRwbn9tga2C7c4vNHFA7WwX%2ByGTCuyF%2Fzhdw5o6oNk4kxkYUBwx631D5dvJnskAvvFcTcb5wzxPcCQqp1iEuIc0DPhmwsQDZIDLOBk%2B3Cw8OUbj3HBSAffhV3u4R%2BqnfYLZh3BU%2Fmc6X"
+    ],
+    "converted": false
+  },
+  "I0014": {
+    "median": 95.185,
+    "p25": 88.21249999999999,
+    "p75": 102.1575,
+    "n": 2,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=metal+double-sided+library+bookshelf+aisle&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=metal+double-sided+library+bookshelf+aisle",
+    "retrieved_at": "2026-12-10T20:50:17+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/398259501107?_skw=metal+double-sided+library+bookshelf+aisle&hash=item5cba1db833:g:ROoAAeSwpoNqdaxJ&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7kv50iPwkxUMkQrJwv55lTdBYgCjISxYpuFWFFsUL7vE9PvWEbmjiMsGDvky3dKgiAQ%2FHq6LkWZAh%2BY3jhwxe9KBOTkZAKkHki2OXRgdbKR1xVFGTx0uEcI5k0%2BsKHxCy5Uhv1gnyn7F9wrkQXRkVagAUJa8NGDq0SrjhJ8m1jXrW73OnLDi1%2FXJyFZeUYT8UK4HO6W1zaI7pewvZz6pZdOrBPPhksWCg67XfS2quwYIxt8qyPORJPdlbFFgBAjjuaz7QWO8y6ny0qG0W9mbCsN68vdH4l2aqHnalm9%2BGXus1Fp21TGLJEzcrKFiSLKtL200P%2B833t0HdkqEgVoeL3F",
+      "https://www.ebay.com/itm/407382757643?_skw=metal+double-sided+library+bookshelf+aisle&hash=item5ed9e7910b:g:tngAAeSwbp5qlm14&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7mh3q%2BZnf5KYJTm6W64Kg5KM7lsphrWTODKL0PINMv%2FBAWQT1l4kDOCY%2B8Xi%2BaYzGVRYKDwxebi5y%2Bdrb9jJ3L8AeZ48mI%2FhtxQPShaPOrNb%2BxFEQLZgqmx2pUJYTkMC%2B7j3mDsRDflvQGV%2BneNRij2XvGr%2Fe6fAr2PExTaaJ1YEMiNBpcNQBpczCGZ1TfwiI1%2FwHbEBWg6CVe%2FUgRpRP%2F0IhWVIW7RBdJkICeBEAQvO8A%2B6hX3J7NTOAs%2Fsqkh7PZ8cYtIWGcjtCJEaUa%2FfRuJnWnSek%2BBEzwSMHCVQQn%2F1Y6T8P%2Bv%2B8ouZA0VWj5GEi2EwPGNeGtkxCLXHaDjUV7f"
+    ],
+    "converted": false
+  },
+  "I0015": {
+    "median": 71.86,
+    "p25": 52.24,
+    "p75": 104.0275,
+    "n": 34,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=wall-mounted+library+bookshelf+units&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=wall-mounted+library+bookshelf+units",
+    "retrieved_at": "2026-12-10T23:23:31+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/389595343805?_skw=wall-mounted+library+bookshelf+units&hash=item5ab5b12bbd:g:E8MAAeSw2AdphyZe",
+      "https://www.ebay.com/itm/168319872282?_skw=wall-mounted+library+bookshelf+units&hash=item2730a56d1a:g:3GIAAeSwwtlp5feq",
+      "https://www.ebay.com/itm/236817927189?_skw=wall-mounted+library+bookshelf+units&hash=item372372cc15:g:voUAAeSwxChqBu96",
+      "https://www.ebay.com/itm/366646190637?_skw=wall-mounted+library+bookshelf+units&hash=item555dd0e22d:g:jZIAAeSwC0ZqmT6o",
+      "https://www.ebay.com/itm/366733369487?_skw=wall-mounted+library+bookshelf+units&hash=item556303208f:g:KF0AAeSw-EBqz1Xb"
+    ],
+    "converted": false
+  },
+  "I0016": {
+    "median": 72.63,
+    "p25": 50.255,
+    "p75": 103.60249999999999,
+    "n": 36,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=wooden+wall+bookshelf+system&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=wooden+wall+bookshelf+system",
+    "retrieved_at": "2026-12-10T23:23:32+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/366870669048?_skw=wooden+wall+bookshelf+system&hash=item556b3226f8:g:0dQAAeSwsipq~c5X",
+      "https://www.ebay.com/itm/900060244772?_skw=wooden+wall+bookshelf+system&hash=itemd18fc56b24:g:XPIAAeSwjD5q6Rcd&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lQQLShU5H9hmcQfo%2B%2FN4TOBlhPbIMMRmB2OkUM18SPyjC1mnQ4TOnyOoZGN3qT%2FLvGo3A343FPCDK8CusANuvJWvhbtQBou2r%2Bus6qhgziG2kpsau2Dp%2F1tqL6APsZe6AY77cTkQ9k3SNCEE57lh2uGPqs4wcsx5sYG%2FSj%2F4TTNoMocsw0rjMV9skC2nbPV9vusU45rBqznYz2wWTM5TZj%2BKfC1YNnQvnp6Hor%2BvIZC0MbPX6jAa0aWfZ2IE3ulCHp3dXfVdtV5CBkorzor7WRnf7bNJ3ElaSxJnKZvp7Kux3vQX5KqVTpZVNOL%2BzkuRU%3D",
+      "https://www.ebay.com/itm/168748423860?_skw=wooden+wall+bookshelf+system&hash=item274a309ab4:g:kOkAAeSwjdRqvg85",
+      "https://www.ebay.com/itm/203683892909?_skw=wooden+wall+bookshelf+system&hash=item2f6c818ead:g:lhEAAOSwOT9hgigj",
+      "https://www.ebay.com/itm/358509746312?_skw=wooden+wall+bookshelf+system&hash=item5378d89888:g:5PwAAeSwp2Jp9WoO"
+    ],
+    "converted": false
+  },
+  "I0019": {
+    "median": 79.99,
+    "p25": 56.57,
+    "p75": 128.095,
+    "n": 34,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=overhead+fluorescent+ceiling+light+panels&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=overhead+fluorescent+ceiling+light+panels",
+    "retrieved_at": "2026-12-10T23:23:32+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/377538019152?_skw=overhead+fluorescent+ceiling+light+panels&hash=item57e704ff50:g:rdMAAeSw5oZqv1Wx",
+      "https://www.ebay.com/itm/336931077748?_skw=overhead+fluorescent+ceiling+light+panels&hash=item4e72a83e74:g:W7EAAOSwd5FmRBmP&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n3T8OkggCW30Uyf2WkVvAY6DNaHOjgMtIgqnajymecl1rzV5x%2FI3Xkt%2Fde8FNS3pMDPptWVhOmJmf1bj5A3T5Mt8ODDaQfU9KIEH%2B5vIWvLVt--%2FHzEBIrrbgAByWMs6cnBkh0DYef5sVmCxC8W05m6N9muyRZg60SPgP%2FoeYOZavVPWHwTCBuh3%2Ff4B3LYqV30l3He2zHA50YCxw4QxvPynuAgfbM%2FulccLLkuB5f3Dg8a52kTGhsJ2DsV%2FzpbSSkEmn3bhP7ncWOa%2F11QiHIiaka6j%2B82B01fa6dgcYTNHh%2BLO48zf2CYl0jAB5gGSs%3D",
+      "https://www.ebay.com/itm/137500521709?_skw=overhead+fluorescent+ceiling+light+panels&hash=item2003ab74ed:g:1UkAAeSwtbBq6FUf&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7mqU8vLpPq26cQqEJSCAFlkBhKIFlI6k7z69HelkafXQF6Zdq1CACjoQem76FvgJh7bQiaCEuvsqr%2Fxt9eU1IF69w4FKluCiM7v7839E29WGqhd4yqtVJJ0npmjPuTUnnSC05oHMtawIb9PE7JFELJ7YBWP4SaRtaBTXGTkxD49ODgtqy%2FQdtOMAc48cYZBe84FTBHI5kF3rcXzZ5wCrByyEn5Se9grDxieozr%2BJXO29jHfFNXhSpBTIXGN05CDIgr88AX32RhlwgfjOY2Co%2BB9uTGYA%2F%2BSNMkmlPoLbMl8MuNdSM52q7eIVBLab5dTU%2BUINaDUjua6AuaqzgZGjafK",
+      "https://www.ebay.com/itm/404352912543?_skw=overhead+fluorescent+ceiling+light+panels&hash=item5e254fcc9f:g:XngAAOSw9kNkmqS3&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7lri1lcGDNmXsDhnx4OQmOJlqPExsJ1wLq0Uosf8HgDgs0r%2FEPHQ4ulLuADSrX%2BniKUiehEozPAPcryfr7QpLc%2Fdfpspi0MaBA7JnS%2F8fgHnXC9bXJUyUO4QkbG8w2EYe%2Brz9EgNn1wGOoiSEBlJZMi%2B0oEu3McO5zZtsJLVZn0xhSNd5%2Bd%2BOd0TEfM%2B78%2B4MBF7WQWZenuRie7dkW%2FoKdLxU2RptPauq1%2Bjq05Kx6C68m18uaC%2BNzf1r0aLRsc5Ikk94utrXwWqGUgMTCb23sHbUv4KWrDS7K8RlL756H71ZxSc0AdNP7gF2OEjjvW9pbY1O5Cg2Ip1j95SFhPwjjV",
+      "https://www.ebay.com/itm/324712381633?_skw=overhead+fluorescent+ceiling+light+panels&hash=item4b9a5dbcc1:g:2KIAAOSwBlJg7MzK"
+    ],
+    "converted": false
+  },
+  "I0020": {
+    "median": 86.95,
+    "p25": 62.99,
+    "p75": 100.58,
+    "n": 37,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=purple+plastic+chair&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=purple+plastic+chair",
+    "retrieved_at": "2026-12-10T19:18:06+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/801021929877?_skw=purple+plastic+chair&hash=itemba80a0a995:g:ufYAAOSwpNRlOdkt",
+      "https://www.ebay.com/itm/168897386804?_skw=purple+plastic+chair&var=468117905083&hash=item2753119934:g:~BEAAeSwRzZrDm1p&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kYB8yJ7Ghn4ngZVChaMPpjCAnXKO97u02wOvl5AysMdhR7drDaH6KuCtSFiRTeNLCt1zWxDrcSIXf%2B6PwGEORBggZKkDjPh5HD6ki9VMhSG92muApDX%2BdVEkgKKm6j1%2BT2ak8p0bsbT55X%2BJuNB2aJQHRNr7q1Tttplle8FWAAkmaomYJWKU3InneUZ1vkSSEqRyZxTc9A9eDF76C2p78HgMhG06G3APYlJxXpar45JdbL6uQ0T4N%2BfdLCRUU3RCfne4qEL2J%2BfbJHX0zkqIWajshl%2Fsn9ileXcXQrVElwSw%3D%3D",
+      "https://www.ebay.com/itm/366869447052?_skw=purple+plastic+chair&hash=item556b1f818c:g:JdoAAOSwNNFlOdkz&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nO1kQHHBDLRhD%2Bci2uz2KEwGyytLGW0qfY5T1zbAWVlut6Lsr4gDPNr%2Bicr%2Btm6Po8e81ojtFCve9KopZtZjkoSoyhzqO43njoQAADwHW9lYyVnzkkgt2qKdAjQ%2FmOg7P87gXpA2JmUmAS%2B1PSBMnbEbEYqZ%2F5V4xn0P7FrKPfAMcaYr%2Fqt23Rvp1c7u5eeBOXlm%2BUn24a0amODDlHEHjBWVe3sWlzEui9c5WeCZ6IgDnTVo23cUhA8HxJwdefW86QlyYkLepsrbfqys5uAX6rl9pUo%2FaAXrn1ApQiIhv%2FXQ%3D%3D",
+      "https://www.ebay.com/itm/366869438063?_skw=purple+plastic+chair&hash=item556b1f5e6f:g:qLAAAOSwiVllOdk1",
+      "https://www.ebay.com/itm/188883244188?_skw=purple+plastic+chair&hash=item2bfa51949c:g:Kf8AAeSwfoprE~LJ"
+    ],
+    "converted": false
+  },
+  "I0021": {
+    "median": 86.95,
+    "p25": 62.99,
+    "p75": 100.58,
+    "n": 37,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=purple+plastic+chair&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=purple+plastic+chair",
+    "retrieved_at": "2026-12-10T19:18:06+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/801021929877?_skw=purple+plastic+chair&hash=itemba80a0a995:g:ufYAAOSwpNRlOdkt",
+      "https://www.ebay.com/itm/168897386804?_skw=purple+plastic+chair&var=468117905083&hash=item2753119934:g:~BEAAeSwRzZrDm1p&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kYB8yJ7Ghn4ngZVChaMPpjCAnXKO97u02wOvl5AysMdhR7drDaH6KuCtSFiRTeNLCt1zWxDrcSIXf%2B6PwGEORBggZKkDjPh5HD6ki9VMhSG92muApDX%2BdVEkgKKm6j1%2BT2ak8p0bsbT55X%2BJuNB2aJQHRNr7q1Tttplle8FWAAkmaomYJWKU3InneUZ1vkSSEqRyZxTc9A9eDF76C2p78HgMhG06G3APYlJxXpar45JdbL6uQ0T4N%2BfdLCRUU3RCfne4qEL2J%2BfbJHX0zkqIWajshl%2Fsn9ileXcXQrVElwSw%3D%3D",
+      "https://www.ebay.com/itm/366869447052?_skw=purple+plastic+chair&hash=item556b1f818c:g:JdoAAOSwNNFlOdkz&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nO1kQHHBDLRhD%2Bci2uz2KEwGyytLGW0qfY5T1zbAWVlut6Lsr4gDPNr%2Bicr%2Btm6Po8e81ojtFCve9KopZtZjkoSoyhzqO43njoQAADwHW9lYyVnzkkgt2qKdAjQ%2FmOg7P87gXpA2JmUmAS%2B1PSBMnbEbEYqZ%2F5V4xn0P7FrKPfAMcaYr%2Fqt23Rvp1c7u5eeBOXlm%2BUn24a0amODDlHEHjBWVe3sWlzEui9c5WeCZ6IgDnTVo23cUhA8HxJwdefW86QlyYkLepsrbfqys5uAX6rl9pUo%2FaAXrn1ApQiIhv%2FXQ%3D%3D",
+      "https://www.ebay.com/itm/366869438063?_skw=purple+plastic+chair&hash=item556b1f5e6f:g:qLAAAOSwiVllOdk1",
+      "https://www.ebay.com/itm/188883244188?_skw=purple+plastic+chair&hash=item2bfa51949c:g:Kf8AAeSwfoprE~LJ"
+    ],
+    "converted": false
+  },
+  "I0022": null,
+  "I0029": null,
+  "I0093": {
+    "median": 86.95,
+    "p25": 62.99,
+    "p75": 100.58,
+    "n": 37,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=purple+plastic+chair&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=purple+plastic+chair",
+    "retrieved_at": "2026-12-10T19:18:06+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/801021929877?_skw=purple+plastic+chair&hash=itemba80a0a995:g:ufYAAOSwpNRlOdkt",
+      "https://www.ebay.com/itm/168897386804?_skw=purple+plastic+chair&var=468117905083&hash=item2753119934:g:~BEAAeSwRzZrDm1p&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kYB8yJ7Ghn4ngZVChaMPpjCAnXKO97u02wOvl5AysMdhR7drDaH6KuCtSFiRTeNLCt1zWxDrcSIXf%2B6PwGEORBggZKkDjPh5HD6ki9VMhSG92muApDX%2BdVEkgKKm6j1%2BT2ak8p0bsbT55X%2BJuNB2aJQHRNr7q1Tttplle8FWAAkmaomYJWKU3InneUZ1vkSSEqRyZxTc9A9eDF76C2p78HgMhG06G3APYlJxXpar45JdbL6uQ0T4N%2BfdLCRUU3RCfne4qEL2J%2BfbJHX0zkqIWajshl%2Fsn9ileXcXQrVElwSw%3D%3D",
+      "https://www.ebay.com/itm/366869447052?_skw=purple+plastic+chair&hash=item556b1f818c:g:JdoAAOSwNNFlOdkz&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nO1kQHHBDLRhD%2Bci2uz2KEwGyytLGW0qfY5T1zbAWVlut6Lsr4gDPNr%2Bicr%2Btm6Po8e81ojtFCve9KopZtZjkoSoyhzqO43njoQAADwHW9lYyVnzkkgt2qKdAjQ%2FmOg7P87gXpA2JmUmAS%2B1PSBMnbEbEYqZ%2F5V4xn0P7FrKPfAMcaYr%2Fqt23Rvp1c7u5eeBOXlm%2BUn24a0amODDlHEHjBWVe3sWlzEui9c5WeCZ6IgDnTVo23cUhA8HxJwdefW86QlyYkLepsrbfqys5uAX6rl9pUo%2FaAXrn1ApQiIhv%2FXQ%3D%3D",
+      "https://www.ebay.com/itm/366869438063?_skw=purple+plastic+chair&hash=item556b1f5e6f:g:qLAAAOSwiVllOdk1",
+      "https://www.ebay.com/itm/188883244188?_skw=purple+plastic+chair&hash=item2bfa51949c:g:Kf8AAeSwfoprE~LJ"
+    ],
+    "converted": false
+  },
+  "I0114": {
+    "median": 86.95,
+    "p25": 62.99,
+    "p75": 100.58,
+    "n": 37,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=purple+plastic+chair&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=purple+plastic+chair",
+    "retrieved_at": "2026-12-10T19:18:06+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/801021929877?_skw=purple+plastic+chair&hash=itemba80a0a995:g:ufYAAOSwpNRlOdkt",
+      "https://www.ebay.com/itm/168897386804?_skw=purple+plastic+chair&var=468117905083&hash=item2753119934:g:~BEAAeSwRzZrDm1p&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kYB8yJ7Ghn4ngZVChaMPpjCAnXKO97u02wOvl5AysMdhR7drDaH6KuCtSFiRTeNLCt1zWxDrcSIXf%2B6PwGEORBggZKkDjPh5HD6ki9VMhSG92muApDX%2BdVEkgKKm6j1%2BT2ak8p0bsbT55X%2BJuNB2aJQHRNr7q1Tttplle8FWAAkmaomYJWKU3InneUZ1vkSSEqRyZxTc9A9eDF76C2p78HgMhG06G3APYlJxXpar45JdbL6uQ0T4N%2BfdLCRUU3RCfne4qEL2J%2BfbJHX0zkqIWajshl%2Fsn9ileXcXQrVElwSw%3D%3D",
+      "https://www.ebay.com/itm/366869447052?_skw=purple+plastic+chair&hash=item556b1f818c:g:JdoAAOSwNNFlOdkz&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nO1kQHHBDLRhD%2Bci2uz2KEwGyytLGW0qfY5T1zbAWVlut6Lsr4gDPNr%2Bicr%2Btm6Po8e81ojtFCve9KopZtZjkoSoyhzqO43njoQAADwHW9lYyVnzkkgt2qKdAjQ%2FmOg7P87gXpA2JmUmAS%2B1PSBMnbEbEYqZ%2F5V4xn0P7FrKPfAMcaYr%2Fqt23Rvp1c7u5eeBOXlm%2BUn24a0amODDlHEHjBWVe3sWlzEui9c5WeCZ6IgDnTVo23cUhA8HxJwdefW86QlyYkLepsrbfqys5uAX6rl9pUo%2FaAXrn1ApQiIhv%2FXQ%3D%3D",
+      "https://www.ebay.com/itm/366869438063?_skw=purple+plastic+chair&hash=item556b1f5e6f:g:qLAAAOSwiVllOdk1",
+      "https://www.ebay.com/itm/188883244188?_skw=purple+plastic+chair&hash=item2bfa51949c:g:Kf8AAeSwfoprE~LJ"
+    ],
+    "converted": false
+  },
+  "I0115": {
+    "median": 104.365,
+    "p25": 66.76,
+    "p75": 172.32999999999998,
+    "n": 40,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=blue+backpack+on+chair&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=blue+backpack+on+chair",
+    "retrieved_at": "2026-12-10T20:36:40+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/168652838607?_skw=blue+backpack+on+chair&hash=item27447e16cf:g:Z4IAAeSwaONqkEyM",
+      "https://www.ebay.com/itm/880166735277?_skw=blue+backpack+on+chair&hash=itemccee068dad:g:vbEAAeSwmnNrDhYj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mpFsFqf1AAtzqwVBuh2pYAS%2F44MNBSl6mzlvWgnz6RwyXH%2FDtEGzax2qPRiqc3YhDOHykHQJNzfDYBuaSoE2mMPbhQngfsBEu2FP7LrvVw6makMaOCKRuyKtc7NxoGC1iIkoSZa5qvbVvelq4fLJXpxeiUj1PT4%2FgXkTLk3LmUguZkWm1DyWYT9zUlBRkHE5o6QZ4QgOg82XZwGz6xbYuiKcnBGgfmVUHseru0wfiv3F3nJ5jDuTtrp9ldQBI4%2FuVY9LXHyPoB4j6Uj6YdgYNltZUk28ap9qfmwhTEWfv5sw%3D%3D",
+      "https://www.ebay.com/itm/407155540193?_skw=blue+backpack+on+chair&hash=item5ecc5c80e1:g:b0QAAeSwwS5qhYBg",
+      "https://www.ebay.com/itm/356616518489?_skw=blue+backpack+on+chair&hash=item5308003b59:g:ji0AAeSw~4xq~ZFv",
+      "https://www.ebay.com/itm/204446557241?_skw=blue+backpack+on+chair&hash=item2f99f6e439:g:lcAAAOSwpclcllg~"
+    ],
+    "converted": false
+  },
+  "I0116": {
+    "median": 80.49,
+    "p25": 57.5975,
+    "p75": 118.24,
+    "n": 48,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=wooden+bookshelf+unit&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=wooden+bookshelf+unit",
+    "retrieved_at": "2026-12-10T23:23:33+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/800564676550?_skw=wooden+bookshelf+unit&hash=itemba655f87c6:g:mbgAAeSwhq5qjoW9",
+      "https://www.ebay.com/itm/800884544340?_skw=wooden+bookshelf+unit&hash=itemba78705354:g:j0EAAeSwYW1q7c8o&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kxJadCrCcHHs1GZnskcmYJvJpaK64j4SGN79huE0jmREykq4oSwTepylQvirX04qNN1ps%2Bq2yFjUJZ4VEfedUipkJ4B%2B0KayRKESzVrWi5Qe66RV57DoAMDbO455zzhUWThhRUVPTqR8WRaLiRp19MSX6p2r0AHxkLj5zhAZ6mHf%2Bn5ppBkfVfT7%2FEmq21kU9y2NkALA7szcNj9lyJoQLJnx4mqP1D5kLYK0yCG1gQo9gdxzR1pC%2FCND2aXKM6K%2B8CFOy57u%2FJrd1e0xxqe09M7ZVtn5%2BjYnR02gaaV6iagg%3D%3D",
+      "https://www.ebay.com/itm/287773834528?_skw=wooden+bookshelf+unit&hash=item4300a83d20:g:CTAAAeSw~BJrD-q4&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kvZm2NXFWWzEarOyKnCnR7crktq9rYfSLbeMfk%2Bj9Dl92lFg4pGbR%2B%2FHAFznBRrjCKc5aafWsFfDtddKMQamzsQef%2BAaqQqgKvo4LeXO%2Fm4sFERWQarsN2QjJfWBBfGKEw%2FpgRUbfgZZDIua72IdULXJ537kbxJkhI7VbM83whbKgqEOjfKhggqnOkagmpz6d5TKLjDC7uGk56K6hB0zzCu3cxaEcaxyPI7C%2Fdrs0MbtOh39wuKSdOMzotrRRmTRr75d2Be18W%2F6lnAz3AL0Ad81YuLsqHWzOKMxym8wHoHA%3D%3D",
+      "https://www.ebay.com/itm/800708471087?_skw=wooden+bookshelf+unit&hash=itemba6df1a92f:g:Eh0AAeSwVqpqtOY5&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nI2%2FVIESL%2F1EsowyHv%2FrIZaRYYuYIDcNo%2BR0d%2BOE5f%2F7iTe8iXMaixdMm5Dq%2B%2FM%2FiWAYxPXQ13U2cOCmp8ZDU%2Fg4DNlE3FpevslrfLGZ%2F8qH9Jzj2%2BprTagt0ipf6nhNYWeC0Z%2BPVdBaqsayILpRLTjnEVoOTVcwnuej8MuZVcZ%2BFJ7LqOlpJ0vuy4Ku5%2BnqHyIPJDnnDcIT89iRzlWXnsUxLoxlgVD4umwT4QerENDRXY0YmDIh6RPUtd0P4A%2Ft9MbC5dbzJ3QR0J0vzdCDlSQ4dIUoi0wFWJPFSPjXSqWw%3D%3D",
+      "https://www.ebay.com/itm/860148655438?_skw=wooden+bookshelf+unit&hash=itemc844dae54e:g:srIAAeSwqolq-uDA"
+    ],
+    "converted": false
+  },
+  "I0121": null,
+  "I0139": {
+    "median": 18.99,
+    "p25": 17.49,
+    "p75": 18.99,
+    "n": 3,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=purple+plastic+school+chair+back&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=purple+plastic+school+chair+back",
+    "retrieved_at": "2026-12-10T23:23:34+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/126909552821?_skw=purple+plastic+school+chair+back&hash=item1d8c6618b5:g:gfYAAOSwGxpiM2Rl",
+      "https://www.ebay.com/itm/195301462388?_skw=purple+plastic+school+chair+back&hash=item2d78dfd174:g:NdEAAOSwleNiM2Re&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mIxSl5sklnQ78tehaExQKFJiEAF%2Boa106USN04EppwMH1b%2Fewot8rJNm01iRJnquU6XNdmPjojuBnEQi555c59uRVl6zEa4epjvQ7wgGBzuF0iDqaEe7GfJYmBFJpeUp9U1KlUaWrzfW7dLnjyg2A9J4MjG%2FGdw4U1SKfLBM9mV5Jq4D%2Bcvo18ThkpfABJRpzermhSFYmq%2BW8Dwe%2FFs55ZJrA3gqNBM7O5vMeDhDUC8I4AdO6o72ZEL1F5%2FQOWs37H5yjasUBnLLWpKiEELuTzMLCpxK62166LWqcD3YpD0TWsaMeAq%2Bj8QuvssHsR9SA%3D",
+      "https://www.ebay.com/itm/407382351042?_skw=purple+plastic+school+chair+back&hash=item5ed9e15cc2:g:-awAAeSwTNprA6yw"
+    ],
+    "converted": false
+  },
+  "I0153": null,
+  "I0154": {
+    "median": 24.475,
+    "p25": 16.24,
+    "p75": 37.5,
+    "n": 38,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=blue+backpack&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=blue+backpack",
+    "retrieved_at": "2026-12-10T20:09:33+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/307323926475?_skw=blue+backpack&hash=item478deef7cb:g:4joAAeSwA8drF41f&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mu%2FR3d9u01wKhgRWjGcm56DMNpZt5Aje%2BrvbQOytVsvvNw95kl5yKa6EWw1hd%2FBZAi77gb7w3IIv595SH5ogatfjDImMC1eLLLb1kQ18rMhuzo2TQffY7Xlh%2FPxl3JB1tNGs9bi1PUD%2FeFBFHGOcm%2FiScCOzzqkxoNcf5Xm9aQRZqG5GtcWDU%2BleC5P0rE432LTjfHrXEyil7Od5iHqKuzNXgW9p7p67%2FC1C2Wht0Kyl2kTpJe1uK2whXceY%2FQ7Z%2FUqpEWNDIg3ZV6hB3Tv4JK45jpjEUxGUoboc9lZFHycQ%3D%3D",
+      "https://www.ebay.com/itm/128213036242?_skw=blue+backpack&var=429616580935&hash=item1dda17acd2:g:NxUAAeSw4HNrBLlB&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7ngg1Y47VEPJsJY94uSYvIqOcrYxPaqPmm1D6adFdDArnwtJUWXibsBA%2FU323Kt6JY0BLwEq8dXzKGYXuKGhsHinH3Fy2NQuducvTwcckcTZBSFdfwQE8ypUQ2Y2TGhdeefjEXrbJO85OT3xDFbopZXmOPhj5tj7OPWsudJQjVxUp4FFJLBDBkQacUHox4M3L2R1%2BF2AoYXNrLesAVt3xVkvLOBdwIVXdLMT8lClH3%2FCyd4kCvkK64ETE4UncFwttGTLKAvrNfATVaMOYHKGgunlff%2BJxCjUPTrpBCUO0OAAQ%3D%3D",
+      "https://www.ebay.com/itm/327499345685?_skw=blue+backpack&var=516161941963&hash=item4c407b6f15:g:dowAAeSwzmhrGdML",
+      "https://www.ebay.com/itm/195811155303?_skw=blue+backpack&var=495663437507&hash=item2d97411d67:g:8XsAAOSwkidkgn2o",
+      "https://www.ebay.com/itm/178470540358?_skw=blue+backpack&var=477826392031&hash=item298dac5446:g:BB4AAeSwWgNq~PaT"
+    ],
+    "converted": false
+  },
+  "I0237": {
+    "median": 66.37,
+    "p25": 43.99,
+    "p75": 100.0,
+    "n": 38,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=patterned+carpet+with+square+grid+motif&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=patterned+carpet+with+square+grid+motif",
+    "retrieved_at": "2026-12-10T22:57:58+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/147718987082?_skw=patterned+carpet+with+square+grid+motif&hash=item2264bcdd4a:g:hQIAAeSwpSVrF3EB",
+      "https://www.ebay.com/itm/820290573483?_skw=patterned+carpet+with+square+grid+motif&hash=itembefd20d4ab:g:qjoAAeSwJshq4u73&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7moprBTrPk3P7V4ZePLClriZIaCkKSGrHfWcv7leSJ%2Ffx1Z5htpe5X2N7a60pt6EA%2F5h1o%2FSFuDST1QFcbvYFzV%2Fb7wfW5jlS7lRJ3mIpy3Sj4%2BKglgCfEiR2%2FzwexOf%2BMg5sbhbxaBVEuVUXV%2B0QH9jZjlzV035t003vPUhr7N4PBVMSpb2usZoUcKjatDF5%2F7eUmlsL9J1buVozeTZLPEaGywPCgGFX5kJ6hR6fC4rdvTppYUf4CfsZKVenBlACZCrGyX8WXKcWarr%2F38IFWTElLzbsiKZwpocVUquO9WIMJHvAE2d0jw1%2BulyJBPjLn20JyXJusYxiDcZyVYf3UP",
+      "https://www.ebay.com/itm/820391503007?_skw=patterned+carpet+with+square+grid+motif&hash=itembf0324e49f:g:m-oAAeSw335q2iek&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7l9t3VdOvMDMgNMFZDcWwBpF%2FKF18taFOxGX%2BtWLGXOgLTh4AUQt9%2FUOPURvNnyF1pdMp4MQuZ5T12DLzg9lakWaGm8fK1iZ6W8s5yRn3BpRXpD8HOCmw%2Fu11wJbxuSu%2FmasXsuZqWmFiCzrPIeAK4MnnGWy9twOnxjUNqGi94IfuNSbM37nY7DKhffji0xVV63TAP%2BOodYZ309tk5Intsu0bqYRAf93flrUm3TzKfL8ibwDbw%2FyCMOUmKMZ29IladfcAoz9KKMhEKH5%2BDBYUF49k0PDPCvjCILn9vuSQ0zIHgfdh2UsgrYm--aOYpZFAgpA9dQP3LsAoyRiQ7YRavJ",
+      "https://www.ebay.com/itm/147718988948?_skw=patterned+carpet+with+square+grid+motif&hash=item2264bce494:g:8CYAAeSwK5JrF3F~",
+      "https://www.ebay.com/itm/860190587590?_skw=patterned+carpet+with+square+grid+motif&hash=itemc8475abac6:g:uqEAAeSwxj1rDY-Z"
+    ],
+    "converted": false
+  },
+  "I0298": {
+    "median": 11.89,
+    "p25": 11.84,
+    "p75": 11.94,
+    "n": 2,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=blue+poster%2Fsign+on+wall&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=blue+poster%2Fsign+on+wall",
+    "retrieved_at": "2026-12-10T23:23:35+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/137963221297?_skw=blue+poster%2Fsign+on+wall&hash=item201f3fb131:g:QdUAAeSwusFrB334&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mcfKX4qSn7HNtJk66ckZYjHKkRxmYvLyOdtT%2F7V1M7bGaqjfLKJUNR2xxhEyy1DqXiZcgLkprq4HR2%2FZ3Akx1BpiM4Xmv%2BiTA%2Bv6Oy8uqBz8aEph6jH6O4kQfGd0kcrOU0aNbjP4zJ43K9TBETQ33tI4XmeAwcKwXwKnfMnliEIJ4wRC2%2BzRhu6VKyg0NRT6EyS%2BPOlQjsaHJwOjyDeeyXkovHjh%2B81cNYIiuV%2FTtezOVxZMRMDGCqp1BsW2rruy9c7R7f6iB0zUib01Tgn46nlY9CIHg7Gt12UQ8Vl6Zo%2BrHfPY3kk2GFDj2HUF%2BGqkQ%3D",
+      "https://www.ebay.com/itm/366728087574?_skw=blue+poster%2Fsign+on+wall&hash=item5562b28816:g:8D4AAeSwG1lqzEsO&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nCZBcJ7cInAtPzAwmUw9w%2FGPfZJbVQp%2B7dbX5KqWcf%2FPy3ZOqzriQZ7zAUJgTxNR1WUcB27KzOHkvsw0nk4NN8QHo0C3koZjiK%2BH1yeT1A1Nm5wXlu%2B8U1PNJB1seUhPGXTna3NrEnEEDZJypNE7FiW3Lj1xeAQ99LLmRXc9ngsFqZAuV%2B7rZoWItrSA%2FAC2UqnQSQJwxfq%2FDKoQfUCBSGTKHXAxUZlKS2y%2FYkO6plqUEZJxHpK1Ld8AYSxdfM8iKBiFm2B%2FtUuXpVV%2BKpEYjEo%2BBM%2FLi1eatgyq06%2BKpnJ%2BgUbsmoPGx41m%2Bno2i0wiY%3D"
+    ],
+    "converted": false
+  },
+  "I0332": {
+    "median": 49.99,
+    "p25": 44.575,
+    "p75": 69.89,
+    "n": 47,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=metal+wire+book+display+rack&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=metal+wire+book+display+rack",
+    "retrieved_at": "2026-12-10T23:23:36+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/287783914675?_skw=metal+wire+book+display+rack&var=589626549325&hash=item4301420cb3:g:kAcAAOSwQa1lJ70u",
+      "https://www.ebay.com/itm/940150076154?_skw=metal+wire+book+display+rack&hash=itemdae54fb2fa:g:xmwAAOSwzwZlCljc&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kazGZ1tuSG8oFtcDIzlqJrlUC3BU1iPSeJIYV%2Bv%2B4l7Xvi7DM2xOTfGDtZ0gWFX6ejZx2SaFKgU0YYGZTP--g2ii%2B1zKFZMSKYW72NWLXAithiNQAIpA2U2tvMwwGINYSjfPSdGEzsI5ok1%2Fy5%2FwChkpqwIu7kyml5GOlb0BEQLn1nY5dWWz5cyJjJEaBE%2B%2Fk33M9ckWAgr7DIuJHakRszROqlKEXeFue1YIpgusVGtsEzPccAaz8bK3dTIbA2%2B%2BF3j1BpEczpoyW%2BaKxBixw4mcWbtY%2FYaQcoKfA7Sjv3g%2BJlN3jnx3Cm20uGLg7x7bw%3D",
+      "https://www.ebay.com/itm/276056203815?_skw=metal+wire+book+display+rack&hash=item40463b6227:g:VPUAAOSwql5lClfz&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lhQV79%2F8PLPxIE9nXiWYqwEe7LcjZvI8krdukVtTD%2B4nsU8kkkztRSAx02Lmtt7IwSm%2B0GjRNMlV1RHXBvKHqRJ92iDBDpWUTdWIS9yun3LyFM5Nl9DuLRVXFcLaGYTpc8R7c8saO5XErzqQZhLzW71WQ2ld06MLjtE9VCfDHxwRy5Ej8f0VE1oPeSq%2F6im6B4ZZAosSI5MCAw2f4aRTjxl93ZNcVAO2CxSvarbqpemXoK5Y20qlzNtk1r57DPXSeRN8r%2BjdFfHwTvYhzvxk4OH40njGk%2FbvyHNlqGq1Og6kJEEf3bSWExdLd%2BmqavOmI%3D",
+      "https://www.ebay.com/itm/366653933600?_skw=metal+wire+book+display+rack&hash=item555e470820:g:ay4AAeSwTatqnoPM",
+      "https://www.ebay.com/itm/286853975378?_skw=metal+wire+book+display+rack&hash=item42c9d44d52:g:XSMAAeSwhx1o3tSN"
+    ],
+    "converted": false
+  },
+  "I0370": {
+    "median": 64.95,
+    "p25": 64.95,
+    "p75": 64.95,
+    "n": 1,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=NEW+TEEN+BOOKS&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=NEW+TEEN+BOOKS",
+    "retrieved_at": "2026-12-10T19:29:58+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/127706961944?_skw=NEW+TEEN+BOOKS&hash=item1dbbed9818:g:UCsAAeSwcalpwry0"
+    ],
+    "converted": false
+  },
+  "I0371": {
+    "median": 15.025,
+    "p25": 10.405000000000001,
+    "p75": 26.060000000000002,
+    "n": 42,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=metal+wire+easel+%2F+book+display+stand&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=metal+wire+easel+%2F+book+display+stand",
+    "retrieved_at": "2026-12-10T23:23:37+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/318844817648?_skw=metal+wire+easel+%2F+book+display+stand&hash=item4a3ca1d0f0:g:i-sAAeSw5y9qoFy0&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nLLqB4IGOz17CfDnmp8hurEtDjE4NR1UlQOJdqM3SpborCUHtFyoeqRCXaEclnAo9fpE6lqZGk60hR45yVHnCfsZ7SpmaBWg1THMMShJCof5QdPgvKwpNTsMH12nzIKOnPsITgjtShCZ96oFtf3JiF3zazPsopHvxFoNakGlCMV4hR35oiWajtH98LaHd7HVxYp%2B2Orr7ouoPzNcOpvBOIzEBdgwTdm5kArfxe4AQW7z5ktDPhDzhpGvJQ55p9NTQEpdzdPkK%2FFfkZ6oUClbvEO5MDNIm9%2FtZATDpmmQOCansoZadjweI31tlabx43mkU%3D",
+      "https://www.ebay.com/itm/287755077175?_skw=metal+wire+easel+%2F+book+display+stand&hash=item42ff8a0637:g:AooAAeSwa2lrBV1h&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n2VeUWMxrAPtpqpWgwOPLgvPs4OgwJ8A3x%2B0JhQXX5EkjqUddg0o2USsbSCxm30tHuGvfZ%2F0oVWHCiWcJ8ZnAw85DyPBchVHgfCVaDW6BPGpWuFueYsjntVeyo7vef2VcB5WjeYIzTXMYJUlnVPYSpT4jsSWycftrdGMXVskl59GZ1WI3y8Ys3j82rgs%2FvW4vERVm6UiR9OUdHkVmUIeQvnsMclVvls%2BHh%2F256%2BT3Dxf%2FTHFGDAKZMf%2BD0w0Z6HTepH66bdINAHIDhBJyRtMXWXpb9pjtvXNwHGkSQjAfFj1grM3kCLEc0f7A3MSTtg3k%3D",
+      "https://www.ebay.com/itm/397989800948?_skw=metal+wire+easel+%2F+book+display+stand&hash=item5caa0a6bf4:g:iBUAAeSwYOtqFOom",
+      "https://www.ebay.com/itm/204666478146?_skw=metal+wire+easel+%2F+book+display+stand&hash=item2fa7129e42:g:jsQAAOSwGG5l2Yc2",
+      "https://www.ebay.com/itm/920066270537?_skw=metal+wire+easel+%2F+book+display+stand&hash=itemd638392549:g:tu0AAeSwhEpq2uHl"
+    ],
+    "converted": false
+  },
+  "I0372": {
+    "median": 27.89,
+    "p25": 16.47,
+    "p75": 54.285,
+    "n": 35,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=patterned+carpet+floor&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=patterned+carpet+floor",
+    "retrieved_at": "2026-12-10T20:09:25+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/801023718203?_skw=patterned+carpet+floor&hash=itemba80bbf33b:g:dKgAAeSwjNRrGYnl",
+      "https://www.ebay.com/itm/116866666263?_skw=patterned+carpet+floor&hash=item1b35cbcf17:g:3VYAAeSwnRtpDdp0",
+      "https://www.ebay.com/itm/291856208585?_skw=patterned+carpet+floor&hash=item43f3fc52c9:g:1CcAAOSwJdtlCAIv",
+      "https://www.ebay.com/itm/178562884636?_skw=patterned+carpet+floor&hash=item29932d641c:g:BCUAAeSwclBqxaHf",
+      "https://www.ebay.com/itm/376712340804?_skw=patterned+carpet+floor&hash=item57b5ce2544:g:n4cAAeSw-HhpHY-c"
+    ],
+    "converted": false
+  },
+  "I0374": {
+    "median": 17.96,
+    "p25": 16.94,
+    "p75": 18.98,
+    "n": 2,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=TEEN+BOOKS&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=TEEN+BOOKS",
+    "retrieved_at": "2026-12-10T20:09:19+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/128189930342?_skw=TEEN+BOOKS&hash=item1dd8b71b66:g:vRQAAeSwDnRrFneJ",
+      "https://www.ebay.com/itm/880164400699?_skw=TEEN+BOOKS&hash=itemccede2ee3b:g:GJYAAeSwYLdrDRbM"
+    ],
+    "converted": false
+  },
+  "I0375": {
+    "median": 17.96,
+    "p25": 16.94,
+    "p75": 18.98,
+    "n": 2,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=TEEN+BOOKS&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=TEEN+BOOKS",
+    "retrieved_at": "2026-12-10T20:09:19+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/128189930342?_skw=TEEN+BOOKS&hash=item1dd8b71b66:g:vRQAAeSwDnRrFneJ",
+      "https://www.ebay.com/itm/880164400699?_skw=TEEN+BOOKS&hash=itemccede2ee3b:g:GJYAAeSwYLdrDRbM"
+    ],
+    "converted": false
+  },
+  "I0474": {
+    "median": 103.83,
+    "p25": 88.225,
+    "p75": 126.015,
+    "n": 4,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=tall+wooden+bookshelf+unit+with+multiple+shelves&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=tall+wooden+bookshelf+unit+with+multiple+shelves",
+    "retrieved_at": "2026-12-10T23:23:37+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/366674215859?_skw=tall+wooden+bookshelf+unit+with+multiple+shelves&hash=item555f7c83b3:g:rJUAAeSwdo1qq0qh",
+      "https://www.ebay.com/itm/800564676550?_skw=tall+wooden+bookshelf+unit+with+multiple+shelves&hash=itemba655f87c6:g:mbgAAeSwhq5qjoW9&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7nhUsoL9eAVFclRvMaW%2F5jMLojY%2Fg%2FARPyiqnIxN%2F8JKeR1fZS4HBXqVh1kiuq3W%2Fvl4Nr5GcJC6MibpasniLcjRxeIkVp1iOnWzoDTcPa7EAbsfhYZwhmcusKldkRG4kvgYUsZJcK8tN1JqDr0knb679QypGXC8bs%2B4DFmXQ4UpWX9XbZiMXFg3FxIfJzSAypqIKCGCfFxrkFg%2BJ5K0KhpyTiHTD92jMq7AO%2BTj3R%2FXC3H2Sn2%2F1uCw5XOOROk0slZjbnjBlkr3vHqqApbkTsN42buxhiZi4O6XeIJDlAh0LdzEtD%2F0qJWL6b8BX%2FVtMM7yzw3VmcgUde8XnIF7YYf",
+      "https://www.ebay.com/itm/377716858811?_skw=tall+wooden+bookshelf+unit+with+multiple+shelves&hash=item57f1addfbb:g:tfYAAeSwfBhrGOSx&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7l1fSTe0J9mvQd0mjLZbFN8r2pUKIycpuVnbPjb9YupmeuSI3Oy4Z9iF0gsp%2BJxjm%2FQi0dOZt71ldVgJJ0l%2FQxenRwjlzpQ0KTh1Qw%2FlVyF3VEizLjVVpPaiisBgJJmmx%2FSVS4v5y%2FGZkKKpzWjl%2BX0MdjEwwdz3yomA4yfgTpdnTnS%2B8r%2BQTmJzzoD6HoZ3b8jVkUDA%2FfFCTUHXRCJsJV3%2Fbaumtloqtc%2F5F8wMmNUkrgnFGyJEvDgMyAhjdWC9mnhxebuf205sF8RdrpVGA3n1bNzxUpYrEvx3Wj%2B9zPmA29PxnigU4OJv20vqEzqRxJ0F7%2FIobEzA9EWmuFArBzU",
+      "https://www.ebay.com/itm/147698738080?_skw=tall+wooden+bookshelf+unit+with+multiple+shelves&hash=item226387e3a0:g:ACkAAeSwD~1qkAbf&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7m1kYXfbx%2B8vUIJtLtLJbbD675olwoA4HDHSvLigaBSoiy%2BFvfX4zlM1c2md2xIXtxUf9KI1SidWDa60WdAY0PuPOeFwFbP0mPRFPWpb2X%2F%2BbZyZTZamGuIHyw8pXsEJxan7K8ZR16HCVqE6emfml3fYsd0D4hSVJmb4KPjYbW5OuBz63r%2FIaWcUMM8MCd1ydTle92gZdne%2FJ3K5c47sAiUW6EXDdE81JTJ9a%2FkNRiBuqK8Tsl7XPwGlgcOiZCc8rlLjLCY89zrr8WWScORIXtPdZGKVNxsWw6X1fgJ9WEsoPvP26VckkLa0HmLHNz%2Bk8RzR3fuuPgc1U760QzPmqRX"
+    ],
+    "converted": false
+  },
+  "I0513": {
+    "median": 19.615000000000002,
+    "p25": 18.9375,
+    "p75": 20.2925,
+    "n": 2,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=NEVER+MISSING+NEVER+FOUND&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=NEVER+MISSING+NEVER+FOUND",
+    "retrieved_at": "2026-12-10T23:23:38+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/900132008480?_skw=NEVER+MISSING+NEVER+FOUND&hash=itemd1940c7220:g:NL0AAeSw5FNrD88h",
+      "https://www.ebay.com/itm/366617919685?_skw=NEVER+MISSING+NEVER+FOUND&hash=item555c2180c5:g:jCsAAOSwfZJmZZkk"
+    ],
+    "converted": false
+  },
+  "I0628": {
+    "median": 27.66,
+    "p25": 19.57,
+    "p75": 35.49,
+    "n": 19,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=metal+library+bookshelf+unit&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=metal+library+bookshelf+unit",
+    "retrieved_at": "2026-12-10T19:15:33+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/366850414720?_skw=metal+library+bookshelf+unit&hash=item5569fd1880:g:dIUAAeSw8-hrDf-7",
+      "https://www.ebay.com/itm/880165704942?_skw=metal+library+bookshelf+unit&hash=itemccedf6d4ee:g:ux8AAeSwB7tpleMM&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mSMXxvK3M8qz%2BXQazpg2oUROra8NpcxUvgQpXZzqnrChmp2JrFGpjA%2FTv2%2BivHh2u2Tw0zd7iPlOfumkCiAgayVgvGW6r--%2BXZfPJTI9s51oe%2FW5v17B8vRWHy5DUKYB4vXADbPqVn0u%2FVYC1LSDY4q4YC3nHRtFUXXCPnT9rBXAytlhwaoWbZauSs%2F1%2BQq264K8LZXnQDbkyiNJWMmTUCo2yqg%2B%2B9QMPsZoa9Ogg66i%2FV%2FcptlpajClCHNMQ%2FfpAOzvElTF%2FI2NnzWUuccsWD5UqYIzcji129SjG0p2UiCx05TmUbNU46THP74qhS8vw%3D",
+      "https://www.ebay.com/itm/307206513307?_skw=metal+library+bookshelf+unit&hash=item4786ef629b:g:QlIAAeSw8pNqvN3B&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mPKl1%2BnvzK6tEyrjvOLU%2FM3%2FpM4RP2W3grtHUwdnADjMwNVes8Z9f5bIzLxejDptPIYjoMUe3D%2FtQgM6eCL1Ipmcf9aatD0cw%2Bm03O5yZPOO6dKENowy2jflnNkjmd9xbQ5XWvWG2%2Bcl8M%2FO0uDp%2FefwOR8yPcDlT6WDMKJoqpPAq3lp%2FioIBloDV0%2FRzS69Lc2a2LbAhRmYSPvqYoG8L6hGuVR0HW%2FIio9FvG4JNUZS%2FVGOytlhzkHEmJFhlWLByioZutwoQj%2FTda39bQ3%2FKd%2Bugjjj5kdkIOzMebsTCyKeepS40lJlKVnlBqzNGjn1Y%3D",
+      "https://www.ebay.com/itm/377677887164?_skw=metal+library+bookshelf+unit&hash=item57ef5b36bc:g:9RcAAeSwGuhrB9Ff",
+      "https://www.ebay.com/itm/287704263386?_skw=metal+library+bookshelf+unit&hash=item42fc82aada:g:958AAeSwGtJq6x0M"
+    ],
+    "converted": false
+  },
+  "I0629": {
+    "median": 290.0,
+    "p25": 207.35,
+    "p75": 323.35,
+    "n": 37,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=patterned+multi-color+geometric+carpet&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=patterned+multi-color+geometric+carpet",
+    "retrieved_at": "2026-12-10T23:23:38+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/137785806134?_skw=patterned+multi-color+geometric+carpet&hash=item2014ac8d36:g:dt0AAeSwrYtquTll&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nZo6VdPpWeer5OyVdmdBNQSru22x7DXD2oId9DitGSop8vUhJeHrb5Hx8WShOGtvlpK%2FnXvPN5RdHivoxgPfMNrdLMLHatCyrppj0wzwCQsGO%2B%2FnSDa9VLrUkGos9n346x9ouTBFywpb4%2B0EsBvbdvAtG9KM0y4eQqlbqdKYfsCgRiolsZd95vLDUUzr3X3sHq%2BNTKI%2BO%2F0bwF%2FCWUXHAPnOhy%2Fcxh%2BWUKlT%2Bbh4IpUS%2FJ3I7wbjbHGoPgqWngL4kxqQF7Z8ikZegu%2FgR6gf1GOrXX87qXOBCR00uMrLMffKMjTZWfE6ACY3diSpBb%2B3U%3D",
+      "https://www.ebay.com/itm/137785836320?_skw=patterned+multi-color+geometric+carpet&hash=item2014ad0320:g:WjwAAeSwmxxquTtc&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7k2XT1BFRNQydk6ROu4WpBjE3Qk9Ezd2Wqe3xQPIb0ZWZI7x6SAvaQHfyJAZYBkyAcbQpahQUFYJEFbFPdNS8VtDGjj%2FhvtMKSVA%2FlZcYKFdOjKLltfNdc3QEPRSzPNhDmKpWTyxMFSLXK576zfwH%2FFwpaKqxkc08WC2fjF24GnVCeHl4LePvML2EeN44R8kZRgvhGd8L7Bz7JnHM1MD1x9nndzkgKzrsWts%2BhQBYi9ZYZ1HxdTF1bC4gjl0%2BFgUSeDYqY9jkm6OtQRE%2FhQTnUikKM4bCxQH4riblXdpi9qxhNchIDRJCIFRZLOIIdMtIY%3D",
+      "https://www.ebay.com/itm/287521649221?_skw=patterned+multi-color+geometric+carpet&hash=item42f1a03245:g:FLIAAeSwUZFqfSJG&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7mxfUlycBiMT%2B4vcoytD3Eww6XhdanRk6pGbnz6m9nUxXrH1xyRfLjze5I57x6TMXrLsYR9sbE%2BMuPOtcsEDmxgZS79tKAwW%2FUkd%2FHCJsBmTUpn5yLE2Cw3nqMRCQrgUXFpHo2zLG2ESNgvu8CqYipTrrIdU9pkmDVszd41I87otnRVb1afZ3yHu4S%2F9Rx7agY5QQF%2BT9JElBRMFEJGx4AljEAYmi4hFpfm1PpmqQE8vHNJ6jlREEpafd3XqGzc7t0AyoocolfhdB2n5XyUNqmgJdZxuXpZ02r4PBkCc04usljiYppJwO4uP96Er%2Bh9899SFIfhgXPQHZy%2Bd8hOyJJN",
+      "https://www.ebay.com/itm/800144235123?_skw=patterned+multi-color+geometric+carpet&hash=itemba4c501a73:g:HMwAAeSwsD9qJtnJ",
+      "https://www.ebay.com/itm/920214240312?_skw=patterned+multi-color+geometric+carpet&hash=itemd6410afc38:g:cScAAeSwpxBrEYou"
+    ],
+    "converted": false
+  },
+  "I0643": {
+    "median": 12.6,
+    "p25": 9.995000000000001,
+    "p75": 14.91,
+    "n": 19,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=ADULT+GRAPHIC+NOVELS&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=ADULT+GRAPHIC+NOVELS",
+    "retrieved_at": "2026-12-10T20:14:33+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/366814044297?_skw=ADULT+GRAPHIC+NOVELS&hash=item5567d22089:g:-CsAAeSwbxRq8m3q&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nXN8kYNOfWiQXpdb4oj6ZpMy6Vqq9vRc9%2F0GzN1txCxKqby1kPyMJUZBYX1Ykw2w7Gtj2wt%2BKZHhTOVjnj1%2FJVetK3ugN9rDDzlcjwQ10gKD63qxkpfE4lIYSGSFohc%2FZ%2F3tXlx1%2BSqFE%2FLkE5b6x8NuBRNf7LpZyzNc7D95HUb6dcoqfoK%2F4eKmchAOGV1HEE2aP6TCTzVGo9oXNPxYD%2FydSwsUvcnqmxcujrHY4eiv5XBG5P3wFvhVuSJkXbvfP30l%2F3%2BJ99ht%2F5qmYraIdPppjR59cQH43tZYNvXU2INQ%3D%3D",
+      "https://www.ebay.com/itm/407407677108?_skw=ADULT+GRAPHIC+NOVELS&hash=item5edb63ceb4:g:IDwAAeSwAIFrEUr4",
+      "https://www.ebay.com/itm/317725387149?_skw=ADULT+GRAPHIC+NOVELS&hash=item49f9e8a98d:g:caMAAeSwMCVpWDY4",
+      "https://www.ebay.com/itm/128189287187?_skw=ADULT+GRAPHIC+NOVELS&hash=item1dd8ad4b13:g:cpQAAeSww8xq9Mca",
+      "https://www.ebay.com/itm/920097078728?_skw=ADULT+GRAPHIC+NOVELS&hash=itemd63a0f3dc8:g:kB0AAeSw~oZq6Jxp"
+    ],
+    "converted": false
+  },
+  "I0646": {
+    "median": 22.95,
+    "p25": 14.95,
+    "p75": 43.59,
+    "n": 37,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=Patterned+carpet+floor&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=Patterned+carpet+floor",
+    "retrieved_at": "2026-12-10T20:09:45+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/801023718203?_skw=Patterned+carpet+floor&hash=itemba80bbf33b:g:dKgAAeSwjNRrGYnl",
+      "https://www.ebay.com/itm/133254312367?_skw=Patterned+carpet+floor&hash=item1f069371af:g:wfMAAeSwIgFrDg3C&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l9%2Bh5fX2sZ7aXTKjXYMPqHgGYyXf3hCMa1kN00KIDjJZETY7VNQ0PFP9aDOwfgMoGnt8fJOhRmZIIRxqQWG5CkTUVKpjLbIURLx4O6nLLhnn89A1LIJSTonvHzxMKwlpLn13H1GoeqZd2afmQBytS3UKvkJaATneD557BLiWabHLBYrTZ2bIUsH%2FZJHtyk5OjUouALyuJL%2BdM%2FUiWxxh2N7jg2EjLjW35uqkJbLOJvxhKg%2BYn5aNVoCvnO8n8URkJt%2FHtzFg5SWNQvINBx8RTEnXgeznfajBzuLugqvwQh2A%3D%3D",
+      "https://www.ebay.com/itm/291856208585?_skw=Patterned+carpet+floor&hash=item43f3fc52c9:g:1CcAAOSwJdtlCAIv",
+      "https://www.ebay.com/itm/376712340804?_skw=Patterned+carpet+floor&hash=item57b5ce2544:g:n4cAAeSw-HhpHY-c",
+      "https://www.ebay.com/itm/168443996120?_skw=Patterned+carpet+floor&hash=item27380b67d8:g:tTUAAeSwhkpp2fC1"
+    ],
+    "converted": false
+  },
+  "I0957": {
+    "median": 8.99,
+    "p25": 5.99,
+    "p75": 11.9,
+    "n": 9,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=TEEN+GRAPHIC+NOVELS&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=TEEN+GRAPHIC+NOVELS",
+    "retrieved_at": "2026-12-10T20:14:32+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/406577611229?_skw=TEEN+GRAPHIC+NOVELS&hash=item5ea9ea01dd:g:uQoAAeSwRHJrGroK",
+      "https://www.ebay.com/itm/198758309126?_skw=TEEN+GRAPHIC+NOVELS&hash=item2e46eb1d06:g:A6gAAeSwqqFq5RYO",
+      "https://www.ebay.com/itm/398211262119?_skw=TEEN+GRAPHIC+NOVELS&hash=item5cb73da6a7:g:EioAAeSwFuJqY3h6",
+      "https://www.ebay.com/itm/257759267373?_skw=TEEN+GRAPHIC+NOVELS&hash=item3c03a64a2d:g:zzUAAeSwN5Rqstfz&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kmtbmkc%2F3a%2FB3M8vNAvlg2jw0XPQweyrwrTsF2I9nQDgc6jonzTDz%2BKhLhmrQ4FSzsFhWGISOfHamw4s3bqBMQApZGvg3YY9bGNKRi9SiQiHfA9XHfcYu19xcx3G0aWRAzmTNv6x%2F03ymzb2QzyeRbUs5%2FlepiNrqe0RDyhEm43V4GDshjr397l6fwdJBzXgEnne82AQyHPWEwEY1qVUaIhILv7V6FwP%2BB0OLI1AQ2AJKYd7OthuIn5fOoW2lpPGl%2BfGf1DMzPtzDY7ypd%2BS0RQJZIVP4bn5qXG1svx4T1zw%3D%3D",
+      "https://www.ebay.com/itm/407407677108?_skw=TEEN+GRAPHIC+NOVELS&hash=item5edb63ceb4:g:IDwAAeSwAIFrEUr4"
+    ],
+    "converted": false
+  },
+  "I0958": {
+    "median": 8.99,
+    "p25": 5.99,
+    "p75": 11.9,
+    "n": 9,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=TEEN+GRAPHIC+NOVELS&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=TEEN+GRAPHIC+NOVELS",
+    "retrieved_at": "2026-12-10T20:14:32+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/406577611229?_skw=TEEN+GRAPHIC+NOVELS&hash=item5ea9ea01dd:g:uQoAAeSwRHJrGroK",
+      "https://www.ebay.com/itm/198758309126?_skw=TEEN+GRAPHIC+NOVELS&hash=item2e46eb1d06:g:A6gAAeSwqqFq5RYO",
+      "https://www.ebay.com/itm/398211262119?_skw=TEEN+GRAPHIC+NOVELS&hash=item5cb73da6a7:g:EioAAeSwFuJqY3h6",
+      "https://www.ebay.com/itm/257759267373?_skw=TEEN+GRAPHIC+NOVELS&hash=item3c03a64a2d:g:zzUAAeSwN5Rqstfz&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kmtbmkc%2F3a%2FB3M8vNAvlg2jw0XPQweyrwrTsF2I9nQDgc6jonzTDz%2BKhLhmrQ4FSzsFhWGISOfHamw4s3bqBMQApZGvg3YY9bGNKRi9SiQiHfA9XHfcYu19xcx3G0aWRAzmTNv6x%2F03ymzb2QzyeRbUs5%2FlepiNrqe0RDyhEm43V4GDshjr397l6fwdJBzXgEnne82AQyHPWEwEY1qVUaIhILv7V6FwP%2BB0OLI1AQ2AJKYd7OthuIn5fOoW2lpPGl%2BfGf1DMzPtzDY7ypd%2BS0RQJZIVP4bn5qXG1svx4T1zw%3D%3D",
+      "https://www.ebay.com/itm/407407677108?_skw=TEEN+GRAPHIC+NOVELS&hash=item5edb63ceb4:g:IDwAAeSwAIFrEUr4"
+    ],
+    "converted": false
+  },
+  "I1045": {
+    "median": 24.325,
+    "p25": 17.295,
+    "p75": 36.0775,
+    "n": 34,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=grey+metal+bookend&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=grey+metal+bookend",
+    "retrieved_at": "2026-12-10T23:23:39+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/363865759232?_skw=grey+metal+bookend&hash=item54b816de00:g:a-wAAOSwsClioCX~",
+      "https://www.ebay.com/itm/407378457418?_skw=grey+metal+bookend&hash=item5ed9a5f34a:g:CvsAAeSwhlFrARHZ&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lBVx0mfFTTF20UC5Hqr1hFlCD0knINbHrbgWKboLQywV0R4HQRiYBzWBqDYhJnrDiY%2FxnC8gjfsLeOOnuaSoJZuFKLO6Wnmx1DxwAQr9NtjKDJxPk7WXRvfdJEfn2%2BCSEG8eXHDylcyYEy9YEBISP360MoljOLJyPKpSXqW9A3KfZKkeTvQoAaRQB2is6lYUyV%2FfQNqnccMRYRpCYtMfU3Z83zgv0FCBchoPNlLPyjsRfS1texfpm78ISi6h6dHoy8mJCV%2BXvjDfvZZdc0bFlx882re5ii%2Fez9Lp1omnwMrg%3D%3D",
+      "https://www.ebay.com/itm/168737599211?_skw=grey+metal+bookend&hash=item27498b6eeb:g:3zUAAeSwfVZqu1IQ",
+      "https://www.ebay.com/itm/137911467858?_skw=grey+metal+bookend&hash=item201c29ff52:g:VrQAAeSw-Kxq74oN",
+      "https://www.ebay.com/itm/920102756518?_skw=grey+metal+bookend&hash=itemd63a65e0a6:g:3e4AAeSwj9Nq6qli"
+    ],
+    "converted": false
+  },
+  "I1059": {
+    "median": 8.99,
+    "p25": 5.99,
+    "p75": 11.9,
+    "n": 9,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=TEEN+GRAPHIC+NOVELS&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=TEEN+GRAPHIC+NOVELS",
+    "retrieved_at": "2026-12-10T20:14:32+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/406577611229?_skw=TEEN+GRAPHIC+NOVELS&hash=item5ea9ea01dd:g:uQoAAeSwRHJrGroK",
+      "https://www.ebay.com/itm/198758309126?_skw=TEEN+GRAPHIC+NOVELS&hash=item2e46eb1d06:g:A6gAAeSwqqFq5RYO",
+      "https://www.ebay.com/itm/398211262119?_skw=TEEN+GRAPHIC+NOVELS&hash=item5cb73da6a7:g:EioAAeSwFuJqY3h6",
+      "https://www.ebay.com/itm/257759267373?_skw=TEEN+GRAPHIC+NOVELS&hash=item3c03a64a2d:g:zzUAAeSwN5Rqstfz&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kmtbmkc%2F3a%2FB3M8vNAvlg2jw0XPQweyrwrTsF2I9nQDgc6jonzTDz%2BKhLhmrQ4FSzsFhWGISOfHamw4s3bqBMQApZGvg3YY9bGNKRi9SiQiHfA9XHfcYu19xcx3G0aWRAzmTNv6x%2F03ymzb2QzyeRbUs5%2FlepiNrqe0RDyhEm43V4GDshjr397l6fwdJBzXgEnne82AQyHPWEwEY1qVUaIhILv7V6FwP%2BB0OLI1AQ2AJKYd7OthuIn5fOoW2lpPGl%2BfGf1DMzPtzDY7ypd%2BS0RQJZIVP4bn5qXG1svx4T1zw%3D%3D",
+      "https://www.ebay.com/itm/407407677108?_skw=TEEN+GRAPHIC+NOVELS&hash=item5edb63ceb4:g:IDwAAeSwAIFrEUr4"
+    ],
+    "converted": false
+  },
+  "I1070": {
+    "median": 36.99,
+    "p25": 24.49,
+    "p75": 54.24,
+    "n": 37,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=Multi-colored+patterned+carpet+floor&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=Multi-colored+patterned+carpet+floor",
+    "retrieved_at": "2026-12-10T23:23:40+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/198505453412?_skw=Multi-colored+patterned+carpet+floor&hash=item2e37d8d764:g:6qAAAeSwwbZqWt73",
+      "https://www.ebay.com/itm/366648043336?_skw=Multi-colored+patterned+carpet+floor&hash=item555ded2748:g:4pIAAeSwBD9qmlt9&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7khln8TiIid0cjwG2IQG2nzEYdv6HgTJsIXj2YRLGOkC1QTeB8EGtlUWi1EmcNVVccUEMw9uc3anfpP%2B%2FmQX4L%2BgsTypWMoi5Wc7V2i06ogI6AGKLUPPf4Zd9Re1QTjKH9NPHhQ14OjMhtuAg2U5%2FnyfFwwFXLjLjzv6iFlIWtUmczFDSHgL3s9FR1YY4q%2BOVC1dRgmQP9b7%2FLPJ7fObYLF9%2BCY4kPfQ4IN%2BhR8axYYc7bsG1MsvywgIe1kbBdtV5skkHmpVkIx1JpLtQJOGqGWGtrtDp9rl0Pn8PMCb10Kb29fx3wOe%2BcWFU5ns%2FyyiH8%3D",
+      "https://www.ebay.com/itm/227655756725?_skw=Multi-colored+patterned+carpet+floor&hash=item3501572bb5:g:3WwAAeSwrRRrGp8g&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lI9hy3ltT2BKg6y%2BAC9XvkcYIsD7kr%2FA1iw2TGkqp8KSvk%2F500E%2BbX1DmSYA2u9EcqyruSK9qUt%2BNukBDP4hW5Sl7Zet8PzAF5bu%2BDC77lc0h6VdaYTx5roKJsCABomgk2OzOeKgFS8IOGxHT2dEpON5%2Bq7e6YKN7k%2Bz%2F2FiD7DyARu57VLIWZZqRZnip76AKRMokyCJH6L9gk27keQXsWMuLHZEs%2Fl8TEhWY2KEJ%2BnSsV1r9qwF%2FT%2FwWBB8XzWuZIhzbsL9bIXXLL0GDqBj%2B9hSoesCDVDafTRFX3nrcdyB9p6J2XA3kLn7bfSLcA7es%3D",
+      "https://www.ebay.com/itm/307317831401?_skw=Multi-colored+patterned+carpet+floor&hash=item478d91f6e9:g:tQcAAeSwRudrEmj3",
+      "https://www.ebay.com/itm/398291550224?_skw=Multi-colored+patterned+carpet+floor&hash=item5cbc06c010:g:22YAAeSwDRtqgXbe"
+    ],
+    "converted": false
+  },
+  "I1205": {
+    "median": 161.98,
+    "p25": 89.99,
+    "p75": 204.39,
+    "n": 33,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=Metal+library+bookcase+shelving+unit&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=Metal+library+bookcase+shelving+unit",
+    "retrieved_at": "2026-12-10T23:23:41+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/198394369308?_skw=Metal+library+bookcase+shelving+unit&hash=item2e3139d51c:g:~b4AAeSwiC9qHVOy&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7k2Q9X0sKuwkeK12tPyoPMDo%2B4jdIP5hqZuoQmBMvXEhVDc%2BWyRWOCEThh47q9f%2BYd7OOlh43lMJ7WVwhsLzG4%2B7ciy6PvJQQ2Ho%2FoPf%2BtqS50eNXxjoxsB7vjKxentsMjbIm7Hgfglabo3uo5iYA41DYXTkSgOQtCWeB5KFbyMeyGz9p24Z1ZHqvozq7J%2FOgVTZiFO0FOqqrUgCv9QZ3dB3vetU1x8WqVO34WHNdURToFsqnJnD0jcUe7%2Fz4DPm5q5SEI%2F9A4vB2eXsbMHe%2Fjy7udwVU%2BJSgByCCtuEmd8ljfxaXyRdqk%2Fwy%2FrNxAY9YE%3D",
+      "https://www.ebay.com/itm/800895400624?_skw=Metal+library+bookcase+shelving+unit&var=657700494739&hash=itemba7915fab0:g:t0MAAeSwyyFq~Ttn&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lXhD05dvTlp3nPyvI94kgRbRyprHBu3wNZFUOVFiNsx00XH6jFhFoqjMow3NbSOPqBiC8oMxRs4xzacuRESyaer2h9w4KZ0ymi9jK8rFDa2jUc15SkCWs921labDCNcJGw4I0X6D8d3yy7i%2B5Bhn%2F0us8AMg7%2BpzDlG2%2FXYWGHyyaA5Ojv3rE2L8vxfym3rrmTIWu8dDP%2FsMezvlrhKK9PcJfDMlY1KPZsklTxuPVRe617LKjPxThoTEKCQD8I2S9scf7n9h4M70Dm043KaQFXM13QEYvwtzC2uCPq5372eCorpfnLsqW0DYU4c%2FXGv9g%3D",
+      "https://www.ebay.com/itm/198834227267?_skw=Metal+library+bookcase+shelving+unit&hash=item2e4b718843:g:MeUAAeSwSZZrDOQx",
+      "https://www.ebay.com/itm/800809503620?_skw=Metal+library+bookcase+shelving+unit&hash=itemba73f74b84:g:-OoAAeSwfXRpIRzh",
+      "https://www.ebay.com/itm/206301191452?_skw=Metal+library+bookcase+shelving+unit&hash=item3008825d1c:g:b7AAAeSwZqJqFgrh"
+    ],
+    "converted": false
+  },
+  "I1349": {
+    "median": 20.48,
+    "p25": 20.0,
+    "p75": 29.99,
+    "n": 5,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=Science+Fiction&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=Science+Fiction",
+    "retrieved_at": "2026-12-10T23:23:41+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/303121926138?_skw=Science+Fiction&hash=item46937987fa:g:nusAAOSwaE9guR-B",
+      "https://www.ebay.com/itm/128099377077?_skw=Science+Fiction&hash=item1dd3515fb5:g:f44AAeSwtjZqv~MJ",
+      "https://www.ebay.com/itm/820463327084?_skw=Science+Fiction&hash=itembf076cd76c:g:QhUAAeSw9idrGwOZ",
+      "https://www.ebay.com/itm/175512633703?_skw=Science+Fiction&hash=item28dd5e4167:g:w38AAOSwuO1jZ682",
+      "https://www.ebay.com/itm/136190659020?_skw=Science+Fiction&hash=item1fb59889cc:g:UxUAAeSwjQ5pHecb"
+    ],
+    "converted": false
+  },
+  "I1350": {
+    "median": 27.89,
+    "p25": 16.47,
+    "p75": 54.285,
+    "n": 35,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=patterned+carpet+floor&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=patterned+carpet+floor",
+    "retrieved_at": "2026-12-10T20:09:25+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/801023718203?_skw=patterned+carpet+floor&hash=itemba80bbf33b:g:dKgAAeSwjNRrGYnl",
+      "https://www.ebay.com/itm/116866666263?_skw=patterned+carpet+floor&hash=item1b35cbcf17:g:3VYAAeSwnRtpDdp0",
+      "https://www.ebay.com/itm/291856208585?_skw=patterned+carpet+floor&hash=item43f3fc52c9:g:1CcAAOSwJdtlCAIv",
+      "https://www.ebay.com/itm/178562884636?_skw=patterned+carpet+floor&hash=item29932d641c:g:BCUAAeSwclBqxaHf",
+      "https://www.ebay.com/itm/376712340804?_skw=patterned+carpet+floor&hash=item57b5ce2544:g:n4cAAeSw-HhpHY-c"
+    ],
+    "converted": false
+  },
+  "I1378": {
+    "median": 32.99,
+    "p25": 24.99,
+    "p75": 58.615,
+    "n": 47,
+    "currency": "USD",
+    "source": "eBay EBAY_US new listings (keyword match)",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=patterned+geometric+floor+rug&LH_ItemCondition=1000&LH_BIN=1",
+    "api_url": "https://api.ebay.com/buy/browse/v1/item_summary/search?limit=50&filter=conditions%3A%7BNEW%7D%2CbuyingOptions%3A%7BFIXED_PRICE%7D&q=patterned+geometric+floor+rug",
+    "retrieved_at": "2026-12-10T23:23:42+00:00",
+    "evidence": [
+      "https://www.ebay.com/itm/880154989402?_skw=patterned+geometric+floor+rug&hash=itemcced53535a:g:7AUAAeSwGQNrCHZZ",
+      "https://www.ebay.com/itm/236042744987?_skw=patterned+geometric+floor+rug&hash=item36f53e749b:g:2fcAAOSwzLBn9A6A&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kg3X%2BAGIwcwV4TCwiwYFY46Xl7Au49W7HjW%2FhV%2BpAR1ET15jt1R8iw3fVZLTpi030EzZt0h0cmswXMZ6xtTKHiPIfhmKcl96cVFqgeUT0Z4T7w9uA0yWXx4iepXYV1BWaXa6%2B8%2FkmtKz0Ir9zTEyXuCf5UdvVB4Sh9neif73q%2FvAEhGfueyKy%2FbxIZwGbhev4MH7GzBn5j5j7hmPdv5HVJ5wOAoTPGl1ZALPb2izNVgl0hq6kNvZnprH5kq%2BMMCgm65DtYX4TRVGPTLhmi3W3cYX3ekvNa%2BNTNLgY%2Fp0jPIudmOPtwWQUIJ0LdXflnULM%3D",
+      "https://www.ebay.com/itm/234622971935?_skw=patterned+geometric+floor+rug&hash=item36a09e701f:g:LaUAAeSwBpdqL-aT&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lt72rUMIHo0QlQDg%2BSeBenKtexlinZLSCpeDKWBHxA6dO8iV5BZyvJUSzRxV39ogC53KnKrPrWFUBkva6rcQIug93T9ZgRWNtJtW53yrOe8MJgjdW4PX0fN4xOr5AgjE4SMf79tqB5PmwRdWirr%2FZzeKZVBScc13AioC6teRl%2BH4kJ5qj5ZmpJ9d2ur6U%2BP1XBzz3Gix%2BSHcgU3zdBUnfthGpYJUTtSHG0hzWFNDiccVuswO6tgRSj4wOAUcf1tMMmuQtnKoXyaJuYv2W7R1xGsC7jLJaIJYPaZ7AJpNNb0IIvf9PcJenyBN%2BB0F0FGNY%3D",
+      "https://www.ebay.com/itm/335972633612?_skw=patterned+geometric+floor+rug&hash=item4e39878c0c:g:4FYAAOSwAudoLhm-&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mFvlM0gQBe1Suf1gJZxLbAUc6Av0cdZV5kqqnmJ3LdWtg3tGp93eqMUjUO8%2BNl6pVoo45XaPQcYXZo3otCcD6J8mn5OThY3Nr9%2FDAwSmKItiq8oNbMhIkvuWR5PXBi6BiwGsHOLNrZkRD24Dz4SQLYaATt%2FnnvZR0q67PWL4bN0h3RaskNGAuuuWr0uV1M1nMDt097WMEzXmV4jfbK0zcJZQY87dQktrxEtLw8%2F4VCM%2BGEi0YTw%2FTkHEWTHPX1WoCzltnce7GZaSwlRjHObqZrwPmqZV%2FSZOvI1cUw%2F7S38F5s33C0fsZiibTA0X%2FDNsA%3D",
+      "https://www.ebay.com/itm/128132457915?_skw=patterned+geometric+floor+rug&hash=item1dd54a25bb:g:uTIAAeSwdzZqzdkF"
+    ],
+    "converted": false
+  }
+}

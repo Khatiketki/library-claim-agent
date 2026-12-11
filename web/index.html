@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Library sweep</title>
+<style>
+ :root{--bg:#0f1115;--fg:#eef0f3;--muted:#9aa3ad;--ok:#3ecf8e;--warn:#f5a524;--bad:#f0525a;--card:#1a1d24}
+ *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.4 system-ui,sans-serif}
+ #wrap{display:flex;flex-direction:column;height:100dvh}
+ #camwrap{position:relative;flex:0 0 45%;background:#000}
+ video{width:100%;height:100%;object-fit:cover}
+ #q{position:absolute;left:8px;top:8px;padding:3px 8px;border-radius:10px;background:#0008;font-size:12px}
+ #q.bad{background:var(--bad)} #q.ok{background:#0a0c}
+ #controls{display:flex;gap:8px;padding:8px}
+ button{flex:1;padding:12px;border:0;border-radius:10px;font-size:15px;font-weight:600;background:var(--ok);color:#06210f}
+ button.stop{background:var(--bad);color:#fff} button:disabled{opacity:.4}
+ #panes{flex:1;overflow:auto;padding:0 8px 8px;display:grid;gap:8px}
+ .card{background:var(--card);border-radius:10px;padding:8px 10px}
+ .card h3{margin:0 0 4px;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+ #counts b{font-size:20px;margin-right:12px}
+ #titles,#items{margin:0;padding-left:16px;max-height:160px;overflow:auto;font-size:13px}
+ #log div{margin:2px 0} .agent{color:#9ecbff} .user{color:#e8e8e8} .note{color:var(--warn)}
+ a{color:#9ecbff}
+</style></head>
+<body><div id="wrap">
+ <div id="camwrap"><video id="cam" playsinline muted autoplay></video><div id="q">camera off</div></div>
+ <div id="controls"><button id="start">Start sweep</button><button id="end" class="stop" disabled>Finish sweep</button></div>
+ <form id="say" style="display:flex;gap:8px;padding:0 8px 8px"><input id="sayt" placeholder="Type to the agent if it can't hear you" autocomplete="off" style="flex:1;padding:10px;border-radius:10px;border:0;background:var(--card);color:var(--fg);font-size:15px"><button style="flex:0 0 auto;padding:10px 14px">Send</button></form>
+ <div id="rec" class="card" hidden style="margin:0 8px 8px"><b style="color:#f0525a">● Recording this take</b> <span id="recmsg"></span>
+  <a id="recstop" href="#" hidden>Stop &amp; save recording now</a> <a id="recdl" hidden>Save recording</a></div>
+ <div id="panes">
+  <div class="card"><h3>Inventory (live)</h3><div id="counts"><b id="nb">0</b>books · <b id="nr">0</b>readable · <b id="ni">0</b>other items</div></div>
+  <div class="card" id="packet" hidden><h3>Claim packet</h3><div id="psum"></div><a id="plink" target="_blank">Open report</a> · <a id="pjson" target="_blank">claim_packet.json</a></div>
+  <div class="card"><h3>Books seen (readable)</h3><ul id="titles"></ul></div>
+  <div class="card"><h3>Other contents</h3><ul id="items"></ul></div>
+  <div class="card"><h3>Conversation</h3><div id="log"></div></div>
+ </div>
+</div>
+<script>
+  // report start-up failures (old browser, permission denied, audio blocked) to the screen and the server
+  function reportErr(msg) {
+    try { fetch("/client-log", { method: "POST", body: String(msg).slice(0, 1500) }); } catch (e) {}
+    var el = document.getElementById("log");
+    if (el) { var d = document.createElement("div"); d.style.color = "#c33"; d.textContent = "Error: " + msg; el.prepend(d); }
+  }
+  window.addEventListener("error", function (e) { reportErr(e.message + " @" + (e.filename || "") + ":" + (e.lineno || "")); });
+  window.addEventListener("unhandledrejection", function (e) { reportErr((e.reason && (e.reason.name + ": " + e.reason.message)) || e.reason); });
+</script>
+<script type="module" src="/web/app.js?v=17"></script>
+</body></html>

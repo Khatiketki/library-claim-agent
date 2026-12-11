@@ -1,0 +1,25 @@
+{
+  "latency_s": {},
+  "latency_total_s": 0,
+  "tokens": {
+    "gemini-3.8-live": {
+      "in": 159034,
+      "out": 2365,
+      "calls": 22
+    },
+    "gemini-3.6-flash": {
+      "in": 45606,
+      "out": 103164,
+      "calls": 33
+    }
+  },
+  "http_calls": {},
+  "cost_usd": {
+    "per_model": {},
+    "total": 0,
+    "price_not_configured": [
+      "gemini-3.8-live",
+      "gemini-3.6-flash"
+    ]
+  }
+}

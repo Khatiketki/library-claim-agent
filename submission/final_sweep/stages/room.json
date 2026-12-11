@@ -1,0 +1,38 @@
+{
+  "walls": [
+    {
+      "label": "wall 1",
+      "t": 40.43,
+      "frame": "f_000074.jpg",
+      "problems": [
+        "floor or ceiling line not visible"
+      ],
+      "frame_ref": "frames/f_000074.jpg@39.4s"
+    },
+    {
+      "label": "wall 2",
+      "t": 79.33,
+      "frame": "f_000153.jpg",
+      "problems": [
+        "no scale reference on this wall"
+      ],
+      "frame_ref": "frames/f_000153.jpg@79.1s"
+    },
+    {
+      "label": "wall 3",
+      "t": 133.88,
+      "frame": "f_000230.jpg",
+      "problems": [
+        "floor or ceiling line not visible"
+      ],
+      "frame_ref": "frames/f_000230.jpg@134.8s"
+    }
+  ],
+  "scale_method": "none",
+  "confidence": 0.0,
+  "shape_note": "only 0 wall length(s) measured; room dimensions not computed",
+  "shelved_wall_area_m2": 4.25,
+  "floor_area_ft2": null,
+  "wall_area_ft2": null,
+  "shelved_wall_area_ft2": 45.7
+}
