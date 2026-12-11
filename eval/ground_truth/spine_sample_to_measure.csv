@@ -1,21 +1,21 @@
 n,packet_id,title,author,where,seen_in_video,height_cm,thickness_cm
-1,B0317,Can You Keep a Secret?,Robert Lawrence Stine,"shelf U1, position 286",frames/f_000100.jpg@52.3s,,
-2,B0322,The Lost Girl: A Fear Street Novel,R. L. Stine,"shelf U1, position 293",frames/f_000102.jpg@53.3s,,
-3,B0361,Love Decided,Shyla Starr,"shelf U1, position 311",frames/f_000099.jpg@51.9s,,
-4,B0342,This Day Changes Everything,Edward Underhill,"shelf U1, position 319",frames/f_000102.jpg@53.3s,,
-5,B0414,Faking Perfect,Rebecca Phillips,"shelf U2, position 31",frames/f_000120.jpg@62.4s,,
-6,B0417,Burn Our Bodies Down,Rory Power,"shelf U2, position 39",frames/f_000119.jpg@61.8s,,
-7,B0392,When the World Tips Over,Jandy Nelson,"shelf U2, position 51",frames/f_000120.jpg@62.4s,,
-8,B0473,The Survivor Wants to Die at the End,Adam Silvera,"shelf U2, position 74",frames/f_000117.jpg@60.9s,,
-9,B0498,Gallant,V. E. Schwab,"shelf U2, position 90",frames/f_000119.jpg@61.8s,,
-10,B0590,Where You See Yourself,Claire Forrest,"shelf U3, position 68",frames/f_000142.jpg@73.3s,,
-11,B0821,Higehiro,"Shimesaba, booota","shelf U4, position 170",frames/f_000181.jpg@93.4s,,
-12,B0927,"One Piece, Vol. 2",Eiichiro Oda,"shelf U5, position 2",frames/f_000203.jpg@105.1s,,
-13,B0917,"Naruto, Vol. 38",Masashi Kishimoto,"shelf U5, position 62",frames/f_000210.jpg@108.8s,,
-14,B1126,Painted Devils,Margaret Owen,"shelf U6, position 21",frames/f_000230.jpg@134.8s,,
-15,B1183,A Darker Shade of Magic,V. E. Schwab,"shelf U6, position 29",frames/f_000230.jpg@134.8s,,
-16,B1077,Legend,Marie Lu,"shelf U6, position 36",frames/f_000230.jpg@134.8s,,
-17,B1158,Allegiant,Veronica Roth,"shelf U6, position 39",frames/f_000230.jpg@134.8s,,
-18,B1078,The Midnight Star,Marie Lu,"shelf U6, position 41",frames/f_000230.jpg@134.8s,,
-19,B1118,Terciel and Elinor,Garth Nix,"shelf U6, position 113",frames/f_000230.jpg@134.8s,,
-20,B1200,The Infinite Sea,Rick Yancey,"shelf U6, position 115",frames/f_000230.jpg@134.8s,,
+1,B0317,Can You Keep a Secret?,Robert Lawrence Stine,"shelf U1, position 286",frames/f_000100.jpg@52.3s,21.8,2.5
+2,B0322,The Lost Girl: A Fear Street Novel,R. L. Stine,"shelf U1, position 293",frames/f_000102.jpg@53.3s,20,2.6
+3,B0361,Love Decided,Shyla Starr,"shelf U1, position 311",frames/f_000099.jpg@51.9s,18.7,2.3
+4,B0342,This Day Changes Everything,Edward Underhill,"shelf U1, position 319",frames/f_000102.jpg@53.3s,20.7,1.8
+5,B0414,Faking Perfect,Rebecca Phillips,"shelf U2, position 31",frames/f_000120.jpg@62.4s,21,1.7
+6,B0417,Burn Our Bodies Down,Rory Power,"shelf U2, position 39",frames/f_000119.jpg@61.8s,22,1.8
+7,B0392,When the World Tips Over,Jandy Nelson,"shelf U2, position 51",frames/f_000120.jpg@62.4s,21,3
+8,B0473,The Survivor Wants to Die at the End,Adam Silvera,"shelf U2, position 74",frames/f_000117.jpg@60.9s,21,4
+9,B0498,Gallant,V. E. Schwab,"shelf U2, position 90",frames/f_000119.jpg@61.8s,19.4,2
+10,B0590,Where You See Yourself,Claire Forrest,"shelf U3, position 68",frames/f_000142.jpg@73.3s,19.2,2.3
+11,B0821,Higehiro,"Shimesaba, booota","shelf U4, position 170",frames/f_000181.jpg@93.4s,23,2.6
+12,B0927,"One Piece, Vol. 2",Eiichiro Oda,"shelf U5, position 2",frames/f_000203.jpg@105.1s,18.9,2
+13,B0917,"Naruto, Vol. 38",Masashi Kishimoto,"shelf U5, position 62",frames/f_000210.jpg@108.8s,20.5,1.2
+14,B1126,Painted Devils,Margaret Owen,"shelf U6, position 21",frames/f_000230.jpg@134.8s,20.2,2.8
+15,B1183,A Darker Shade of Magic,V. E. Schwab,"shelf U6, position 29",frames/f_000230.jpg@134.8s,19.2,2.5
+16,B1077,Legend,Marie Lu,"shelf U6, position 36",frames/f_000230.jpg@134.8s,23,3
+17,B1158,Allegiant,Veronica Roth,"shelf U6, position 39",frames/f_000230.jpg@134.8s,20,4.9
+18,B1078,The Midnight Star,Marie Lu,"shelf U6, position 41",frames/f_000230.jpg@134.8s,20,5
+19,B1118,Terciel and Elinor,Garth Nix,"shelf U6, position 113",frames/f_000230.jpg@134.8s,23.7,2.6
+20,B1200,The Infinite Sea,Rick Yancey,"shelf U6, position 115",frames/f_000230.jpg@134.8s,18.8,2.9
