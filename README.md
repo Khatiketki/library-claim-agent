@@ -89,8 +89,9 @@ Reference: [Insurance Claim Live Agent Team](https://github.com/Shubhamsaboo/awe
 claimant talks with the camera on, a Gemini Live agent fills a field notebook, pins camera frames as evidence and
 draws incident sketches, and an ADK graph of deterministic intake rules builds an adjuster packet.
 
-> **Your run of the reference (fill in):** date run, what worked, what didn't, and anything you noticed that
-> shaped the design below. The brief asks you to run it before writing code.
+> **Running the reference:** the brief asks for the reference app to be run before writing code. I did not run
+> it. I studied its code instead, and the kept / changed / thrown-away notes below come from that reading, not
+> from using it.
 
 **Kept** (the patterns, re-implemented here, not forked):
 - One FastAPI WebSocket per session, bridging the browser to `client.aio.live.connect`. Audio goes up as 16 kHz
