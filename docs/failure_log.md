@@ -8,8 +8,16 @@
 - Sweep id: `20261210-151104-9bd0` (Centerville Library teen area, 2026-12-10 15:11, phone on mobile data)
 - Duration of the sweep: 212 s (phone connection lost at 152 s, before "done"; the app waited 60 s, then built the packet)
 - Time to packet (`stage_metrics.latency_s.total_wall_clock`): **525 s: misses the 5-minute target**
-- Cost per sweep: not computed by the app (prices not configured). Tokens: vision 33 calls, 45.6k in / 103k out;
-  live 159k in / 2.4k out. Photo reads were capped at 60 for the whole sweep (live + after).
+- Cost per sweep: **about $4.90 of Gemini API credit**, from the billing balance ($5.00 prepaid before recording,
+  $0.10 left after the sweep and packet). This is measured from billing, not computed by the app, and it covers
+  everything between those two balance checks, including the live session, the packet build and any test or
+  retried calls. Other services cost $0 (eBay Browse, Open Library and Google Books are free; Depth Pro ran locally).
+  - Tokens counted by the app: vision 33 calls, 45.6k in / 103k out; live 159k in / 2.4k out. Photo reads were
+    capped at 60 for the whole sweep (live + after).
+  - The AI Studio usage page (project "Default Gemini Project", free tier) shows only 49 requests, 40.5k in /
+    60.6k out, and about 20 of them were 429 rate-limit errors; at list prices that is under $1. The two do not
+    reconcile: the paid credit was likely used under another key or project, or Live audio/video time is billed
+    beyond what that page shows. Not resolved; the app should log cost per call to settle it.
 - Result: 1,301 books (859 identified), 64 other items, 3 walls marked, room dimensions **not computed**.
 
 | Stage | Seconds |
