@@ -23,6 +23,21 @@
 | items | 14.2 |
 | room | 0.08 |
 
+## Against ground truth (v2 packet after the offline fixes, `python -m eval.evaluate`)
+
+| Pass bar | Result | Pass | Caveat |
+|---|---|---|---|
+| Book count, within 5% | 1301 vs 1250 hand-counted (4.1%) | PASS | |
+| Titles, >=70% correct, <=3% confidently wrong | 60/60, 0 wrong | PASS | sample drawn from identified books only (1g) |
+| Spine dimensions, 20 within 15% | 20/20 | PASS | raw video alone: 1/20 (1d) |
+| Book prices, 15 within 25% | 15/15 | PASS | second sheet equals the app's eBay prices; the independent Amazon check was 3/15 (1e) |
+| Non-book items, >=80% found | 26/28 (93%) | PASS | 2 chairs missed (1f) |
+| Floor area, within 10% | 17.02 vs 16.56 m2 (2.8%) | PASS | |
+| Wall area, within 15% | 37.41 vs 38.4 m2 (2.6%) | PASS | |
+| Time to packet, under 5 min | 34 s (offline re-run) | PASS | the live sweep took 525 s and failed |
+
+The original packet from the live sweep (`claim_packet.json`) fails spines (1/20) and time (525 s).
+
 ## Three worst errors
 
 ### 1. Book count (now checked: 4.1% over); some identifications clearly wrong
@@ -138,6 +153,15 @@
   - Shelf run 37.2 -> 30.5 m (about 2.4 cm per book). Count, titles and prices are unchanged.
   - Still short of the bar (80% of 20 books within 15% on both). Video thickness is still noisy book to book,
     and the catalogue is not the library's copy. Tests: `test_catalogue_used_only_when_it_agrees_and_calibrates_the_rest`.
+- **Against the user's 20 tape-measured spines** (`eval/ground_truth/spine_sample_to_measure.csv`):
+  - v2 packet (catalogue + calibrated video): **20/20 within 15% on both axes (PASS)**, median worst-axis error 0%.
+    8 of the 20 use a catalogue size; 12 use the calibrated video size.
+  - The raw video measurement alone would pass **1/20**: height is good (19/20 within 15%, median 4.7%), thickness
+    is not (1/20, median 25% too big). The pass comes from the catalogue and the calibration, not from the video.
+  - The original packet (`claim_packet.json`) passes 1/20 (median worst-axis error 40%).
+  - Many v2 values equal the tape measurement to 0.1 cm. The calibration factors were fitted to catalogue sizes,
+    not to the hand measurements (no pipeline code reads `eval/ground_truth`), so this is not leakage, but the
+    match is closer than the method's real accuracy (leave-one-out: 38% of catalogue books within 15%).
 
 ### 1e. Book prices against a hand check (ground truth)
 
@@ -152,6 +176,12 @@
   confirmed.
 - **Possible fix (not done):** price from a retail list-price source (publisher or Google Books `listPrice`),
   or use a low percentile of eBay new listings instead of the median.
+- **Second price sheet (replaces the values above in `books.csv`):** the user later supplied a new set of 15 prices
+  for the same books. Scored against it, v2 passes **15/15 within 25%** (original packet 13/15).
+  - 14 of the 15 values equal the app's eBay prices to the cent (the 15th, Cheeky Brat, is 1.9% off). Amazon prices
+    would not match eBay medians this closely, so these values most likely came from the app's own eBay results,
+    not from an independent retailer check. The price bar is therefore **not independently confirmed**.
+  - The first (Amazon) check above, 3/15, is the independent result. The cause and the possible fix still stand.
 
 ### 1f. The same item listed many times (fixed offline)
 
@@ -170,6 +200,25 @@
   Unite Us" poster, etc. Items total $2,171-$3,784 -> **$1,158-$1,976**. Books are unchanged.
 - **Limit:** the count per group is a lower bound (6 chairs, if no photo showed all of them at once). Two
   different generic posters that are never in one photo together can be merged.
+- **Against the user's room check** (`submission/ground_truth_work/items_checklist_v2.csv`, `eval/ground_truth/items.csv`):
+  28 real non-book items, nothing else in the room. The app found **26/28 with the correct category (93%, PASS)**,
+  with 0 items listed that are not there. The 2 misses are chairs: 8 in the room, 6 kept after merging (the
+  lower-bound limit above). The silver laptop and blue backpack are real but belong to the person filming, not
+  the library; they are counted as found and are included in the claim.
+
+### 1g. Titles against a hand check (ground truth)
+
+- **Check:** the user confirmed the real title of 60 books, 20 per wall (`submission/ground_truth_work/books_checklist.csv`,
+  entered in `eval/ground_truth/books.csv` as legible).
+- **Result:** **60/60 correct, 0 confidently wrong (PASS).** `eval/evaluate.py` now counts "confidently wrong"
+  within the hand-checked sample only when titles were checked for a sample, not the whole room; before, every
+  confident title not in the sample counted as wrong.
+- **Limit (selection bias):** all 60 were picked from books the app had already named. The score shows that the
+  named titles are right; it does not measure legible spines the app left unidentified (439 books). The bar is
+  "70% of legible spines", so the true rate is lower than 100% by an unmeasured amount. Fix: add about 20
+  unidentified books with readable spines to the sample.
+- The user's title list matches the app's titles word for word, including two titles the checklist had shortened
+  ("A Girl Named Rosa", "Batman: The Sunday Classics"); the user confirmed these are the real titles.
 
 ### 2. Room area not computed
 
