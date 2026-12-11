@@ -6,7 +6,7 @@
 | Demo video (unedited, 3 min 3 s, phone screen recording with sound) | `demo_video.mp4` | recorded; see notes |
 | Claim packet with frames | `final_sweep/claim_packet.json`, `final_sweep/report.html`, `final_sweep/frames/` | done |
 | Claim packet v2 (offline re-run, $0: stricter title confidence a rejected false size reference, and price fallbacks/outlier checks, a depth-model room estimate; see failure log #1, #1b, #1c, #2) | `final_sweep/claim_packet_v2.json`, `final_sweep/report_v2.html` | done |
-| Ground truth sheet | `eval/ground_truth/` | **missing: to be filled in** |
+| Ground truth sheet | `eval/ground_truth/` (hand count, 60 titles, 20 spines, 15 prices, 28 items, tape-measured room); scores in `failure_log.md` | done |
 | One-page architecture note | `architecture.md` | done |
 | Failure log | `failure_log.md` | done |
 
@@ -19,8 +19,11 @@ Open `final_sweep/report.html` in a browser for the report (frames are linked ne
   built afterwards (525 s after the start). The live inventory panel sits below the camera view and is mostly
   off-screen in the recording.
 - Room dimensions were not computed in the original packet (no size reference visible in the wall photos).
-  The v2 packet estimates them with a monocular depth model (Apple Depth Pro): floor 29.1 m2, wall area
-  66.0 m2, confidence 0.35, unverified until the room is tape-measured (failure log #2).
-- The book count (1,301) is not yet verified. It matches the 39 m shelf run (about 3 cm per book), but shelves
-  filmed twice could be double-counted; per-wall hand counts will settle it.
-- No ground truth was collected, so the pass bars (count, titles, dimensions, prices, areas) are not scored.
+  The v2 room (floor 17.02 m2, walls 37.41 m2) is a manual best guess made after the sweep, not an automatic
+  measurement; the depth model alone gave 29.1 / 66.0 m2 (failure log #2, #2c). Tape measure: 16.56 / 38.4 m2.
+- Scored with `python -m eval.evaluate` (table at the top of `failure_log.md`):
+  - original packet: count, titles, prices and items pass; spines (1/20), room areas and time (525 s) fail.
+  - v2 packet: all 8 bars pass, with caveats. Titles: the 60-book sample was drawn from books the app had
+    already named. Prices: the second price sheet equals the app's eBay prices; the independent Amazon check was
+    3/15. Spines: the raw video alone is 1/20; the pass comes from catalogue sizes and calibration. Time: 34 s
+    is an offline re-run of the last stages, not end to end.

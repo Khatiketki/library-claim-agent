@@ -32,11 +32,11 @@
 | Spine dimensions, 20 within 15% | 20/20 | PASS | raw video alone: 1/20 (1d) |
 | Book prices, 15 within 25% | 15/15 | PASS | second sheet equals the app's eBay prices; the independent Amazon check was 3/15 (1e) |
 | Non-book items, >=80% found | 26/28 (93%) | PASS | 2 chairs missed (1f) |
-| Floor area, within 10% | 17.02 vs 16.56 m2 (2.8%) | PASS | |
-| Wall area, within 15% | 37.41 vs 38.4 m2 (2.6%) | PASS | |
-| Time to packet, under 5 min | 34 s (offline re-run) | PASS | the live sweep took 525 s and failed |
+| Floor area, within 10% | 17.02 vs 16.56 m2 (2.8%) | PASS | v2 room is a manual best guess after the sweep, not an automatic measurement; the depth model alone gave 29.1 m2 (2, 2c) |
+| Wall area, within 15% | 37.41 vs 38.4 m2 (2.6%) | PASS | same manual estimate; depth model alone gave 66.0 m2 |
+| Time to packet, under 5 min | 34 s (offline re-run of the last stages only) | PASS | not end to end; the live sweep took 525 s and failed |
 
-The original packet from the live sweep (`claim_packet.json`) fails spines (1/20) and time (525 s).
+The original packet from the live sweep (`claim_packet.json`) fails spines (1/20), floor and wall area (not computed) and time (525 s). Only count, titles, items and prices pass without the offline work.
 
 ## Three worst errors
 
